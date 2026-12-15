@@ -84,3 +84,17 @@ h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.1;margin:0;lette
 .app-links{padding-left:20px}
 .app-links li{margin:4px 0;font-weight:600}
 @media (min-width:760px){.shots{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}}
+
+/* Winnow-style app pages: captions, steps, lists, credits */
+.shots-cap{align-items:start}
+.shots-cap figcaption{margin:8px 2px 14px;font-size:.92rem;line-height:1.4;font-weight:600;color:#2a2a2a}
+.shots-note{margin:6px 0 0}
+.steps,.plain-list{padding-left:22px}
+.steps li,.plain-list li{margin:6px 0;color:#2a2a2a}
+.prose h3,.app-prose h3{font-family:var(--serif);font-size:1.15rem;margin:22px 0 4px}
+.prose ul,.prose ol,.app-prose ul,.app-prose ol{padding-left:22px}
+.prose blockquote{margin:16px 0;padding:4px 16px;border-left:3px solid var(--accent);background-color:var(--wash)}
+.prose blockquote p{font-size:.92rem}
+.intro:has(+ .text){padding-bottom:18px}
+.intro:has(+ .text) h1{margin-bottom:0}
+.intro:has(+ .text) .lead{margin-top:14px}

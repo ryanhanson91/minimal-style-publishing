@@ -20,8 +20,14 @@ NAME = "Minimal Style Publishing"
 EMAIL = "support@minimalstylepublishing.com"
 YEAR = 2026
 UPDATED = "December 15, 2026"
-CSS_V = "1"
+CSS_V = "3"
 ADS = "google.com, pub-6975433244908534, DIRECT, f08c47fec0942fa0\n"
+
+def T(name):
+    """Long page text lives in content/<app>/<file>.html so this list stays readable."""
+    with open(os.path.join(ROOT, "content", name), encoding="utf-8") as fh:
+        return fh.read()
+
 
 APPS = [
     {
@@ -60,6 +66,17 @@ APPS = [
 <li>Questions: <a href="mailto:support@clappycat.com">support@clappycat.com</a></li>
 </ul>
 </div></section>""",
+    },
+    {
+        "slug": "winnow",
+        "name": "Winnow",
+        "tagline": "Take turns shrinking the dictionary until your opponent can't name a word.",
+        "status": "coming-soon",
+        "platform": "iPhone",
+        "sections": T("winnow/page.html"),
+        "privacy": T("winnow/privacy.html"),
+        "terms": T("winnow/terms.html"),
+        "support": T("winnow/support.html"),
     },
 ]
 
