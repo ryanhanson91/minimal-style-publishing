@@ -1,0 +1,73 @@
+/* Minimal Style Publishing. Plain CSS, system fonts only, no external requests. */
+:root{
+  color-scheme: light;
+  --bg:#ffffff; --fg:#111111; --mute:#4a4a4a; --rule:#111111; --wash:#f1f1ee; --accent:#0a5c46;
+  --serif: "Iowan Old Style","Palatino Linotype",Palatino,Charter,Georgia,"Times New Roman",serif;
+  --sans: system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --w:960px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;background-color:var(--bg)}
+body{margin:0;background-color:var(--bg);color:var(--fg);font-family:var(--sans);font-size:17px;line-height:1.6;min-height:100vh;display:flex;flex-direction:column}
+main{flex:1}
+.in{max-width:var(--w);margin:0 auto;padding:0 22px}
+a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{color:#06392b}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--fg);color:#fff;padding:10px 14px;z-index:9}
+.skip:focus{left:8px}
+h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.1;margin:0;letter-spacing:-.01em}
+
+.head{border-bottom:1px solid var(--rule)}
+.head .in{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding-top:16px;padding-bottom:14px}
+.word{font-family:var(--serif);font-size:1.15rem;font-weight:700;color:var(--fg);text-decoration:none;letter-spacing:.01em;line-height:1.15}
+.word span{border-bottom:3px solid var(--accent)}
+.head nav{display:flex;gap:18px;flex:none}
+.head nav a{color:var(--fg);text-decoration:none;font-weight:600;font-size:.95rem}
+.head nav a:hover{text-decoration:underline}
+
+.intro{padding:48px 0 34px}
+.eyebrow{margin:0 0 14px;font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
+.intro h1{font-size:clamp(2.3rem,9vw,4.4rem);max-width:18ch;margin-bottom:20px}
+.lead{font-size:1.2rem;max-width:36rem;margin:0;color:var(--mute)}
+.crumb{margin:0 0 18px;font-size:.95rem;font-weight:600}
+.row{margin:26px 0 0;display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;padding:12px 18px;background-color:var(--fg);color:#fff;text-decoration:none;font-weight:700;font-size:1rem;line-height:1.2;border:2px solid var(--fg);word-break:break-word}
+.btn:hover{background-color:var(--accent);border-color:var(--accent);color:#fff}
+.btn.alt{background-color:var(--bg);color:var(--fg)}
+.btn.alt:hover{background-color:var(--wash);color:var(--fg);border-color:var(--fg)}
+
+.apps-sec{padding:0 0 56px}
+.apps-sec h2{font-size:1.9rem;padding-top:20px;border-top:1px solid var(--rule);margin-bottom:22px}
+.soon{background-color:var(--wash);border:1px solid var(--rule);padding:26px 24px}
+.soon p{margin:0}
+.soon-t{font-family:var(--serif);font-size:1.5rem;font-weight:700;margin-bottom:6px!important}
+.soon p:last-child{color:var(--mute);max-width:34rem}
+.apps{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+.app{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;padding:22px 0;border-bottom:1px solid var(--rule)}
+.app h3{font-size:1.5rem}
+.app h3 a{color:var(--fg);text-decoration:none}
+.app h3 a:hover{text-decoration:underline}
+.app p{margin:6px 0 0}
+.app .tag{font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.app .links{display:flex;gap:16px;font-weight:600;align-self:center}
+
+.text{padding:0 0 56px}
+.prose{max-width:42rem;margin-left:0}
+.text .in{padding-top:0}
+.prose h2{font-size:1.4rem;margin:30px 0 8px}
+.prose p,.prose li{color:#2a2a2a}
+.plain{list-style:none;padding:0;margin:24px 0 0;display:flex;flex-wrap:wrap;gap:8px 22px;font-weight:600}
+
+.foot{border-top:1px solid var(--rule);background-color:var(--wash)}
+.foot .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding-top:20px;padding-bottom:calc(20px + env(safe-area-inset-bottom))}
+.foot p{margin:0;font-weight:600}
+.foot nav{display:flex;gap:18px}
+.foot a{color:var(--fg);font-weight:600}
+
+@media (min-width:760px){
+  body{font-size:18px}
+  .intro{padding:84px 0 56px}
+  .head .in{padding-top:20px;padding-bottom:18px}
+}
+@media (max-width:360px){.word{font-size:1rem}.head nav{gap:12px}}
