@@ -23,7 +23,45 @@ UPDATED = "December 15, 2026"
 CSS_V = "1"
 ADS = "google.com, pub-6975433244908534, DIRECT, f08c47fec0942fa0\n"
 
-APPS = []   # first releases are coming soon, so the list starts empty
+APPS = [
+    {
+        "slug": "clappy-cat",
+        "name": "Clappy Cat",
+        "tagline": "Tap to jump. Clap the bug. A one-tap timing game with 154 levels, 26 cats and one cat who just wants two hours of sleep.",
+        "status": "coming-soon",
+        "platform": "iPhone",
+        "site": "https://clappycat.com",
+        "privacy_url": "https://clappycat.com/privacy/",
+        # Extra content for this app's own page. Images in assets/apps/clappy-cat/ are real game screenshots.
+        "sections": """<section class="app-shots" aria-label="Screenshots"><div class="in shots">
+<figure><img src="/assets/apps/clappy-cat/01-garden.webp" alt="Clappy Cat gameplay in the garden: the tabby cat clapping a fly" width="720" height="1561"></figure>
+<figure><img src="/assets/apps/clappy-cat/03-pirate-ship.webp" alt="Clappy Cat gameplay on the pirate ship" width="720" height="1561"></figure>
+<figure><img src="/assets/apps/clappy-cat/09-level-map.webp" alt="The Clappy Cat level map for the Home Turf area" width="720" height="1561"></figure>
+<figure><img src="/assets/apps/clappy-cat/10-cats.webp" alt="The Clappy Cat cats screen" width="720" height="1561"></figure>
+<figure><img src="/assets/apps/clappy-cat/12-comic-two-hours-of-sleep.webp" alt="A Clappy Cat comic: the cat says, Two hours of sleep. That is ALL I ask." width="720" height="1557"></figure>
+<figure><img src="/assets/apps/clappy-cat/04-moon-astro-cat.webp" alt="Clappy Cat gameplay on the Moon with Astro Cat" width="720" height="1561"></figure>
+</div></section>
+<section class="app-info"><div class="in app-prose">
+<h2>One tap. That's the whole game.</h2>
+<p>Bugs fly in from the right. Tap to jump, and clap each bug before it gets past. Time the clap: tap as a low bug arrives, and tap earlier for a high one. Every bug that gets past costs one of three lives.</p>
+<h2>154 levels. 17 areas.</h2>
+<p>Start in the garden. End up in space. A garden, a pirate ship, the ocean floor, Wonderland, the Moon and an alien invasion of Earth. Each area has its own look, creatures and music.</p>
+<h2>Almost every level brings a new bug.</h2>
+<p>There are 177 kinds of bug, and almost every level brings a new one with a habit to learn. Bees hover. Fireflies go dark between blinks. The grasshopper waits, then leaps.</p>
+<h2>26 cats. 19 standard, 7 holiday.</h2>
+<p>The hero is a tabby who walks on his hind legs. The other cats each change how the game plays: Tuxedo has a wider clap, Calico has 4 lives, and Lucky Cat has 9. Holiday levels and cats turn up in season and leave when it ends.</p>
+<h2>The story</h2>
+<p>He asked for two hours of sleep. The flies said no. So he stands up on his hind legs and vows to clap every bug. The story is told in short comics.</p>
+<h2>Links</h2>
+<ul class="app-links">
+<li><a href="https://clappycat.com">Official website: clappycat.com</a></li>
+<li><a href="https://clappycat.com/support/">Support</a></li>
+<li><a href="https://clappycat.com/privacy/">Privacy policy</a></li>
+<li>Questions: <a href="mailto:support@clappycat.com">support@clappycat.com</a></li>
+</ul>
+</div></section>""",
+    },
+]
 
 DEMO = [{"slug": "demo", "name": "Demo App", "tagline": "Preview only.", "status": "coming-soon", "platform": "iPhone",
          "privacy": "<p>Demo privacy text.</p>", "terms": "<p>Demo terms text.</p>", "support": "<p>Demo support text.</p>"}]
@@ -133,6 +171,7 @@ def app_page(a):
 """ % (esc(status(a)), esc(a["name"]), esc(a["tagline"]),
        '<p class="row">%s</p>' % " ".join(ext) if ext else "",
        '<ul class="plain">%s</ul>' % "".join(sub) if sub else "")
+    body += a.get("sections", "")
     return shell_top("%s | %s" % (a["name"], NAME), "%s. Published by %s." % (a["tagline"], NAME), "/apps/%s/" % a["slug"], body)
 
 
@@ -150,7 +189,12 @@ def sub_page(a, k):
 
 
 def privacy(apps):
-    pol = ['<li><a href="/apps/%s/privacy/">%s</a></li>' % (a["slug"], esc(a["name"])) for a in apps if a.get("privacy")]
+    pol = []
+    for a in apps:
+        if a.get("privacy"):
+            pol.append('<li><a href="/apps/%s/privacy/">%s</a></li>' % (a["slug"], esc(a["name"])))
+        elif a.get("privacy_url"):
+            pol.append('<li><a href="%s">%s</a></li>' % (esc(a["privacy_url"]), esc(a["name"])))
     apps_part = ("<p>Policies for individual apps:</p><ul>%s</ul>" % "".join(pol)) if pol else "<p>Our first apps are not out yet. Each one will link to its own privacy policy when it is listed.</p>"
     body = """<section class="intro"><div class="in">
 <h1>Privacy</h1>

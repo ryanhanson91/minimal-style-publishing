@@ -71,3 +71,16 @@ h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.1;margin:0;lette
   .head .in{padding-top:20px;padding-bottom:18px}
 }
 @media (max-width:360px){.word{font-size:1rem}.head nav{gap:12px}}
+
+/* App page extras (used only by app pages that supply extra sections) */
+.app-shots{padding:0 0 8px}
+.shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.shots figure{margin:0}
+.shots img{width:100%;height:auto;display:block;border:1px solid var(--rule);background-color:var(--wash)}
+.app-info{padding:24px 0 56px}
+.app-prose h2{font-family:var(--serif);font-size:1.4rem;margin:30px 0 8px}
+.app-prose p,.app-prose li{color:#2a2a2a}
+.app-prose h2:first-child{margin-top:0}
+.app-links{padding-left:20px}
+.app-links li{margin:4px 0;font-weight:600}
+@media (min-width:760px){.shots{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}}
