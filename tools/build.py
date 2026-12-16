@@ -20,7 +20,7 @@ NAME = "Minimal Style Publishing"
 EMAIL = "support@minimalstylepublishing.com"
 YEAR = 2026
 UPDATED = "December 15, 2026"
-CSS_V = "3"
+CSS_V = "4"
 ADS = "google.com, pub-6975433244908534, DIRECT, f08c47fec0942fa0\n"
 
 def T(name):
@@ -88,6 +88,17 @@ APPS = [
         "privacy": T("lamplight-mine/privacy.html"),
         "terms": T("lamplight-mine/terms.html"),
         "support": T("lamplight-mine/support.html"),
+    },
+    {
+        "slug": "phi-bloom",
+        "name": "Phi Bloom",
+        "tagline": "Tap on the golden angle. Plant each seed 137.5° from the last and grow real Fibonacci spirals, one tap at a time.",
+        "status": "coming-soon",
+        "platform": "iPhone",
+        "sections": T("phi-bloom/page.html"),
+        "privacy": T("phi-bloom/privacy.html"),
+        "terms": T("phi-bloom/terms.html"),
+        "support": T("phi-bloom/support.html"),
     },
 ]
 
