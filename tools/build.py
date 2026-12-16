@@ -100,6 +100,17 @@ APPS = [
         "terms": T("phi-bloom/terms.html"),
         "support": T("phi-bloom/support.html"),
     },
+    {
+        "slug": "nap-spots",
+        "name": "Nap Spots",
+        "tagline": "A cozy cat logic puzzle: one cat in every row, column and cushion, and no two cats touching.",
+        "status": "coming-soon",
+        "platform": "iPhone",
+        "sections": T("nap-spots/page.html"),
+        "privacy": T("nap-spots/privacy.html"),
+        "terms": T("nap-spots/terms.html"),
+        "support": T("nap-spots/support.html"),
+    },
 ]
 
 DEMO = [{"slug": "demo", "name": "Demo App", "tagline": "Preview only.", "status": "coming-soon", "platform": "iPhone",
