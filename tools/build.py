@@ -69,7 +69,7 @@ APPS = [
     },
     {
         "slug": "winnow",
-        "name": "Winnow",
+        "name": "Winnow: Word Duel",
         "tagline": "Take turns shrinking the dictionary until your opponent can't name a word.",
         "status": "coming-soon",
         "platform": "iPhone",
