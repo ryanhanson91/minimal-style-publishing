@@ -78,6 +78,17 @@ APPS = [
         "terms": T("winnow/terms.html"),
         "support": T("winnow/support.html"),
     },
+    {
+        "slug": "lamplight-mine",
+        "name": "Lamplight Mine",
+        "tagline": "A side-on dig for gems: sound the rock, free each gem without cracking it, and decide how deep to push.",
+        "status": "coming-soon",
+        "platform": "iPhone",
+        "sections": T("lamplight-mine/page.html"),
+        "privacy": T("lamplight-mine/privacy.html"),
+        "terms": T("lamplight-mine/terms.html"),
+        "support": T("lamplight-mine/support.html"),
+    },
 ]
 
 DEMO = [{"slug": "demo", "name": "Demo App", "tagline": "Preview only.", "status": "coming-soon", "platform": "iPhone",
