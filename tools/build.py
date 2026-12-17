@@ -20,8 +20,22 @@ NAME = "Minimal Style Publishing"
 EMAIL = "support@minimalstylepublishing.com"
 YEAR = 2026
 UPDATED = "December 15, 2026"
-CSS_V = "5"
+CSS_V = "6"
 ADS = "google.com, pub-6975433244908534, DIRECT, f08c47fec0942fa0\n"
+
+# Real app icons (256px copies of each game's own App Store icon) and one real screenshot per game, for the home page.
+SHOWCASE = {
+    "clappy-cat": ("/assets/apps/clappy-cat/01-garden.webp", "Clappy Cat gameplay in the garden: the tabby cat clapping a fly", 720, 1561),
+    "winnow": ("/assets/apps/winnow/01-start.webp", "Winnow at the start of a round, with four rule cards", 780, 1688),
+    "lamplight-mine": ("/assets/apps/lamplight-mine/01-mine.webp", "Lamplight Mine: the miner digging underground with a lamp", 720, 1558),
+    "phi-bloom": ("/assets/apps/phi-bloom/03-bloom.webp", "A level 5 bloom in Phi Bloom, with Fibonacci spirals", 720, 1564),
+    "nap-spots": ("/assets/apps/nap-spots/01-home.webp", "The Nap Spots home screen, with a cat asleep on a pink cushion", 720, 1564),
+}
+HERO_SHOTS = ["clappy-cat", "phi-bloom", "nap-spots"]
+
+APPLE_SVG = ('<svg class="ico-apple" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false">'
+             '<path fill="currentColor" d="M16.37 12.78c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.75 2.27-1.6 2.78-.41 6.89 1.15 9.15.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.78.74 3 .72 1.24-.02 2.02-1.12 2.78-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.43-3.67zM14.1 5.98c.63-.77 1.06-1.83.94-2.9-.91.04-2.02.61-2.67 1.37-.59.68-1.1 1.76-.96 2.8 1.02.08 2.05-.52 2.69-1.27z"/></svg>')
+
 
 def T(name):
     """Long page text lives in content/<app>/<file>.html so this list stays readable."""
@@ -157,91 +171,162 @@ def shell_top(title, desc, path, body, robots=""):
 <meta property="og:description" content="%(d)s">
 <meta property="og:url" content="%(u)s">
 <meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#f7f4ee">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css?v=%(v)s">%(r)s
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="head"><div class="in">
-<a class="word" href="/" aria-label="%(n)s, home"><span>Minimal</span> Style Publishing</a>
+<a class="word" href="/" aria-label="%(n)s, home"><img class="mark" src="/favicon.svg" alt="" width="34" height="34"><span class="word-t"><b>Minimal</b> Style Publishing</span></a>
 <nav aria-label="Main"><a href="/#apps">Apps</a><a href="/contact/">Contact</a></nav>
 </div></header>
 <main id="main">
 %(b)s</main>
 <footer class="foot"><div class="in">
-<p>&copy; %(y)s %(n)s</p>
-<nav aria-label="Footer"><a href="/privacy/">Privacy</a><a href="/contact/">Contact</a></nav>
+<div class="foot-brand"><img class="mark" src="/favicon.svg" alt="" width="30" height="30"><div><p class="foot-name">%(n)s</p><p class="foot-copy">&copy; %(y)s %(n)s</p></div></div>
+<nav aria-label="Footer"><a href="/#apps">Apps</a><a href="/privacy/">Privacy</a><a href="/contact/">Contact</a><a href="mailto:%(e)s">%(e)s</a></nav>
 </div></footer>
 </body>
 </html>
-""" % {"t": esc(title), "d": esc(desc), "u": SITE + path, "n": NAME, "v": CSS_V, "r": robots, "b": body, "y": YEAR}
+""" % {"t": esc(title), "d": esc(desc), "u": SITE + path, "n": NAME, "v": CSS_V, "r": robots, "b": body, "y": YEAR, "e": EMAIL}
 
 
-def app_row(a):
-    sub = [k for k in SUB if a.get(k)]
-    links = ['<a href="/apps/%s/">Details</a>' % a["slug"]]
+def icon_img(a, cls, size):
+    return '<img class="%s" src="/assets/apps/%s/icon.webp" alt="" width="%d" height="%d">' % (cls, a["slug"], size, size)
+
+
+def badge(a):
+    live = a["status"] == "live"
+    return '<span class="badge %s">%s</span>' % ("is-live" if live else "is-soon", esc(status(a)))
+
+
+def store_btn(a, cls="btn", label=None):
+    label = label or ("Download on the App Store" if a["slug"] in ("clappy-cat", "phi-bloom") else "View on the App Store")
+    return '<a class="%s" href="%s">%s<span>%s</span></a>' % (cls, esc(a["store_url"]), APPLE_SVG, label)
+
+
+def app_card(a):
+    slug = a["slug"]
+    shot = SHOWCASE.get(slug)
+    media = ""
+    if shot:
+        media = ('<a class="card-shot" href="/apps/%s/" tabindex="-1" aria-hidden="true">'
+                 '<img src="%s" alt="" width="%d" height="%d" loading="lazy"></a>' % (slug, shot[0], shot[2], shot[3]))
+    actions = []
     if a.get("store_url"):
-        links.append('<a href="%s">App Store</a>' % esc(a["store_url"]))
+        actions.append(store_btn(a, "btn btn-sm", "App Store"))
+    actions.append('<a class="btn btn-sm %s" href="/apps/%s/">Learn more<span class="arr" aria-hidden="true">&rarr;</span></a>'
+                   % ("" if not a.get("store_url") else "alt", slug))
     if a.get("site"):
-        links.append('<a href="%s">Website</a>' % esc(a["site"]))
-    return """<li class="app"><div><h3><a href="/apps/%s/">%s</a></h3><p class="tag">%s</p><p>%s</p></div><p class="links">%s</p></li>""" % (
-        a["slug"], esc(a["name"]), esc(status(a)), esc(a["tagline"]), " ".join(links))
+        actions.append('<a class="card-link" href="%s">Website<span class="arr" aria-hidden="true">&nearr;</span></a>' % esc(a["site"]))
+    return """<li class="card">
+<div class="card-body">
+<div class="card-head">%(icon)s<div class="card-title"><h3><a href="/apps/%(s)s/">%(n)s</a></h3>%(b)s</div></div>
+<p class="card-tag">%(t)s</p>
+<p class="card-actions">%(a)s</p>
+</div>
+%(m)s
+</li>""" % {"icon": icon_img(a, "card-icon", 64), "s": slug, "n": esc(a["name"]), "b": badge(a),
+            "t": esc(a["tagline"]), "a": " ".join(actions), "m": media}
 
 
 def home(apps):
     if apps:
-        block = '<ul class="apps">\n%s\n</ul>' % "\n".join(app_row(a) for a in apps)
+        block = '<ul class="cards">\n%s\n</ul>' % "\n".join(app_card(a) for a in apps)
     else:
         block = """<div class="soon"><p class="soon-t">First releases coming soon</p>
 <p>Our first games and apps are on the way. They will be listed here when they are ready.</p></div>"""
-    body = """<section class="intro"><div class="in">
-<p class="eyebrow">Independent publisher</p>
-<h1>Simple, polished mobile games and apps.</h1>
-<p class="lead">Minimal Style Publishing is a small independent publisher of simple, polished mobile games and apps.</p>
+    by = {a["slug"]: a for a in apps}
+    fan = []
+    for i, slug in enumerate(HERO_SHOTS):
+        if slug in by and slug in SHOWCASE:
+            src, alt, w, h = SHOWCASE[slug]
+            fan.append('<figure class="fan-shot fan-%d"><img src="%s" alt="%s" width="%d" height="%d"></figure>' % (i + 1, src, esc(alt), w, h))
+    live = sum(1 for a in apps if a["status"] == "live")
+    body = """<section class="hero"><div class="in hero-grid">
+<div class="hero-copy">
+<p class="eyebrow">Independent game studio</p>
+<h1>Simple, polished <em>mobile games</em> and apps.</h1>
+<p class="lead">Minimal Style Publishing is a small independent publisher of simple, polished mobile games and apps, made with care for iPhone.</p>
+<p class="row"><a class="btn" href="#apps">Explore our apps<span class="arr" aria-hidden="true">&darr;</span></a><a class="btn alt" href="/contact/">Get in touch</a></p>
+</div>
+<div class="hero-fan" aria-label="Screenshots from our games">
+%(fan)s
+</div>
 </div></section>
 <section class="apps-sec" id="apps"><div class="in">
-<h2>Our apps</h2>
-%s
+<div class="sec-head"><div><p class="eyebrow">The catalog</p><h2>Our apps</h2></div><p class="sec-count">%(n)d apps &middot; %(l)d available now</p></div>
+%(block)s
 </div></section>
-""" % block
+<section class="studio"><div class="in studio-grid">
+<div><p class="eyebrow">About the studio</p><h2>Small studio, careful games.</h2></div>
+<div class="studio-copy"><p>Every game we publish is built around one clear idea and made to feel good in the hand. Questions, support requests and press enquiries are always welcome.</p>
+<p class="row"><a class="btn alt" href="mailto:%(e)s">%(e)s</a></p></div>
+</div></section>
+""" % {"fan": "\n".join(fan), "n": len(apps), "l": live, "block": block, "e": EMAIL}
     return shell_top("Minimal Style Publishing", "Minimal Style Publishing is a small independent publisher of simple, polished mobile games and apps.", "/", body)
+
+
+def sub_links(a, cls="plain"):
+    sub = ['<li><a href="/apps/%s/%s/">%s</a></li>' % (a["slug"], k, SUB[k]) for k in SUB if a.get(k)]
+    return '<ul class="%s">%s</ul>' % (cls, "".join(sub)) if sub else ""
 
 
 def app_page(a):
     if a.get("landing"):
         return shell_top("%s | %s" % (a["name"], NAME), "%s. Published by %s." % (a["tagline"], NAME), "/apps/%s/" % a["slug"], a.get("sections", ""))
-    sub = ['<li><a href="/apps/%s/%s/">%s</a></li>' % (a["slug"], k, SUB[k]) for k in SUB if a.get(k)]
     ext = []
     if a.get("store_url"):
-        ext.append('<a class="btn" href="%s">%s</a>' % (esc(a["store_url"]), "Download on the App Store" if a["slug"] == "clappy-cat" else "View on the App Store"))
+        ext.append(store_btn(a))
     if a.get("site"):
-        ext.append('<a class="btn alt" href="%s">Visit website</a>' % esc(a["site"]))
-    body = """<section class="intro"><div class="in">
-<p class="crumb"><a href="/#apps">All apps</a></p>
-<p class="eyebrow">%s</p>
-<h1>%s</h1>
-<p class="lead">%s</p>
-%s%s
+        ext.append('<a class="btn alt" href="%s">Visit website<span class="arr" aria-hidden="true">&nearr;</span></a>' % esc(a["site"]))
+    shot = SHOWCASE.get(a["slug"])
+    art = ""
+    if shot and a["slug"] != "clappy-cat":
+        art = ('<figure class="app-hero-shot"><img src="%s" alt="%s" width="%d" height="%d"></figure>'
+               % (shot[0], esc(shot[1]), shot[2], shot[3]))
+    elif a["slug"] == "clappy-cat":
+        art = ('<figure class="app-hero-shot"><img src="/assets/apps/clappy-cat/01-garden.webp" alt="%s" width="720" height="1561"></figure>'
+               % esc(SHOWCASE["clappy-cat"][1]))
+    body = """<section class="intro app-hero"><div class="in app-hero-grid%(na)s">
+<div class="app-hero-copy">
+<p class="crumb"><a href="/#apps"><span aria-hidden="true">&larr;</span> All apps</a></p>
+<div class="app-id">%(icon)s<div>
+%(badge)s
+<h1>%(name)s</h1>
+</div></div>
+<p class="lead">%(tag)s</p>
+%(ext)s
+%(sub)s
+</div>
+%(art)s
 </div></section>
-""" % (esc(status(a)), esc(a["name"]), esc(a["tagline"]),
-       '<p class="row">%s</p>' % " ".join(ext) if ext else "",
-       '<ul class="plain">%s</ul>' % "".join(sub) if sub else "")
+""" % {"na": "" if art else " no-art", "icon": icon_img(a, "app-icon", 96), "badge": badge(a), "name": esc(a["name"]),
+       "tag": esc(a["tagline"]), "ext": '<p class="row">%s</p>' % " ".join(ext) if ext else "",
+       "sub": sub_links(a), "art": art}
     body += a.get("sections", "")
     return shell_top("%s | %s" % (a["name"], NAME), "%s. Published by %s." % (a["tagline"], NAME), "/apps/%s/" % a["slug"], body)
 
 
 def sub_page(a, k):
-    body = """<section class="intro"><div class="in">
-<p class="crumb"><a href="/apps/%s/">%s</a></p>
-<h1>%s</h1>
+    others = ['<li><a href="/apps/%s/%s/"%s>%s</a></li>' % (a["slug"], o, ' aria-current="page"' if o == k else "", SUB[o]) for o in SUB if a.get(o)]
+    body = """<section class="intro doc-hero"><div class="in">
+<p class="crumb"><a href="/apps/%(s)s/"><span aria-hidden="true">&larr;</span> %(n)s</a></p>
+<div class="doc-id">%(icon)s<div><p class="eyebrow">%(n)s</p><h1>%(k)s</h1></div></div>
 </div></section>
-<section class="text"><div class="in prose">
-%s
-<p>Questions? Email <a href="mailto:%s">%s</a>.</p>
+<section class="text"><div class="in doc-grid">
+<nav class="doc-nav" aria-label="%(n)s pages"><p class="doc-nav-t">%(n)s</p><ul><li><a href="/apps/%(s)s/">Overview</a></li>%(o)s</ul></nav>
+<div class="prose">
+%(body)s
+<p class="doc-q">Questions? Email <a href="mailto:%(e)s">%(e)s</a>.</p>
+</div>
 </div></section>
-""" % (a["slug"], esc(a["name"]), SUB[k], a[k], EMAIL, EMAIL)
+""" % {"s": a["slug"], "n": esc(a["name"]), "icon": icon_img(a, "doc-icon", 64), "k": SUB[k], "o": "".join(others), "body": a[k], "e": EMAIL}
     return shell_top("%s: %s | %s" % (a["name"], SUB[k].lower(), NAME), "%s for %s." % (SUB[k], a["name"]), "/apps/%s/%s/" % (a["slug"], k), body)
 
 
@@ -253,38 +338,46 @@ def privacy(apps):
         elif a.get("privacy_url"):
             pol.append('<li><a href="%s">%s</a></li>' % (esc(a["privacy_url"]), esc(a["name"])))
     apps_part = ("<p>Policies for individual apps:</p><ul>%s</ul>" % "".join(pol)) if pol else "<p>Our first apps are not out yet. Each one will link to its own privacy policy when it is listed.</p>"
-    body = """<section class="intro"><div class="in">
+    body = """<section class="intro doc-hero"><div class="in">
+<p class="eyebrow">Minimal Style Publishing</p>
 <h1>Privacy</h1>
 <p class="lead">This website collects nothing about you.</p>
 </div></section>
-<section class="text"><div class="in prose">
+<section class="text"><div class="in"><div class="prose">
 <h2>This website</h2>
 <p>The site has no accounts, forms, cookies, analytics, advertising or trackers. We do not collect, store or sell personal information about visitors. It loads no scripts and no fonts or files from other companies.</p>
 <p>The site is hosted by GitHub Pages. As with any web host, GitHub may keep standard server logs, such as IP addresses, when pages are requested. We do not receive or use those logs. See <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</p>
 <h2>Email</h2>
-<p>If you email <a href="mailto:%s">%s</a>, we use your address and message only to reply to you.</p>
+<p>If you email <a href="mailto:%(e)s">%(e)s</a>, we use your address and message only to reply to you.</p>
 <h2>Our apps</h2>
 <p>This policy covers only this website. Each app has its own privacy policy, and that policy governs the app.</p>
-%s
+%(apps)s
 <h2>Changes</h2>
-<p>If this policy changes, the new version will be posted here. Last updated %s.</p>
-</div></section>
-""" % (EMAIL, EMAIL, apps_part, UPDATED)
+<p>If this policy changes, the new version will be posted here. Last updated %(u)s.</p>
+</div></div></section>
+""" % {"e": EMAIL, "apps": apps_part, "u": UPDATED}
     return shell_top("Privacy | " + NAME, "Privacy policy for the Minimal Style Publishing website.", "/privacy/", body)
 
 
 def contact():
-    body = """<section class="intro"><div class="in">
-<h1>Contact</h1>
+    body = """<section class="intro page-hero"><div class="in">
+<p class="eyebrow">Contact</p>
+<h1>Say hello.</h1>
 <p class="lead">Questions, support requests and press enquiries: send us an email.</p>
-<p class="row"><a class="btn" href="mailto:%s">%s</a></p>
+<div class="contact-card">
+<p class="contact-k">Email</p>
+<a class="contact-mail" href="mailto:%(e)s">%(e)s</a>
+<p class="contact-note">We read every message and reply as soon as we can.</p>
+<p class="row"><a class="btn" href="mailto:%(e)s">Write an email<span class="arr" aria-hidden="true">&rarr;</span></a></p>
+</div>
 </div></section>
-""" % (EMAIL, EMAIL)
+""" % {"e": EMAIL}
     return shell_top("Contact | " + NAME, "Contact Minimal Style Publishing.", "/contact/", body)
 
 
 def notfound():
-    body = """<section class="intro"><div class="in">
+    body = """<section class="intro page-hero"><div class="in">
+<p class="eyebrow">404</p>
 <h1>Page not found</h1>
 <p class="lead">There is nothing at this address.</p>
 <p class="row"><a class="btn" href="/">Back to the home page</a></p>

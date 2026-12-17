@@ -12,37 +12,88 @@
 <meta property="og:description" content="Minimal Style Publishing is a small independent publisher of simple, polished mobile games and apps.">
 <meta property="og:url" content="https://minimalstylepublishing.com/">
 <meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#f7f4ee">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="stylesheet" href="/style.css?v=5">
+<link rel="preload" href="/assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=6">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="head"><div class="in">
-<a class="word" href="/" aria-label="Minimal Style Publishing, home"><span>Minimal</span> Style Publishing</a>
+<a class="word" href="/" aria-label="Minimal Style Publishing, home"><img class="mark" src="/favicon.svg" alt="" width="34" height="34"><span class="word-t"><b>Minimal</b> Style Publishing</span></a>
 <nav aria-label="Main"><a href="/#apps">Apps</a><a href="/contact/">Contact</a></nav>
 </div></header>
 <main id="main">
-<section class="intro"><div class="in">
-<p class="eyebrow">Independent publisher</p>
-<h1>Simple, polished mobile games and apps.</h1>
-<p class="lead">Minimal Style Publishing is a small independent publisher of simple, polished mobile games and apps.</p>
+<section class="hero"><div class="in hero-grid">
+<div class="hero-copy">
+<p class="eyebrow">Independent game studio</p>
+<h1>Simple, polished <em>mobile games</em> and apps.</h1>
+<p class="lead">Minimal Style Publishing is a small independent publisher of simple, polished mobile games and apps, made with care for iPhone.</p>
+<p class="row"><a class="btn" href="#apps">Explore our apps<span class="arr" aria-hidden="true">&darr;</span></a><a class="btn alt" href="/contact/">Get in touch</a></p>
+</div>
+<div class="hero-fan" aria-label="Screenshots from our games">
+<figure class="fan-shot fan-1"><img src="/assets/apps/clappy-cat/01-garden.webp" alt="Clappy Cat gameplay in the garden: the tabby cat clapping a fly" width="720" height="1561"></figure>
+<figure class="fan-shot fan-2"><img src="/assets/apps/phi-bloom/03-bloom.webp" alt="A level 5 bloom in Phi Bloom, with Fibonacci spirals" width="720" height="1564"></figure>
+<figure class="fan-shot fan-3"><img src="/assets/apps/nap-spots/01-home.webp" alt="The Nap Spots home screen, with a cat asleep on a pink cushion" width="720" height="1564"></figure>
+</div>
 </div></section>
 <section class="apps-sec" id="apps"><div class="in">
-<h2>Our apps</h2>
-<ul class="apps">
-<li class="app"><div><h3><a href="/apps/clappy-cat/">Clappy Cat</a></h3><p class="tag">Available on iPhone</p><p>Tap to jump. Clap the bug. A one-tap timing game with 154 levels, 26 cats and one cat who just wants two hours of sleep.</p></div><p class="links"><a href="/apps/clappy-cat/">Details</a> <a href="https://apps.apple.com/us/app/clappy-cat/id6788900569">App Store</a> <a href="https://clappycat.com">Website</a></p></li>
-<li class="app"><div><h3><a href="/apps/winnow/">Winnow: Word Duel</a></h3><p class="tag">Coming soon to iPhone</p><p>Take turns shrinking the dictionary until your opponent can&#x27;t name a word.</p></div><p class="links"><a href="/apps/winnow/">Details</a></p></li>
-<li class="app"><div><h3><a href="/apps/lamplight-mine/">Lamplight Mine</a></h3><p class="tag">Coming soon to iPhone</p><p>A side-on dig for gems: sound the rock, free each gem without cracking it, and decide how deep to push.</p></div><p class="links"><a href="/apps/lamplight-mine/">Details</a></p></li>
-<li class="app"><div><h3><a href="/apps/phi-bloom/">Phi Bloom</a></h3><p class="tag">Available on iPhone</p><p>Tap on the golden angle. Plant each seed 137.5° from the last and grow real Fibonacci spirals, one tap at a time.</p></div><p class="links"><a href="/apps/phi-bloom/">Details</a> <a href="https://apps.apple.com/us/app/phi-bloom/id6847935787">App Store</a></p></li>
-<li class="app"><div><h3><a href="/apps/nap-spots/">Nap Spots</a></h3><p class="tag">Coming soon to iPhone</p><p>A cozy cat logic puzzle: one cat in every row, column and cushion, and no two cats touching.</p></div><p class="links"><a href="/apps/nap-spots/">Details</a></p></li>
+<div class="sec-head"><div><p class="eyebrow">The catalog</p><h2>Our apps</h2></div><p class="sec-count">5 apps &middot; 2 available now</p></div>
+<ul class="cards">
+<li class="card">
+<div class="card-body">
+<div class="card-head"><img class="card-icon" src="/assets/apps/clappy-cat/icon.webp" alt="" width="64" height="64"><div class="card-title"><h3><a href="/apps/clappy-cat/">Clappy Cat</a></h3><span class="badge is-live">Available on iPhone</span></div></div>
+<p class="card-tag">Tap to jump. Clap the bug. A one-tap timing game with 154 levels, 26 cats and one cat who just wants two hours of sleep.</p>
+<p class="card-actions"><a class="btn btn-sm" href="https://apps.apple.com/us/app/clappy-cat/id6788900569"><svg class="ico-apple" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M16.37 12.78c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.75 2.27-1.6 2.78-.41 6.89 1.15 9.15.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.78.74 3 .72 1.24-.02 2.02-1.12 2.78-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.43-3.67zM14.1 5.98c.63-.77 1.06-1.83.94-2.9-.91.04-2.02.61-2.67 1.37-.59.68-1.1 1.76-.96 2.8 1.02.08 2.05-.52 2.69-1.27z"/></svg><span>App Store</span></a> <a class="btn btn-sm alt" href="/apps/clappy-cat/">Learn more<span class="arr" aria-hidden="true">&rarr;</span></a> <a class="card-link" href="https://clappycat.com">Website<span class="arr" aria-hidden="true">&nearr;</span></a></p>
+</div>
+<a class="card-shot" href="/apps/clappy-cat/" tabindex="-1" aria-hidden="true"><img src="/assets/apps/clappy-cat/01-garden.webp" alt="" width="720" height="1561" loading="lazy"></a>
+</li>
+<li class="card">
+<div class="card-body">
+<div class="card-head"><img class="card-icon" src="/assets/apps/winnow/icon.webp" alt="" width="64" height="64"><div class="card-title"><h3><a href="/apps/winnow/">Winnow: Word Duel</a></h3><span class="badge is-soon">Coming soon to iPhone</span></div></div>
+<p class="card-tag">Take turns shrinking the dictionary until your opponent can&#x27;t name a word.</p>
+<p class="card-actions"><a class="btn btn-sm " href="/apps/winnow/">Learn more<span class="arr" aria-hidden="true">&rarr;</span></a></p>
+</div>
+<a class="card-shot" href="/apps/winnow/" tabindex="-1" aria-hidden="true"><img src="/assets/apps/winnow/01-start.webp" alt="" width="780" height="1688" loading="lazy"></a>
+</li>
+<li class="card">
+<div class="card-body">
+<div class="card-head"><img class="card-icon" src="/assets/apps/lamplight-mine/icon.webp" alt="" width="64" height="64"><div class="card-title"><h3><a href="/apps/lamplight-mine/">Lamplight Mine</a></h3><span class="badge is-soon">Coming soon to iPhone</span></div></div>
+<p class="card-tag">A side-on dig for gems: sound the rock, free each gem without cracking it, and decide how deep to push.</p>
+<p class="card-actions"><a class="btn btn-sm " href="/apps/lamplight-mine/">Learn more<span class="arr" aria-hidden="true">&rarr;</span></a></p>
+</div>
+<a class="card-shot" href="/apps/lamplight-mine/" tabindex="-1" aria-hidden="true"><img src="/assets/apps/lamplight-mine/01-mine.webp" alt="" width="720" height="1558" loading="lazy"></a>
+</li>
+<li class="card">
+<div class="card-body">
+<div class="card-head"><img class="card-icon" src="/assets/apps/phi-bloom/icon.webp" alt="" width="64" height="64"><div class="card-title"><h3><a href="/apps/phi-bloom/">Phi Bloom</a></h3><span class="badge is-live">Available on iPhone</span></div></div>
+<p class="card-tag">Tap on the golden angle. Plant each seed 137.5° from the last and grow real Fibonacci spirals, one tap at a time.</p>
+<p class="card-actions"><a class="btn btn-sm" href="https://apps.apple.com/us/app/phi-bloom/id6847935787"><svg class="ico-apple" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M16.37 12.78c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.75 2.27-1.6 2.78-.41 6.89 1.15 9.15.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.78.74 3 .72 1.24-.02 2.02-1.12 2.78-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.43-3.67zM14.1 5.98c.63-.77 1.06-1.83.94-2.9-.91.04-2.02.61-2.67 1.37-.59.68-1.1 1.76-.96 2.8 1.02.08 2.05-.52 2.69-1.27z"/></svg><span>App Store</span></a> <a class="btn btn-sm alt" href="/apps/phi-bloom/">Learn more<span class="arr" aria-hidden="true">&rarr;</span></a></p>
+</div>
+<a class="card-shot" href="/apps/phi-bloom/" tabindex="-1" aria-hidden="true"><img src="/assets/apps/phi-bloom/03-bloom.webp" alt="" width="720" height="1564" loading="lazy"></a>
+</li>
+<li class="card">
+<div class="card-body">
+<div class="card-head"><img class="card-icon" src="/assets/apps/nap-spots/icon.webp" alt="" width="64" height="64"><div class="card-title"><h3><a href="/apps/nap-spots/">Nap Spots</a></h3><span class="badge is-soon">Coming soon to iPhone</span></div></div>
+<p class="card-tag">A cozy cat logic puzzle: one cat in every row, column and cushion, and no two cats touching.</p>
+<p class="card-actions"><a class="btn btn-sm " href="/apps/nap-spots/">Learn more<span class="arr" aria-hidden="true">&rarr;</span></a></p>
+</div>
+<a class="card-shot" href="/apps/nap-spots/" tabindex="-1" aria-hidden="true"><img src="/assets/apps/nap-spots/01-home.webp" alt="" width="720" height="1564" loading="lazy"></a>
+</li>
 </ul>
+</div></section>
+<section class="studio"><div class="in studio-grid">
+<div><p class="eyebrow">About the studio</p><h2>Small studio, careful games.</h2></div>
+<div class="studio-copy"><p>Every game we publish is built around one clear idea and made to feel good in the hand. Questions, support requests and press enquiries are always welcome.</p>
+<p class="row"><a class="btn alt" href="mailto:support@minimalstylepublishing.com">support@minimalstylepublishing.com</a></p></div>
 </div></section>
 </main>
 <footer class="foot"><div class="in">
-<p>&copy; 2026 Minimal Style Publishing</p>
-<nav aria-label="Footer"><a href="/privacy/">Privacy</a><a href="/contact/">Contact</a></nav>
+<div class="foot-brand"><img class="mark" src="/favicon.svg" alt="" width="30" height="30"><div><p class="foot-name">Minimal Style Publishing</p><p class="foot-copy">&copy; 2026 Minimal Style Publishing</p></div></div>
+<nav aria-label="Footer"><a href="/#apps">Apps</a><a href="/privacy/">Privacy</a><a href="/contact/">Contact</a><a href="mailto:support@minimalstylepublishing.com">support@minimalstylepublishing.com</a></nav>
 </div></footer>
 </body>
 </html>
