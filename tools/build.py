@@ -20,7 +20,7 @@ NAME = "Minimal Style Publishing"
 EMAIL = "support@minimalstylepublishing.com"
 YEAR = 2026
 UPDATED = "December 15, 2026"
-CSS_V = "4"
+CSS_V = "5"
 ADS = "google.com, pub-6975433244908534, DIRECT, f08c47fec0942fa0\n"
 
 def T(name):
@@ -93,8 +93,12 @@ APPS = [
         "slug": "phi-bloom",
         "name": "Phi Bloom",
         "tagline": "Tap on the golden angle. Plant each seed 137.5° from the last and grow real Fibonacci spirals, one tap at a time.",
-        "status": "coming-soon",
+        "status": "live",
         "platform": "iPhone",
+        # Verified live via https://itunes.apple.com/lookup?id=6847935787 on December 17, 2026.
+        "store_url": "https://apps.apple.com/us/app/phi-bloom/id6847935787",
+        # The sections below are a full landing page (hero included), so the default app intro is skipped.
+        "landing": True,
         "sections": T("phi-bloom/page.html"),
         "privacy": T("phi-bloom/privacy.html"),
         "terms": T("phi-bloom/terms.html"),
@@ -205,6 +209,8 @@ def home(apps):
 
 
 def app_page(a):
+    if a.get("landing"):
+        return shell_top("%s | %s" % (a["name"], NAME), "%s. Published by %s." % (a["tagline"], NAME), "/apps/%s/" % a["slug"], a.get("sections", ""))
     sub = ['<li><a href="/apps/%s/%s/">%s</a></li>' % (a["slug"], k, SUB[k]) for k in SUB if a.get(k)]
     ext = []
     if a.get("store_url"):

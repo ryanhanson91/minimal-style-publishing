@@ -100,3 +100,45 @@ h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.1;margin:0;lette
 .intro:has(+ .text) .lead{margin-top:14px}
 /* Pages with exactly four screenshots: 2 x 2 on phones, one row of 4 on wider screens */
 @media (min-width:760px){.shots-4{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+/* Phi Bloom landing page */
+.pb-hero{background-color:#140a24;color:#ffffff;padding:28px 0 32px}
+.pb-hero a{color:#ffffff}
+.pb-hero .crumb{margin-bottom:16px}
+.pb-hero .eyebrow{color:#f6c453;margin-bottom:4px}
+.pb-hero h1{color:#ffffff}
+.pb-hero .lead{color:#ece4f6}
+.pb-title{display:flex;align-items:center;gap:16px;margin-bottom:18px}
+.pb-title h1{margin-bottom:0}
+.pb-icon{width:76px;height:76px;border-radius:18px;display:block;flex:none;border:1px solid #4a3a66}
+.pb-hero .btn.pb-dl,.pb-get .btn.pb-dl{background-color:#f6c453;border-color:#f6c453;color:#140a24;font-size:1.05rem;padding:14px 22px}
+.pb-hero .btn.pb-dl:hover,.pb-get .btn.pb-dl:hover{background-color:#ffd978;border-color:#ffd978;color:#140a24}
+.pb-android-note{display:inline-block;margin:16px 0 0;padding:6px 12px;border:1px solid #8d7bb0;border-radius:999px;font-size:.9rem;font-weight:700;color:#ffffff}
+.pb-hero .plain{margin-top:18px}
+.pb-hero .plain a{color:#ffffff}
+.pb-hero-shot{display:none;margin:0}
+.pb-hero-shot img{width:100%;height:auto;display:block;border-radius:22px;border:1px solid #4a3a66}
+.pb-shots-sec{padding:32px 0 8px}
+.pb-shots-sec h2{font-size:1.6rem;margin-bottom:16px}
+.pb-shots{grid-template-columns:repeat(2,minmax(0,1fr))}
+.pb-shots figure:last-child{grid-column:1 / -1;width:calc(50% - 6px);justify-self:center}
+.pb-info{padding-top:20px;padding-bottom:36px}
+.pb-get{background-color:#140a24;color:#ffffff;padding:32px 0 36px}
+.pb-get h2{color:#ffffff;font-size:1.9rem;margin-bottom:8px}
+.pb-get p{margin:0;color:#ece4f6}
+.pb-get .row{margin-top:18px}
+.pb-get-grid{display:grid;gap:20px}
+.pb-android{border:1px solid #8d7bb0;border-radius:14px;padding:18px 18px 20px}
+.pb-android h3{color:#ffffff;font-size:1.3rem;margin:8px 0 6px}
+.pb-pill{display:inline-block!important;padding:3px 10px;border-radius:999px;background-color:#f6c453;color:#140a24!important;font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.pb-help{padding:8px 0 40px}
+.pb-help h2{margin-top:20px}
+@media (min-width:760px){
+  .pb-hero{padding:56px 0 60px}
+  .pb-hero-grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:48px;align-items:center}
+  .pb-hero-shot{display:block}
+  .pb-icon{width:96px;height:96px;border-radius:22px}
+  .pb-shots{grid-template-columns:repeat(5,minmax(0,1fr))}
+  .pb-shots figure:last-child{grid-column:auto;width:auto}
+  .pb-get-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+}
