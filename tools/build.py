@@ -34,8 +34,9 @@ APPS = [
         "slug": "clappy-cat",
         "name": "Clappy Cat",
         "tagline": "Tap to jump. Clap the bug. A one-tap timing game with 154 levels, 26 cats and one cat who just wants two hours of sleep.",
-        "status": "coming-soon",
+        "status": "live",
         "platform": "iPhone",
+        "store_url": "https://apps.apple.com/us/app/clappy-cat/id6788900569",
         "site": "https://clappycat.com",
         "privacy_url": "https://clappycat.com/privacy/",
         # Extra content for this app's own page. Images in assets/apps/clappy-cat/ are real game screenshots.
@@ -214,7 +215,7 @@ def app_page(a):
     sub = ['<li><a href="/apps/%s/%s/">%s</a></li>' % (a["slug"], k, SUB[k]) for k in SUB if a.get(k)]
     ext = []
     if a.get("store_url"):
-        ext.append('<a class="btn" href="%s">View on the App Store</a>' % esc(a["store_url"]))
+        ext.append('<a class="btn" href="%s">%s</a>' % (esc(a["store_url"]), "Download on the App Store" if a["slug"] == "clappy-cat" else "View on the App Store"))
     if a.get("site"):
         ext.append('<a class="btn alt" href="%s">Visit website</a>' % esc(a["site"]))
     body = """<section class="intro"><div class="in">
