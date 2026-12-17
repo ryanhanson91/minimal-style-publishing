@@ -25,7 +25,7 @@ ADS = "google.com, pub-6975433244908534, DIRECT, f08c47fec0942fa0\n"
 
 # Real app icons (256px copies of each game's own App Store icon) and one real screenshot per game, for the home page.
 SHOWCASE = {
-    "clappy-cat": ("/assets/apps/clappy-cat/01-garden.webp", "Clappy Cat gameplay in the garden: the tabby cat clapping a fly", 720, 1561),
+    "clappy-cat": ("/assets/apps/clappy-cat/01-garden.webp", "Clappy Cat gameplay in the garden: the tabby cat clapping a fly", 720, 1564),
     "winnow": ("/assets/apps/winnow/01-start.webp", "Winnow at the start of a round, with four rule cards", 780, 1688),
     "lamplight-mine": ("/assets/apps/lamplight-mine/01-mine.webp", "Lamplight Mine: the miner digging underground with a lamp", 720, 1558),
     "phi-bloom": ("/assets/apps/phi-bloom/03-bloom.webp", "A level 5 bloom in Phi Bloom, with Fibonacci spirals", 720, 1564),
@@ -55,12 +55,12 @@ APPS = [
         "privacy_url": "https://clappycat.com/privacy/",
         # Extra content for this app's own page. Images in assets/apps/clappy-cat/ are real game screenshots.
         "sections": """<section class="app-shots" aria-label="Screenshots"><div class="in shots">
-<figure><img src="/assets/apps/clappy-cat/01-garden.webp" alt="Clappy Cat gameplay in the garden: the tabby cat clapping a fly" width="720" height="1561"></figure>
-<figure><img src="/assets/apps/clappy-cat/03-pirate-ship.webp" alt="Clappy Cat gameplay on the pirate ship" width="720" height="1561"></figure>
-<figure><img src="/assets/apps/clappy-cat/09-level-map.webp" alt="The Clappy Cat level map for the Home Turf area" width="720" height="1561"></figure>
-<figure><img src="/assets/apps/clappy-cat/10-cats.webp" alt="The Clappy Cat cats screen" width="720" height="1561"></figure>
-<figure><img src="/assets/apps/clappy-cat/12-comic-two-hours-of-sleep.webp" alt="A Clappy Cat comic: the cat says, Two hours of sleep. That is ALL I ask." width="720" height="1557"></figure>
-<figure><img src="/assets/apps/clappy-cat/04-moon-astro-cat.webp" alt="Clappy Cat gameplay on the Moon with Astro Cat" width="720" height="1561"></figure>
+<figure><img src="/assets/apps/clappy-cat/02-pirate-ship.webp" alt="Clappy Cat gameplay on the pirate ship with Captain Cat" width="720" height="1564"></figure>
+<figure><img src="/assets/apps/clappy-cat/03-glowcap-grove.webp" alt="Clappy Cat gameplay in Glowcap Grove with Bengal cat" width="720" height="1564"></figure>
+<figure><img src="/assets/apps/clappy-cat/04-level-map.webp" alt="The Clappy Cat level map for the Home Turf area and seasonal holiday levels" width="720" height="1564"></figure>
+<figure><img src="/assets/apps/clappy-cat/05-cats.webp" alt="The Clappy Cat cats screen showing playable cats and their abilities" width="720" height="1564"></figure>
+<figure><img src="/assets/apps/clappy-cat/06-moon.webp" alt="Clappy Cat gameplay on the Moon with Astro Cat" width="720" height="1564"></figure>
+<figure><img src="/assets/apps/clappy-cat/07-christmas-market.webp" alt="Clappy Cat seasonal gameplay at the Christmas market with Santa Claws" width="720" height="1564"></figure>
 </div></section>
 <section class="app-info"><div class="in app-prose">
 <h2>One tap. That's the whole game.</h2>
@@ -287,12 +287,9 @@ def app_page(a):
         ext.append('<a class="btn alt" href="%s">Visit website<span class="arr" aria-hidden="true">&nearr;</span></a>' % esc(a["site"]))
     shot = SHOWCASE.get(a["slug"])
     art = ""
-    if shot and a["slug"] != "clappy-cat":
+    if shot:
         art = ('<figure class="app-hero-shot"><img src="%s" alt="%s" width="%d" height="%d"></figure>'
                % (shot[0], esc(shot[1]), shot[2], shot[3]))
-    elif a["slug"] == "clappy-cat":
-        art = ('<figure class="app-hero-shot"><img src="/assets/apps/clappy-cat/01-garden.webp" alt="%s" width="720" height="1561"></figure>'
-               % esc(SHOWCASE["clappy-cat"][1]))
     body = """<section class="intro app-hero"><div class="in app-hero-grid%(na)s">
 <div class="app-hero-copy">
 <p class="crumb"><a href="/#apps"><span aria-hidden="true">&larr;</span> All apps</a></p>
