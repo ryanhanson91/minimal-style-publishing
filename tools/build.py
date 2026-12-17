@@ -114,6 +114,8 @@ APPS = [
         "store_url": "https://apps.apple.com/us/app/phi-bloom/id6847935787",
         # The sections below are a full landing page (hero included), so the default app intro is skipped.
         "landing": True,
+        "landing_desc": "Tap on the golden angle. Four rhythm games grown from φ: Bloom is free, and Nautilus, Galaxy and Helix unlock with a one-time purchase",
+        "extra_css": "/assets/apps/phi-bloom/phi-bloom-1-1.css?v=1",
         "sections": T("phi-bloom/page.html"),
         "privacy": T("phi-bloom/privacy.html"),
         "terms": T("phi-bloom/terms.html"),
@@ -279,7 +281,12 @@ def sub_links(a, cls="plain"):
 
 def app_page(a):
     if a.get("landing"):
-        return shell_top("%s | %s" % (a["name"], NAME), "%s. Published by %s." % (a["tagline"], NAME), "/apps/%s/" % a["slug"], a.get("sections", ""))
+        # landing_desc lets a custom landing page set its own meta description without changing the home-page card tagline.
+        desc = a.get("landing_desc", a["tagline"])
+        html = shell_top("%s | %s" % (a["name"], NAME), "%s. Published by %s." % (desc, NAME), "/apps/%s/" % a["slug"], a.get("sections", ""))
+        if a.get("extra_css"):
+            html = html.replace("</head>", '<link rel="stylesheet" href="%s">\n</head>' % a["extra_css"], 1)
+        return html
     ext = []
     if a.get("store_url"):
         ext.append(store_btn(a))

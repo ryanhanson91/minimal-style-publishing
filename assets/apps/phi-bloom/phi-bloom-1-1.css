@@ -1,0 +1,16 @@
+/* Phi Bloom 1.1: four experiences and an 8-screenshot gallery */
+.pb-xp-sec{padding:32px 0 8px}
+.pb-xp-sec h2{font-size:1.6rem;margin-bottom:16px}
+.pb-xp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.pb-xp-card{background-color:#140a24;color:#ffffff;border:1px solid #4a3a66;border-radius:16px;padding:12px 12px 14px}
+.pb-xp-card img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;display:block;border-radius:12px;margin-bottom:10px}
+.pb-xp-card h3{color:#ffffff;font-size:1.3rem;margin:2px 0 4px}
+.pb-xp-card p{margin:0;color:#ece4f6;font-size:.95rem;line-height:1.45}
+.pb-xp-card .pb-xp-tag{color:#f6c453;font-size:.74rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.pb-xp-note{margin:16px 0 0;color:#2a2a2a;max-width:42rem}
+.pb-shots-8{grid-template-columns:repeat(2,minmax(0,1fr))}
+.pb-shots-8 figure:last-child{grid-column:auto;width:auto}
+@media (min-width:760px){
+  .pb-xp{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+  .pb-shots-8{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
