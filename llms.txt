@@ -36,6 +36,9 @@ The studio site lists each game and app, whether it is live on the App Store or 
 - [Tally for Cal'ies](https://minimalstylepublishing.com/apps/tally/): Snap a meal, scan a barcode or just type what you ate. Tally learns your usuals and keeps calorie counting quick. Status: Coming soon.
   - Privacy: https://minimalstylepublishing.com/apps/tally/privacy/
   - Support: https://minimalstylepublishing.com/apps/tally/support/
+- [StoryWeave](https://minimalstylepublishing.com/apps/storyweave/): Capture ideas freely, then weave them into storyboards, timelines, characters and lore. Status: Coming soon.
+  - Privacy: https://minimalstylepublishing.com/apps/storyweave/privacy/
+  - Support: https://minimalstylepublishing.com/apps/storyweave/support/
 
 ## Blog
 

@@ -59,6 +59,8 @@ APPS = [
      "image": "/assets/apps/the-deep/1-type-anything.webp"},
     {"slug": "tally", "name": "Tally for Cal'ies", "kind": "Calorie counter", "status": "soon",
      "tagline": "Snap a meal, scan a barcode or just type what you ate. Tally learns your usuals and keeps calorie counting quick."},
+    {"slug": "storyweave", "name": "StoryWeave", "kind": "Creative writing studio", "status": "soon",
+     "tagline": "Capture ideas freely, then weave them into storyboards, timelines, characters and lore."},
 ]
 
 
