@@ -4,6 +4,8 @@
   python3 tools/build.py                      write pages into the repo root
   python3 tools/build.py --out DIR [--demo]   write a preview copy elsewhere (--demo adds a fake app)
 
+BLOG: add a Markdown file in blog/posts/ and rerun. See blog/README.md.
+
 ADDING AN APP: append one dict to APPS and rerun. Fields:
   slug, name, tagline, status ("coming-soon" or "live"), platform
   store_url  real store link; required when status is "live"; never guess one
@@ -12,15 +14,18 @@ ADDING AN APP: append one dict to APPS and rerun. Fields:
                             is built only when its text is supplied here.
 No text is ever generated for you, so no legal page can appear without real wording.
 """
-import argparse, html, os, shutil
+import argparse, html, os, shutil, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import blog as bloglib
+
 SITE = "https://minimalstylepublishing.com"
 NAME = "Minimal Style Publishing"
 EMAIL = "support@minimalstylepublishing.com"
 YEAR = 2026
 UPDATED = "December 15, 2026"
-CSS_V = "6"
+CSS_V = "7"
 ADS = "google.com, pub-6975433244908534, DIRECT, f08c47fec0942fa0\n"
 
 # Real app icons (256px copies of each game's own App Store icon) and one real screenshot per game, for the home page.
@@ -53,6 +58,7 @@ APPS = [
         "store_url": "https://apps.apple.com/us/app/clappy-cat/id6788900569",
         "site": "https://clappycat.com",
         "privacy_url": "https://clappycat.com/privacy/",
+        "support_url": "https://clappycat.com/support/",
         # Extra content for this app's own page. Images in assets/apps/clappy-cat/ are real game screenshots.
         "sections": """<section class="app-shots" aria-label="Screenshots"><div class="in shots">
 <figure><img src="/assets/apps/clappy-cat/02-pirate-ship.webp" alt="Clappy Cat gameplay on the pirate ship with Captain Cat" width="720" height="1564"></figure>
@@ -158,7 +164,11 @@ def status(a):
     return ("Available on " if a["status"] == "live" else "Coming soon to ") + a["platform"]
 
 
-def shell_top(title, desc, path, body, robots=""):
+def shell_top(title, desc, path, body, robots="", extra_head="", jsonld="", og_type="website", twitter_card="summary"):
+    extra = extra_head
+    if extra and not extra.startswith("\n"):
+        extra = "\n" + extra
+    ld = ("\n" + jsonld) if jsonld else ""
     return """<!doctype html>
 <html lang="en">
 <head>
@@ -167,35 +177,39 @@ def shell_top(title, desc, path, body, robots=""):
 <title>%(t)s</title>
 <meta name="description" content="%(d)s">
 <link rel="canonical" href="%(u)s">
-<meta property="og:type" content="website">
+<meta property="og:type" content="%(og)s">
 <meta property="og:site_name" content="%(n)s">
 <meta property="og:title" content="%(t)s">
 <meta property="og:description" content="%(d)s">
 <meta property="og:url" content="%(u)s">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="%(tw)s">
+<meta name="twitter:title" content="%(t)s">
+<meta name="twitter:description" content="%(d)s">
 <meta name="theme-color" content="#f7f4ee">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Minimal Style Publishing Blog" href="https://minimalstylepublishing.com/blog/rss.xml">
 <link rel="preload" href="/assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/style.css?v=%(v)s">%(r)s
+<link rel="stylesheet" href="/style.css?v=%(v)s">%(x)s%(r)s%(ld)s
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="head"><div class="in">
 <a class="word" href="/" aria-label="%(n)s, home"><img class="mark" src="/favicon.svg" alt="" width="34" height="34"><span class="word-t"><b>Minimal</b> Style Publishing</span></a>
-<nav aria-label="Main"><a href="/#apps">Apps</a><a href="/contact/">Contact</a></nav>
+<nav aria-label="Main"><a href="/#apps">Apps</a><a href="/blog/">Blog</a><a href="/contact/">Contact</a></nav>
 </div></header>
 <main id="main">
 %(b)s</main>
 <footer class="foot"><div class="in">
 <div class="foot-brand"><img class="mark" src="/favicon.svg" alt="" width="30" height="30"><div><p class="foot-name">%(n)s</p><p class="foot-copy">&copy; %(y)s %(n)s</p></div></div>
-<nav aria-label="Footer"><a href="/#apps">Apps</a><a href="/privacy/">Privacy</a><a href="/contact/">Contact</a><a href="mailto:%(e)s">%(e)s</a></nav>
+<nav aria-label="Footer"><a href="/#apps">Apps</a><a href="/blog/">Blog</a><a href="/privacy/">Privacy</a><a href="/contact/">Contact</a><a href="mailto:%(e)s">%(e)s</a></nav>
 </div></footer>
 </body>
 </html>
-""" % {"t": esc(title), "d": esc(desc), "u": SITE + path, "n": NAME, "v": CSS_V, "r": robots, "b": body, "y": YEAR, "e": EMAIL}
+""" % {"t": esc(title), "d": esc(desc), "u": SITE + path, "n": NAME, "v": CSS_V, "r": robots, "b": body, "y": YEAR, "e": EMAIL,
+       "x": extra, "ld": ld, "og": og_type, "tw": twitter_card}
 
 
 def icon_img(a, cls, size):
@@ -237,7 +251,7 @@ def app_card(a):
             "t": esc(a["tagline"]), "a": " ".join(actions), "m": media}
 
 
-def home(apps):
+def home(apps, posts=None):
     if apps:
         block = '<ul class="cards">\n%s\n</ul>' % "\n".join(app_card(a) for a in apps)
     else:
@@ -265,13 +279,34 @@ def home(apps):
 <div class="sec-head"><div><p class="eyebrow">The catalog</p><h2>Our apps</h2></div><p class="sec-count">%(n)d apps &middot; %(l)d available now</p></div>
 %(block)s
 </div></section>
+%(blog)s
 <section class="studio"><div class="in studio-grid">
 <div><p class="eyebrow">About the studio</p><h2>Small studio, careful games.</h2></div>
 <div class="studio-copy"><p>Every game we publish is built around one clear idea and made to feel good in the hand. Questions, support requests and press enquiries are always welcome.</p>
 <p class="row"><a class="btn alt" href="mailto:%(e)s">%(e)s</a></p></div>
 </div></section>
-""" % {"fan": "\n".join(fan), "n": len(apps), "l": live, "block": block, "e": EMAIL}
+""" % {"fan": "\n".join(fan), "n": len(apps), "l": live, "block": block, "e": EMAIL, "blog": home_blog(posts or [])}
     return shell_top("Minimal Style Publishing", "Minimal Style Publishing is a small independent publisher of simple, polished mobile games and apps.", "/", body)
+
+
+def home_blog(posts):
+    if not posts:
+        return ""
+    items = []
+    for p in posts[:3]:
+        items.append(
+            '<li><p class="blog-card-meta"><time datetime="%s">%s</time></p>'
+            '<h3><a href="%s">%s</a></h3><p>%s</p></li>'
+            % (p["date"], bloglib.pretty_date(p["date"]), p["path"], esc(p["title"]), esc(p["description"]))
+        )
+    return """<section class="home-blog"><div class="in">
+<div class="sec-head"><div><p class="eyebrow">Journal</p><h2>From the blog</h2></div>
+<p class="sec-count"><a href="/blog/">All articles</a></p></div>
+<ul class="home-blog-list">
+%s
+</ul>
+</div></section>
+""" % "\n".join(items)
 
 
 def sub_links(a, cls="plain"):
@@ -416,7 +451,10 @@ def main():
             urls.append("/" + rel[:-len("index.html")])
         print("  wrote", rel)
 
-    w("index.html", home(apps), True)
+    posts = bloglib.load_posts(os.path.join(ROOT, "blog", "posts"))
+    apps_by_slug = {a["slug"]: a for a in apps}
+
+    w("index.html", home(apps, posts), True)
     w("privacy/index.html", privacy(apps), True)
     w("contact/index.html", contact(), True)
     w("404.html", notfound())
@@ -425,8 +463,32 @@ def main():
         for k in SUB:
             if a.get(k):
                 w("apps/%s/%s/index.html" % (a["slug"], k), sub_page(a, k), True)
+
+    w("blog/index.html", shell_top(
+        "Blog | " + NAME, bloglib.BLOG_DESC, "/blog/", bloglib.index_body(posts),
+        extra_head=bloglib.extra_head_blog("index"), jsonld=bloglib.index_jsonld(posts)), True)
+    keep = set()
+    for p in posts:
+        keep.add(p["slug"])
+        twitter = "summary_large_image" if p.get("image") else "summary"
+        extra = bloglib.extra_head_blog("article", p)
+        # extra_head_blog already emits og:type and twitter:card for articles; drop the duplicates from the shell defaults by leaving extra after them.
+        w("blog/%s/index.html" % p["slug"], shell_top(
+            "%s | %s" % (p["title"], NAME), p["description"], p["path"],
+            bloglib.article_body(p, apps_by_slug),
+            extra_head=extra, jsonld=bloglib.article_jsonld(p, apps_by_slug),
+            og_type="article", twitter_card=twitter), True)
+    blog_root = os.path.join(out, "blog")
+    if os.path.isdir(blog_root):
+        for name in os.listdir(blog_root):
+            path = os.path.join(blog_root, name)
+            if os.path.isdir(path) and name not in keep and name != "posts":
+                shutil.rmtree(path)
+                print("  removed stale", "blog/" + name)
+    w("blog/rss.xml", bloglib.rss(posts))
+    w("llms.txt", bloglib.llms_txt(apps, posts))
     w("app-ads.txt", ADS)
-    w("robots.txt", "User-agent: *\nAllow: /\n\nSitemap: %s/sitemap.xml\n" % SITE)
+    w("robots.txt", bloglib.robots_txt())
     w("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n%s</urlset>\n'
       % "".join("  <url><loc>%s%s</loc></url>\n" % (SITE, u) for u in urls))
 
