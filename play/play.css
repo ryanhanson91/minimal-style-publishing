@@ -1,0 +1,19 @@
+/* Play pages. Loaded after /assets/style.css. */
+.play-hero{padding:clamp(36px,6vw,72px) 0 12px}
+.play-hero h1{font-size:clamp(2.2rem,5vw,3.6rem);max-width:16ch}
+.play-grid{display:grid;gap:20px;padding:12px 0 64px}
+@media (min-width:760px){.play-grid{grid-template-columns:1fr 1fr}}
+.play-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:12px}
+.play-card h2{font-size:1.8rem;margin:0}
+.play-card p{margin:0;color:#4a423a}
+.play-card .row{margin-top:8px}
+.cta-banner{margin:28px 0 8px;background:var(--forest);color:#f6f1e8;border-radius:var(--r);padding:22px 24px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+.cta-banner p{margin:0;max-width:38rem;color:#efe7da}
+.cta-banner .btn{background:#f6f1e8;color:var(--ink);border-color:#f6f1e8}
+.cta-banner .btn:hover{background:#fff;color:var(--ink)}
+.faq{padding:8px 0 64px}
+.faq h2{margin-bottom:16px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 18px;margin:0 0 10px}
+.faq summary{cursor:pointer;font-weight:600;color:var(--ink)}
+.faq details p{margin:10px 0 0;color:#4a423a}
+.note{font-size:.92rem;color:var(--muted)}

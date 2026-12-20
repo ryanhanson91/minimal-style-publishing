@@ -1,0 +1,11 @@
+.clap-wrap{padding:8px 0 28px}
+.clap-stage{background:#1a2430;border-radius:28px;overflow:hidden;border:1px solid #2c3a4c;box-shadow:var(--shadow);position:relative;max-width:420px;margin:0 auto}
+.clap-stage canvas{display:block;width:100%;height:auto;touch-action:none;background:#7ec8f0}
+.clap-hud{display:flex;justify-content:space-between;gap:12px;max-width:420px;margin:12px auto 0;font-weight:650}
+.clap-help{max-width:420px;margin:10px auto 0;text-align:center;color:var(--muted)}
+.clap-overlay{position:absolute;inset:0;display:grid;place-items:center;background:rgba(20,28,38,.55);color:#fff;text-align:center;padding:24px}
+.clap-overlay[hidden]{display:none}
+.clap-overlay h2{color:#fff;margin-bottom:8px}
+.clap-overlay p{margin:0 0 16px}
+.clap-end{max-width:640px;margin:24px auto 0}
+.clap-end[hidden]{display:none}

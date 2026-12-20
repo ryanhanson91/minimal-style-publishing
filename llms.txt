@@ -1,0 +1,26 @@
+# Minimal Style Publishing
+
+> Minimal Style Publishing is a small independent studio making simple, polished games and apps for iPhone.
+
+## Main pages
+- [Home](https://minimalstylepublishing.com/): studio catalog
+- [Play](https://minimalstylepublishing.com/play/): free browser games
+- [Tools](https://minimalstylepublishing.com/tools/): free browser tools
+- [Privacy](https://minimalstylepublishing.com/privacy/)
+- [Contact](https://minimalstylepublishing.com/contact/)
+
+## Free games
+- [Daily Cat Logic Puzzle](https://minimalstylepublishing.com/play/cat-puzzle/): free daily cat sudoku. One cat in every row, column, and colored cushion. Cats cannot touch, even diagonally. Each puzzle has one verified solution.
+- [Clappy Cat teaser](https://minimalstylepublishing.com/play/clappy-cat/): free 3-level one-tap browser demo. Tap to jump and clap bugs.
+
+## Free tools
+- [Word Duel helper](https://minimalstylepublishing.com/tools/word-duel-helper/): 5-letter Wordle / Word Duel pattern and letter helper
+- [Cozy puzzle finder](https://minimalstylepublishing.com/tools/cozy-puzzle-finder/): 4-question quiz recommending Nappy Cat, Phi Bloom, Clappy Cat, or Winnow
+- [Single-task focus timer](https://minimalstylepublishing.com/tools/single-task-timer/): Pomodoro and custom timer with a sound toggle
+
+## Apps
+- [Nappy Cat](https://minimalstylepublishing.com/apps/nappy-cat/): cozy cat logic puzzle, also known as Nap Spots. Live on the App Store.
+- [Phi Bloom](https://minimalstylepublishing.com/apps/phi-bloom/): Fibonacci rhythm game. Live on the App Store.
+- [Winnow: Word Duel](https://minimalstylepublishing.com/apps/winnow/): coming soon
+- [OneThing](https://minimalstylepublishing.com/apps/onething/): calm focus planner. Coming soon.
+- Clappy Cat: one-tap arcade game on the App Store at https://apps.apple.com/us/app/clappy-cat/id6788900569
