@@ -23,7 +23,7 @@ BLOG_DESC = (
     "Notes from Minimal Style Publishing on its iPhone games and apps: how they play, "
     "what is live on the App Store, and what is coming soon."
 )
-CSS_V = "2"
+CSS_V = "3"
 
 esc = html.escape
 
@@ -411,8 +411,8 @@ def page_shell(title, desc, path, body, extra_head="", jsonld="", og_type="websi
 <main id="main">
 %(b)s</main>
 <footer class="foot"><div class="wrap foot-in">
-<div class="foot-brand"><img src="/favicon.svg" alt="" width="32" height="32"><div><p class="foot-name">%(n)s</p><p class="foot-copy">&copy; 2026 %(n)s</p></div></div>
-<nav aria-label="Footer"><a href="/#apps">Apps</a><a href="/blog/">Blog</a><a href="/privacy/">Privacy</a><a href="/contact/">Contact</a><a href="mailto:%(e)s">%(e)s</a></nav>
+<div class="foot-brand"><img src="/favicon.svg" alt="" width="32" height="32"><div><p class="foot-name">%(n)s</p><p class="foot-copy">&copy; 2026 %(n)s. All rights reserved.</p></div></div>
+<nav aria-label="Footer"><a href="/#apps">Apps</a><a href="/blog/">Blog</a><a href="/privacy/">Privacy</a><a href="/contact/">Contact</a><a href="/copyright/">Copyright</a><a href="mailto:%(e)s">%(e)s</a></nav>
 </div></footer>
 </body>
 </html>
@@ -679,6 +679,7 @@ def llms_txt(posts):
         "",
         "- [Home](%s/)" % SITE,
         "- [Privacy](%s/privacy/)" % SITE,
+        "- [Copyright](%s/copyright/)" % SITE,
         "- [Contact](%s/contact/)" % SITE,
         "- Email: %s" % EMAIL,
         "- [Sitemap](%s/sitemap.xml)" % SITE,

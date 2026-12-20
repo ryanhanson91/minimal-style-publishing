@@ -49,6 +49,7 @@ The studio site lists each game and app, whether it is live on the App Store or 
 
 - [Home](https://minimalstylepublishing.com/)
 - [Privacy](https://minimalstylepublishing.com/privacy/)
+- [Copyright](https://minimalstylepublishing.com/copyright/)
 - [Contact](https://minimalstylepublishing.com/contact/)
 - Email: support@minimalstylepublishing.com
 - [Sitemap](https://minimalstylepublishing.com/sitemap.xml)

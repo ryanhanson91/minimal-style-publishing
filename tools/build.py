@@ -53,8 +53,7 @@ def html_pages():
 
 
 def ensure_blog_chrome(html, posts):
-    html = html.replace("/assets/style.css?v=1", "/assets/style.css?v=%s" % bloglib.CSS_V)
-    html = html.replace("/style.css?v=6", "/assets/style.css?v=%s" % bloglib.CSS_V)
+    html = re.sub(r'/assets/style\.css\?v=\d+', "/assets/style.css?v=%s" % bloglib.CSS_V, html)
     if 'rel="alternate" type="application/rss+xml"' not in html:
         html = html.replace(
             "</head>",
