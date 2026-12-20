@@ -348,20 +348,6 @@ h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.06;margin:0;lett
   .pb-get-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
 }
 
-/* Phones: keep Apps / Blog / Contact on one line without clipping */
-@media (max-width:599px){
-  .head .in{gap:8px}
-  .word{font-size:.98rem;gap:7px;min-width:0}
-  .word-t{white-space:nowrap}
-  .head nav{gap:0;flex:none}
-  .head nav a{padding:6px 6px;font-size:.86rem}
-}
-@media (max-width:430px){
-  .head .in{flex-wrap:wrap;row-gap:2px}
-  .head nav{width:100%;justify-content:flex-start}
-  .head nav a{padding:6px 8px 8px 0;font-size:.9rem}
-}
-
 /* Narrow phones (up to 389px): keep the header on one line without overflow */
 @media (max-width:389px){
   .in{padding-left:16px;padding-right:16px}
@@ -369,7 +355,7 @@ h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.06;margin:0;lett
   .word{font-size:.95rem;gap:7px}
   .word-t{white-space:nowrap}
   .head nav{gap:0}
-  .head nav a{padding:6px 8px 8px 0;font-size:.9rem}
+  .head nav a{padding:7px 6px;font-size:.9rem}
 }
 
 /* 320-344px screens: stack nothing, just tighten the header a little more */
@@ -381,80 +367,3 @@ h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.06;margin:0;lett
 }
 .doc-grid > *{min-width:0}
 .prose,.app-prose{overflow-wrap:break-word}
-
-/* Blog */
-.blog-hero{padding-bottom:12px}
-.blog-rss{margin:18px 0 0}
-.blog-index{padding:12px 0 80px}
-.blog-list{list-style:none;margin:0;padding:0;display:grid;gap:18px}
-.blog-card{display:grid;grid-template-columns:minmax(0,1fr) 168px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--shadow-sm)}
-.blog-card-body{padding:26px 24px 24px}
-.blog-card-meta{margin:0 0 10px;font-size:.86rem;font-weight:600;color:var(--mute)}
-.blog-card h2{font-size:clamp(1.45rem,2.4vw,1.9rem);margin:0 0 10px}
-.blog-card h2 a{color:var(--ink);text-decoration:none}
-.blog-card h2 a:hover{color:var(--accent)}
-.blog-card p{margin:0;color:var(--mute)}
-.blog-card-more{margin-top:16px!important}
-.blog-card-more a{font-weight:650;text-decoration:none}
-.blog-card-shot{display:block;background:var(--wash);overflow:hidden}
-.blog-card-shot img{display:block;width:120px;height:auto;margin:22px auto 0;border-radius:18px 18px 0 0;border:5px solid #15171a;border-bottom:0}
-.blog-article-hero{padding-bottom:28px}
-.blog-article-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.7fr);gap:36px;align-items:center}
-.blog-article h1{font-size:clamp(2.2rem,5vw,3.5rem);letter-spacing:-.025em;margin:0 0 12px}
-.blog-byline{margin:0 0 22px;color:var(--mute);font-weight:550}
-.blog-tldr{background:var(--accent-soft);border:1px solid #c5ddd2;border-radius:var(--r);padding:16px 18px 14px}
-.blog-tldr p{margin:0;color:var(--text)}
-.blog-tldr-k{margin:0 0 6px!important;font-size:.74rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#06402f}
-.blog-hero-shot{margin:0;justify-self:center;width:230px;border-radius:32px;padding:6px;background:#15171a;box-shadow:var(--shadow-lg)}
-.blog-hero-shot img{display:block;width:100%;height:auto;border-radius:26px}
-.blog-body{padding:8px 0 80px}
-.blog-prose{max-width:44rem}
-.blog-prose h2{font-size:1.7rem;margin:36px 0 10px}
-.blog-prose h3{font-size:1.2rem;margin:22px 0 6px}
-.blog-prose p,.blog-prose li{color:var(--text)}
-.blog-prose p{margin:0 0 14px}
-.blog-prose ul,.blog-prose ol{padding-left:22px}
-.blog-prose li{margin:6px 0}
-.blog-table-wrap{overflow-x:auto;margin:8px 0 22px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}
-.blog-table{width:100%;border-collapse:collapse;font-size:.95rem;table-layout:fixed}
-.blog-table th,.blog-table td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line);overflow-wrap:break-word}
-.blog-table thead th{font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);background:var(--wash)}
-.blog-table tbody th{font-weight:650;color:var(--ink);width:28%}
-.blog-faq{margin-top:36px;padding-top:8px}
-.blog-faq-item{padding:14px 0;border-top:1px solid var(--line)}
-.blog-faq-item h3{margin-top:0}
-.blog-related{margin-top:32px;padding:18px 20px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r)}
-.blog-related h2{margin-top:0;font-size:1.35rem}
-.blog-related ul{margin:0;padding-left:18px}
-.blog-source{margin-top:28px!important;color:var(--mute)!important;font-size:.95rem}
-.home-blog{padding:8px 0 64px}
-.home-blog-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.home-blog-list li{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:20px 20px 18px;box-shadow:var(--shadow-sm)}
-.home-blog-list h3{font-size:1.28rem;margin:0 0 8px}
-.home-blog-list h3 a{color:var(--ink);text-decoration:none}
-.home-blog-list h3 a:hover{color:var(--accent)}
-.home-blog-list p{margin:0;color:var(--mute);font-size:.96rem}
-.sec-count a{color:var(--accent);text-decoration:none;font-weight:650}
-.sec-count a:hover{text-decoration:underline}
-
-@media (max-width:759px){
-  .blog-card{grid-template-columns:minmax(0,1fr) 108px}
-  .blog-card-body{padding:18px 8px 18px 18px}
-  .blog-card-shot img{width:88px;margin-top:16px}
-  .blog-article-grid{grid-template-columns:1fr;gap:22px}
-  .blog-hero-shot{width:200px}
-  .blog-index,.blog-body{padding-bottom:56px}
-  .home-blog{padding-bottom:44px}
-  .home-blog-list{grid-template-columns:1fr}
-  .blog-table tbody th{width:auto}
-  .blog-table{font-size:.88rem}
-  .blog-table th,.blog-table td{padding:8px 9px}
-}
-@media (max-width:759px){
-  .blog-table-wrap{position:relative}
-  .blog-table-wrap::after{content:none}
-}
-@media (max-width:359px){
-  .blog-card{grid-template-columns:1fr}
-  .blog-card-shot{display:none}
-}

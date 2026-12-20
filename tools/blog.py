@@ -1,11 +1,9 @@
 #!/usr/bin/env python3
 """Blog generator for Minimal Style Publishing.
 
-Posts live in blog/posts/*.md. Running tools/build.py writes:
-  blog/index.html, blog/<slug>/index.html, blog/rss.xml,
-  and (via build.py) sitemap.xml and llms.txt.
-
-Stdlib only. Markdown support is the subset documented in blog/README.md.
+Posts live in blog/posts/*.md. tools/build.py writes the article pages,
+/blog/, /blog/rss.xml, sitemap.xml, robots.txt and llms.txt, and adds the
+Blog link to the rest of the hand-maintained site.
 """
 from __future__ import annotations
 
@@ -22,11 +20,50 @@ NAME = "Minimal Style Publishing"
 EMAIL = "support@minimalstylepublishing.com"
 BLOG_NAME = "Minimal Style Publishing Blog"
 BLOG_DESC = (
-    "Notes from Minimal Style Publishing on its iPhone games: how they play, "
-    "what is live, and what is coming soon."
+    "Notes from Minimal Style Publishing on its iPhone games and apps: how they play, "
+    "what is live on the App Store, and what is coming soon."
 )
+CSS_V = "2"
 
 esc = html.escape
+
+# Current catalog, taken from the studio home page and each app page.
+APPS = [
+    {"slug": "phi-bloom", "name": "Phi Bloom", "kind": "Rhythm game", "status": "live",
+     "tagline": "Tap on the golden angle. Plant each seed 137.5° from the last and grow real Fibonacci spirals, one tap at a time.",
+     "store_url": "https://apps.apple.com/app/id6847935787",
+     "image": "/assets/apps/phi-bloom/03-bloom.webp"},
+    {"slug": "nappy-cat", "name": "Nappy Cat", "kind": "Cozy logic puzzle", "status": "live",
+     "tagline": "A cozy cat sudoku puzzle: one sleepy cat in every row, column and cushion, and no two cats touching.",
+     "store_url": "https://apps.apple.com/app/id6847937350",
+     "image": "/assets/apps/nappy-cat/01-home.webp"},
+    {"slug": "block-party-smash", "name": "Block Party Smash", "kind": "Block puzzle", "status": "soon",
+     "tagline": "Place jewel-like blocks on the 8×8 board, clear rows and columns in chain-reaction combos, and take on a new themed daily board every day.",
+     "image": "/assets/apps/block-party-smash/02-game.webp"},
+    {"slug": "tidy-time-lane", "name": "Tidy Time Lane", "kind": "Cozy tidying puzzle", "status": "soon",
+     "tagline": "Tidy homes and shops down ten cozy streets, hear the story behind every object, and keep one treasure from each room for Bramble's burrow.",
+     "image": "/assets/apps/tidy-time-lane/02-room.webp"},
+    {"slug": "lamplight-mine", "name": "Lamplight Mine", "kind": "Digging adventure", "status": "soon",
+     "tagline": "A side-on dig for gems: sound the rock, free each gem without cracking it, and decide how deep to push.",
+     "image": "/assets/apps/lamplight-mine/01-mine.webp"},
+    {"slug": "winnow", "name": "Winnow: Word Duel", "kind": "Word duel", "status": "soon",
+     "tagline": "Take turns shrinking the dictionary until your opponent can't name a word.",
+     "image": "/assets/apps/winnow/01-start.webp"},
+    {"slug": "chaosdecide", "name": "ChaosDecide", "kind": "Decision maker", "status": "soon",
+     "tagline": "Can't decide? Let chaos decide. Spins, flips, rolls and draws for every time you just can't choose.",
+     "image": "/assets/apps/chaosdecide/wheel.webp"},
+    {"slug": "onething", "name": "OneThing", "kind": "Focus planner", "status": "soon",
+     "tagline": "See just one next step, with a tiny way to start. Break big projects into small steps and focus with a timer that learns your pace."},
+    {"slug": "the-deep", "name": "The Deep: Text Dungeon", "kind": "Text adventure roguelike", "status": "soon",
+     "tagline": "No buttons. No menus. Type anything at all, from “sneak past the troll” to “suplex the zombie”, and the dungeon answers.",
+     "image": "/assets/apps/the-deep/1-type-anything.webp"},
+    {"slug": "tally", "name": "Tally for Cal'ies", "kind": "Calorie counter", "status": "soon",
+     "tagline": "Snap a meal, scan a barcode or just type what you ate. Tally learns your usuals and keeps calorie counting quick."},
+]
+
+
+def apps_by_slug():
+    return {a["slug"]: a for a in APPS}
 
 
 def parse_front_matter(text):
@@ -35,12 +72,10 @@ def parse_front_matter(text):
     parts = text.split("---", 2)
     if len(parts) < 3:
         raise ValueError("Unclosed front matter")
-    meta = _parse_yaml(parts[1])
-    return meta, parts[2].lstrip("\n")
+    return _parse_yaml(parts[1]), parts[2].lstrip("\n")
 
 
 def _parse_yaml(block):
-    """Tiny YAML subset: scalars, quoted strings, lists of scalars, list of {q,a} maps."""
     meta = {}
     lines = block.splitlines()
     i = 0
@@ -49,46 +84,43 @@ def _parse_yaml(block):
         if not raw.strip() or raw.strip().startswith("#"):
             i += 1
             continue
-        if raw.startswith(" ") or raw.startswith("\t"):
+        if raw.startswith((" ", "\t")):
             raise ValueError("Unexpected indent in front matter: %r" % raw)
         if ":" not in raw:
             raise ValueError("Expected key: value, got %r" % raw)
         key, rest = raw.split(":", 1)
-        key = key.strip()
-        rest = rest.strip()
+        key, rest = key.strip(), rest.strip()
         if rest:
             meta[key] = _scalar(rest)
             i += 1
             continue
-        # Nested list
         items = []
         i += 1
-        while i < len(lines) and (lines[i].startswith("  ") or lines[i].startswith("\t") or not lines[i].strip()):
+        while i < len(lines) and (lines[i].startswith((" ", "\t")) or not lines[i].strip()):
             line = lines[i]
             if not line.strip():
                 i += 1
                 continue
             stripped = line.strip()
-            if stripped.startswith("- "):
-                item_rest = stripped[2:].strip()
-                if ":" in item_rest and not item_rest.startswith(("'", '"')):
-                    obj = {}
-                    k, v = item_rest.split(":", 1)
-                    obj[k.strip()] = _scalar(v.strip()) if v.strip() else ""
-                    i += 1
-                    while i < len(lines) and lines[i].startswith("    "):
-                        inner = lines[i].strip()
-                        if ":" not in inner:
-                            raise ValueError("Expected nested key in list item: %r" % lines[i])
-                        ik, iv = inner.split(":", 1)
-                        obj[ik.strip()] = _scalar(iv.strip()) if iv.strip() else ""
-                        i += 1
-                    items.append(obj)
-                    continue
-                items.append(_scalar(item_rest))
+            if not stripped.startswith("- "):
+                raise ValueError("Expected list item, got %r" % line)
+            item_rest = stripped[2:].strip()
+            if ":" in item_rest and not item_rest.startswith(("'", '"')):
+                obj = {}
+                k, v = item_rest.split(":", 1)
+                obj[k.strip()] = _scalar(v.strip()) if v.strip() else ""
                 i += 1
+                while i < len(lines) and lines[i].startswith("    "):
+                    inner = lines[i].strip()
+                    if ":" not in inner:
+                        raise ValueError("Expected nested key in list item: %r" % lines[i])
+                    ik, iv = inner.split(":", 1)
+                    obj[ik.strip()] = _scalar(iv.strip()) if iv.strip() else ""
+                    i += 1
+                items.append(obj)
                 continue
-            raise ValueError("Expected list item, got %r" % line)
+            items.append(_scalar(item_rest))
+            i += 1
         meta[key] = items
     return meta
 
@@ -99,10 +131,6 @@ def _scalar(value):
         if value[0] == '"':
             inner = inner.replace('\\"', '"').replace("\\n", "\n")
         return inner
-    if value in ("true", "True"):
-        return True
-    if value in ("false", "False"):
-        return False
     return value
 
 
@@ -113,11 +141,9 @@ def load_posts(posts_dir):
     for name in sorted(os.listdir(posts_dir)):
         if not name.endswith(".md") or name.startswith("."):
             continue
-        path = os.path.join(posts_dir, name)
-        with open(path, encoding="utf-8") as fh:
+        with open(os.path.join(posts_dir, name), encoding="utf-8") as fh:
             meta, body = parse_front_matter(fh.read())
-        post = _normalize(meta, body, name)
-        posts.append(post)
+        posts.append(_normalize(meta, body, name))
     posts.sort(key=lambda p: (p["date"], p["slug"]), reverse=True)
     slugs = [p["slug"] for p in posts]
     if len(slugs) != len(set(slugs)):
@@ -126,12 +152,11 @@ def load_posts(posts_dir):
 
 
 def _normalize(meta, body, filename):
-    required = ("title", "description", "date", "tldr")
-    for k in required:
+    for k in ("title", "description", "date", "tldr"):
         if not meta.get(k):
             raise SystemExit("%s is missing %r" % (filename, k))
     slug = meta.get("slug") or _slug_from_filename(filename)
-    if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", slug):
+    if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", str(slug)):
         raise SystemExit("Bad slug %r in %s" % (slug, filename))
     date = str(meta["date"])
     datetime.strptime(date, "%Y-%m-%d")
@@ -140,6 +165,10 @@ def _normalize(meta, body, filename):
     games = meta.get("games") or []
     if isinstance(games, str):
         games = [g.strip() for g in games.split(",") if g.strip()]
+    known = apps_by_slug()
+    for slug_g in games:
+        if slug_g not in known:
+            raise SystemExit("%s references unknown game %r" % (filename, slug_g))
     faq = meta.get("faq") or []
     for item in faq:
         if not isinstance(item, dict) or not item.get("q") or not item.get("a"):
@@ -147,7 +176,7 @@ def _normalize(meta, body, filename):
     return {
         "file": filename,
         "title": str(meta["title"]),
-        "slug": slug,
+        "slug": str(slug),
         "description": str(meta["description"]),
         "date": date,
         "updated": updated,
@@ -167,8 +196,6 @@ def _slug_from_filename(filename):
     m = re.match(r"\d{4}-\d{2}-\d{2}-(.+)$", stem)
     return m.group(1) if m else stem
 
-
-# --- Markdown -----------------------------------------------------------------
 
 _LINK = re.compile(r"\[([^\]]+)\]\(([^)]+)\)")
 _BOLD = re.compile(r"\*\*([^*]+)\*\*")
@@ -240,7 +267,7 @@ def markdown(src):
             while i < len(lines) and re.match(r"^\d+\. ", lines[i]):
                 items.append("<li>%s</li>" % inline(re.sub(r"^\d+\. ", "", lines[i]).strip()))
                 i += 1
-            out.append("<ol class=\"steps\">\n%s\n</ol>" % "\n".join(items))
+            out.append('<ol class="steps">\n%s\n</ol>' % "\n".join(items))
             continue
         para = [line.strip()]
         i += 1
@@ -281,34 +308,31 @@ def _read_table(lines, i):
     while i < len(lines) and _is_table_row(lines[i]):
         rows.append([c.strip() for c in lines[i].strip().strip("|").split("|")])
         i += 1
-    thead = "<tr>%s</tr>" % "".join("<th scope=\"col\">%s</th>" % inline(c) for c in header)
+    thead = "<tr>%s</tr>" % "".join('<th scope="col">%s</th>' % inline(c) for c in header)
     body = []
     for row in rows:
         cells = row + [""] * (len(header) - len(row))
         tds = []
         for n, c in enumerate(cells[: len(header)]):
-            tag = "th" if n == 0 else "td"
-            scope = ' scope="row"' if n == 0 else ""
-            tds.append("<%s%s>%s</%s>" % (tag, scope, inline(c), tag))
+            if n == 0:
+                tds.append('<th scope="row">%s</th>' % inline(c))
+            else:
+                tds.append("<td>%s</td>" % inline(c))
         body.append("<tr>%s</tr>" % "".join(tds))
-    html_table = (
-        '<div class="blog-table-wrap"><table class="blog-table">'
-        "<thead>%s</thead><tbody>%s</tbody></table></div>"
+    return (
+        '<div class="blog-table-wrap"><table class="blog-table"><thead>%s</thead><tbody>%s</tbody></table></div>'
         % (thead, "".join(body))
-    )
-    return html_table, i
-
-
-# --- HTML pages ---------------------------------------------------------------
-
-def rfc822(date_str):
-    dt = datetime.strptime(date_str, "%Y-%m-%d").replace(tzinfo=timezone.utc)
-    return format_datetime(dt)
+    ), i
 
 
 def pretty_date(date_str):
     dt = datetime.strptime(date_str, "%Y-%m-%d")
-    return dt.strftime("%B %-d, %Y") if os.name != "nt" else dt.strftime("%B %d, %Y").replace(" 0", " ")
+    return "%s %d, %d" % (dt.strftime("%B"), dt.day, dt.year)
+
+
+def rfc822(date_str):
+    dt = datetime.strptime(date_str, "%Y-%m-%d").replace(tzinfo=timezone.utc)
+    return format_datetime(dt)
 
 
 def json_ld(data):
@@ -330,11 +354,14 @@ def org_node():
 
 def game_node(app):
     node = {
-        "@type": ["VideoGame", "SoftwareApplication"],
-        "@id": SITE + "/apps/%s/#game" % app["slug"],
+        "@type": ["VideoGame", "SoftwareApplication"] if app["kind"] != "Focus planner" and app["kind"] != "Calorie counter" and app["kind"] != "Decision maker" else "SoftwareApplication",
+        "@id": SITE + "/apps/%s/#app" % app["slug"],
         "name": app["name"],
         "url": SITE + "/apps/%s/" % app["slug"],
-        "applicationCategory": "GameApplication",
+        "applicationCategory": "GameApplication" if "game" in app["kind"].lower() or app["kind"] in (
+            "Block puzzle", "Cozy logic puzzle", "Cozy tidying puzzle", "Digging adventure",
+            "Word duel", "Text adventure roguelike", "Rhythm game",
+        ) else "UtilitiesApplication",
         "operatingSystem": "iOS",
         "publisher": {"@id": SITE + "/#organization"},
         "description": app["tagline"],
@@ -347,28 +374,77 @@ def game_node(app):
     return node
 
 
-def extra_head_blog(kind, post=None):
-    bits = []
-    if kind == "article" and post:
-        bits.append('<meta property="article:published_time" content="%s">' % post["date"])
-        bits.append('<meta property="article:modified_time" content="%s">' % post["updated"])
-        bits.append('<meta property="article:author" content="%s">' % esc(NAME, quote=True))
-        if post.get("image"):
-            img = post["image"] if post["image"].startswith("http") else SITE + post["image"]
-            bits.append('<meta property="og:image" content="%s">' % esc(img, quote=True))
-            bits.append('<meta property="og:image:alt" content="%s">' % esc(post["image_alt"], quote=True))
-            bits.append('<meta name="twitter:image" content="%s">' % esc(img, quote=True))
+def page_shell(title, desc, path, body, extra_head="", jsonld="", og_type="website", twitter_card="summary"):
+    extra = ("\n" + extra_head) if extra_head else ""
+    ld = ("\n" + jsonld) if jsonld else ""
+    return """<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>%(t)s</title>
+<meta name="description" content="%(d)s">
+<link rel="canonical" href="%(u)s">
+<meta property="og:type" content="%(og)s">
+<meta property="og:site_name" content="%(n)s">
+<meta property="og:title" content="%(t)s">
+<meta property="og:description" content="%(d)s">
+<meta property="og:url" content="%(u)s">
+<meta name="twitter:card" content="%(tw)s">
+<meta name="twitter:title" content="%(t)s">
+<meta name="twitter:description" content="%(d)s">
+<meta name="theme-color" content="#f6f1e8">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="%(bn)s" href="%(site)s/blog/rss.xml">
+<link rel="preload" href="/assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=%(v)s">%(x)s%(ld)s
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="head"><div class="wrap head-in">
+<a class="brand" href="/" aria-label="%(n)s, home"><img src="/favicon.svg" alt="" width="36" height="36"><span><b>Minimal</b> Style Publishing</span></a>
+<nav class="nav" aria-label="Main"><a href="/#apps">Apps</a><a href="/blog/">Blog</a><a href="/privacy/">Privacy</a><a href="/contact/">Contact</a></nav>
+</div></header>
+<main id="main">
+%(b)s</main>
+<footer class="foot"><div class="wrap foot-in">
+<div class="foot-brand"><img src="/favicon.svg" alt="" width="32" height="32"><div><p class="foot-name">%(n)s</p><p class="foot-copy">&copy; 2026 %(n)s</p></div></div>
+<nav aria-label="Footer"><a href="/#apps">Apps</a><a href="/blog/">Blog</a><a href="/privacy/">Privacy</a><a href="/contact/">Contact</a><a href="mailto:%(e)s">%(e)s</a></nav>
+</div></footer>
+</body>
+</html>
+""" % {
+        "t": esc(title), "d": esc(desc), "u": SITE + path, "n": NAME, "v": CSS_V,
+        "b": body, "e": EMAIL, "x": extra, "ld": ld, "og": og_type, "tw": twitter_card,
+        "bn": esc(BLOG_NAME, quote=True), "site": SITE,
+    }
+
+
+def extra_head_article(post):
+    bits = [
+        '<meta property="article:published_time" content="%s">' % post["date"],
+        '<meta property="article:modified_time" content="%s">' % post["updated"],
+        '<meta property="article:author" content="%s">' % esc(NAME, quote=True),
+    ]
+    if post.get("image"):
+        img = post["image"] if post["image"].startswith("http") else SITE + post["image"]
+        bits.append('<meta property="og:image" content="%s">' % esc(img, quote=True))
+        bits.append('<meta property="og:image:alt" content="%s">' % esc(post["image_alt"], quote=True))
+        bits.append('<meta name="twitter:image" content="%s">' % esc(img, quote=True))
     return "\n".join(bits)
 
 
 def index_body(posts):
     cards = []
     for p in posts:
-        img = ""
+        shot = ""
         if p.get("image"):
-            img = (
+            shot = (
                 '<a class="blog-card-shot" href="%s" tabindex="-1" aria-hidden="true">'
-                '<img src="%s" alt="" width="720" height="1564" loading="lazy"></a>'
+                '<img src="%s" alt="" width="660" height="1430" loading="lazy"></a>'
                 % (p["path"], esc(p["image"], quote=True))
             )
         cards.append(
@@ -377,51 +453,42 @@ def index_body(posts):
 <p class="blog-card-meta"><time datetime="%s">%s</time></p>
 <h2><a href="%s">%s</a></h2>
 <p>%s</p>
-<p class="blog-card-more"><a href="%s">Read the article<span class="arr" aria-hidden="true">&rarr;</span></a></p>
+<p class="blog-card-more"><a href="%s">Read the article</a></p>
 </div>
 %s
 </li>"""
-            % (
-                p["date"],
-                pretty_date(p["date"]),
-                p["path"],
-                esc(p["title"]),
-                esc(p["description"]),
-                p["path"],
-                img,
-            )
+            % (p["date"], pretty_date(p["date"]), p["path"], esc(p["title"]), esc(p["description"]), p["path"], shot)
         )
-    listing = (
-        '<ol class="blog-list">\n%s\n</ol>' % "\n".join(cards)
-        if cards
-        else "<p>The first articles are on the way.</p>"
-    )
-    return """<section class="intro blog-hero"><div class="in">
+    listing = '<ol class="blog-list">\n%s\n</ol>' % "\n".join(cards) if cards else "<p>The first articles are on the way.</p>"
+    return """<section class="page-hero"><div class="wrap">
 <p class="eyebrow">Journal</p>
 <h1>Blog</h1>
-<p class="lead">How our iPhone games play, what is live on the App Store, and what is coming soon. Facts on this blog come from the game pages on this site.</p>
+<p class="lead">How our iPhone games and apps play, what is live on the App Store, and what is coming soon. Facts on this blog come from the pages on this site.</p>
 <p class="blog-rss"><a href="/blog/rss.xml">RSS feed</a></p>
 </div></section>
-<section class="blog-index"><div class="in">
+<section class="blog-index"><div class="wrap">
 %s
 </div></section>
 """ % listing
 
 
 def index_jsonld(posts):
-    blog_posts = []
-    for p in posts:
-        blog_posts.append(
-            {
-                "@type": "BlogPosting",
-                "headline": p["title"],
-                "url": p["url"],
-                "datePublished": p["date"],
-                "description": p["description"],
-            }
-        )
+    blog_posts = [{
+        "@type": "BlogPosting",
+        "headline": p["title"],
+        "url": p["url"],
+        "datePublished": p["date"],
+        "description": p["description"],
+    } for p in posts]
     graph = [
         org_node(),
+        {
+            "@type": "WebSite",
+            "@id": SITE + "/#website",
+            "name": NAME,
+            "url": SITE + "/",
+            "publisher": {"@id": SITE + "/#organization"},
+        },
         {
             "@type": "Blog",
             "@id": SITE + "/blog/#blog",
@@ -441,63 +508,41 @@ def index_jsonld(posts):
             "about": {"@id": SITE + "/#organization"},
             "mainEntity": {"@id": SITE + "/blog/#blog"},
         },
-        {
-            "@type": "WebSite",
-            "@id": SITE + "/#website",
-            "name": NAME,
-            "url": SITE + "/",
-            "publisher": {"@id": SITE + "/#organization"},
-        },
     ]
     return json_ld({"@context": "https://schema.org", "@graph": graph})
 
 
-def article_body(post, apps_by_slug):
+def article_body(post):
+    known = apps_by_slug()
     related = []
     for slug in post["games"]:
-        app = apps_by_slug.get(slug)
-        if not app:
-            raise SystemExit("Post %s references unknown game %r" % (post["slug"], slug))
-        links = ['<a href="/apps/%s/">%s</a>' % (slug, esc(app["name"]))]
-        if app.get("privacy"):
-            links.append('<a href="/apps/%s/privacy/">Privacy</a>' % slug)
-        elif app.get("privacy_url"):
-            links.append('<a href="%s">Privacy</a>' % esc(app["privacy_url"], quote=True))
-        if app.get("support"):
-            links.append('<a href="/apps/%s/support/">Support</a>' % slug)
-        elif app.get("support_url"):
-            links.append('<a href="%s">Support</a>' % esc(app["support_url"], quote=True))
-        elif app.get("site"):
-            links.append('<a href="%s/support/">Support</a>' % esc(app["site"].rstrip("/"), quote=True))
-        related.append("<li>%s</li>" % " · ".join(links))
+        app = known[slug]
+        related.append(
+            '<li><a href="/apps/%s/">%s</a> · <a href="/apps/%s/privacy/">Privacy</a> · <a href="/apps/%s/support/">Support</a></li>'
+            % (slug, esc(app["name"]), slug, slug)
+        )
     related_html = ""
     if related:
         related_html = (
             '<aside class="blog-related" aria-labelledby="related-games">'
-            '<h2 id="related-games">Game pages</h2><ul>%s</ul></aside>' % "".join(related)
+            '<h2 id="related-games">Game and app pages</h2><ul>%s</ul></aside>' % "".join(related)
         )
     faq_html = ""
     if post["faq"]:
         items = []
         for item in post["faq"]:
-            items.append(
-                "<div class=\"blog-faq-item\"><h3>%s</h3><p>%s</p></div>"
-                % (esc(item["q"]), inline(item["a"]))
-            )
-        faq_html = (
-            '<section class="blog-faq" aria-labelledby="faq-heading">'
-            '<h2 id="faq-heading">FAQ</h2>%s</section>' % "".join(items)
-        )
+            items.append('<div class="blog-faq-item"><h3>%s</h3><p>%s</p></div>' % (esc(item["q"]), inline(item["a"])))
+        faq_html = '<section class="blog-faq" aria-labelledby="faq-heading"><h2 id="faq-heading">FAQ</h2>%s</section>' % "".join(items)
     figure = ""
     if post.get("image"):
         figure = (
-            '<figure class="blog-hero-shot"><img src="%s" alt="%s" width="720" height="1564"></figure>'
+            '<figure class="blog-hero-shot"><img src="%s" alt="%s" width="660" height="1430"></figure>'
             % (esc(post["image"], quote=True), esc(post["image_alt"], quote=True))
         )
     return """<article class="blog-article">
-<header class="intro blog-article-hero"><div class="in blog-article-grid">
+<header class="page-hero blog-article-hero"><div class="wrap blog-article-grid">
 <div>
-<p class="crumb"><a href="/blog/"><span aria-hidden="true">&larr;</span> Blog</a></p>
+<p class="crumb"><a href="/blog/">&larr; Blog</a></p>
 <p class="eyebrow">Minimal Style Publishing</p>
 <h1>%(title)s</h1>
 <p class="blog-byline">By %(name)s · <time datetime="%(date)s">%(pretty)s</time></p>
@@ -508,12 +553,12 @@ def article_body(post, apps_by_slug):
 </div>
 %(figure)s
 </div></header>
-<div class="blog-body"><div class="in">
-<div class="blog-prose">
+<div class="blog-body"><div class="wrap">
+<div class="prose blog-prose">
 %(body)s
 %(faq)s
 %(related)s
-<p class="blog-source">Facts in this article come from the Minimal Style Publishing game pages. Questions: <a href="mailto:%(email)s">%(email)s</a>.</p>
+<p class="blog-source">Facts in this article come from the Minimal Style Publishing pages. Questions: <a href="mailto:%(email)s">%(email)s</a>.</p>
 </div>
 </div></div>
 </article>
@@ -531,14 +576,9 @@ def article_body(post, apps_by_slug):
     }
 
 
-def article_jsonld(post, apps_by_slug):
-    about = []
-    mentions = []
-    for slug in post["games"]:
-        app = apps_by_slug[slug]
-        node = game_node(app)
-        about.append(node)
-        mentions.append({"@id": node["@id"]})
+def article_jsonld(post):
+    known = apps_by_slug()
+    about = [game_node(known[slug]) for slug in post["games"]]
     posting = {
         "@type": "BlogPosting",
         "@id": post["url"] + "#article",
@@ -553,7 +593,7 @@ def article_jsonld(post, apps_by_slug):
         "publisher": {"@id": SITE + "/#organization"},
         "isPartOf": {"@id": SITE + "/blog/#blog"},
         "about": about[0] if len(about) == 1 else about,
-        "mentions": mentions,
+        "mentions": [{"@id": node["@id"]} for node in about],
     }
     if post.get("image"):
         posting["image"] = post["image"] if post["image"].startswith("http") else SITE + post["image"]
@@ -567,27 +607,21 @@ def article_jsonld(post, apps_by_slug):
     }
     graph = [org_node(), posting, crumbs]
     if post["faq"]:
-        graph.append(
-            {
-                "@type": "FAQPage",
-                "@id": post["url"] + "#faq",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": item["q"],
-                        "acceptedAnswer": {"@type": "Answer", "text": _plain(item["a"])},
-                    }
-                    for item in post["faq"]
-                ],
-            }
-        )
+        graph.append({
+            "@type": "FAQPage",
+            "@id": post["url"] + "#faq",
+            "mainEntity": [{
+                "@type": "Question",
+                "name": item["q"],
+                "acceptedAnswer": {"@type": "Answer", "text": _plain(item["a"])},
+            } for item in post["faq"]],
+        })
     return json_ld({"@context": "https://schema.org", "@graph": graph})
 
 
 def _plain(text):
     text = _LINK.sub(r"\1", text)
-    text = text.replace("**", "").replace("*", "").replace("`", "")
-    return text
+    return text.replace("**", "").replace("*", "").replace("`", "")
 
 
 def rss(posts):
@@ -601,12 +635,7 @@ def rss(posts):
       <pubDate>%(pub)s</pubDate>
       <description>%(desc)s</description>
     </item>"""
-            % {
-                "title": xml_esc(p["title"]),
-                "url": xml_esc(p["url"]),
-                "pub": rfc822(p["date"]),
-                "desc": xml_esc(p["description"]),
-            }
+            % {"title": xml_esc(p["title"]), "url": xml_esc(p["url"]), "pub": rfc822(p["date"]), "desc": xml_esc(p["description"])}
         )
     last = rfc822(posts[0]["date"]) if posts else format_datetime(datetime.now(timezone.utc))
     return """<?xml version="1.0" encoding="UTF-8"?>
@@ -621,48 +650,26 @@ def rss(posts):
 %(items)s
   </channel>
 </rss>
-""" % {
-        "name": xml_esc(BLOG_NAME),
-        "site": SITE,
-        "desc": xml_esc(BLOG_DESC),
-        "last": last,
-        "items": "\n".join(items),
-    }
+""" % {"name": xml_esc(BLOG_NAME), "site": SITE, "desc": xml_esc(BLOG_DESC), "last": last, "items": "\n".join(items)}
 
 
-def llms_txt(apps, posts):
+def llms_txt(posts):
     lines = [
         "# %s" % NAME,
         "",
-        "> %s is a small independent publisher of simple, polished mobile games and apps, made with care for iPhone. Site: %s/"
-        % (NAME, SITE),
+        "> %s is a small independent studio making simple, polished games and apps for iPhone. Site: %s/" % (NAME, SITE),
         "",
-        "The studio site lists each game, its status, and links to privacy and support pages. The website itself collects nothing about visitors.",
+        "The studio site lists each game and app, whether it is live on the App Store or coming soon, and links to privacy and support pages. The website itself collects nothing about visitors.",
         "",
         "## Games and apps",
         "",
     ]
-    for a in apps:
-        status = "Available on iPhone" if a["status"] == "live" else "Coming soon to iPhone"
-        extra = ""
-        if a.get("store_url"):
-            extra = " App Store: %s" % a["store_url"]
-        lines.append(
-            "- [%s](%s/apps/%s/): %s Status: %s.%s"
-            % (a["name"], SITE, a["slug"], a["tagline"], status, extra)
-        )
-        if a.get("privacy"):
-            lines.append("  - Privacy: %s/apps/%s/privacy/" % (SITE, a["slug"]))
-        elif a.get("privacy_url"):
-            lines.append("  - Privacy: %s" % a["privacy_url"])
-        if a.get("support"):
-            lines.append("  - Support: %s/apps/%s/support/" % (SITE, a["slug"]))
-        elif a.get("support_url"):
-            lines.append("  - Support: %s" % a["support_url"])
-        elif a.get("site"):
-            lines.append("  - Support: %s/support/" % a["site"].rstrip("/"))
-        if a.get("site"):
-            lines.append("  - Official site: %s" % a["site"])
+    for a in APPS:
+        status = "Live on the App Store" if a["status"] == "live" else "Coming soon"
+        extra = " App Store: %s" % a["store_url"] if a.get("store_url") else ""
+        lines.append("- [%s](%s/apps/%s/): %s Status: %s.%s" % (a["name"], SITE, a["slug"], a["tagline"], status, extra))
+        lines.append("  - Privacy: %s/apps/%s/privacy/" % (SITE, a["slug"]))
+        lines.append("  - Support: %s/apps/%s/support/" % (SITE, a["slug"]))
     lines += ["", "## Blog", "", "- [Blog index](%s/blog/)" % SITE, "- [RSS](%s/blog/rss.xml)" % SITE]
     for p in posts:
         lines.append("- [%s](%s): %s" % (p["title"], p["url"], p["description"]))
@@ -681,18 +688,26 @@ def llms_txt(apps, posts):
 
 
 def robots_txt():
-    agents = [
-        "*",
-        "GPTBot",
-        "OAI-SearchBot",
-        "ChatGPT-User",
-        "ClaudeBot",
-        "anthropic-ai",
-        "PerplexityBot",
-        "Google-Extended",
-        "Applebot-Extended",
-    ]
-    blocks = []
-    for agent in agents:
-        blocks.append("User-agent: %s\nAllow: /" % agent)
+    agents = ["*", "GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "anthropic-ai", "PerplexityBot", "Google-Extended", "Applebot-Extended"]
+    blocks = ["User-agent: %s\nAllow: /" % agent for agent in agents]
     return "\n\n".join(blocks) + "\n\nSitemap: %s/sitemap.xml\n" % SITE
+
+
+def home_blog_html(posts):
+    if not posts:
+        return ""
+    items = []
+    for p in posts[:3]:
+        items.append(
+            '<li><p class="blog-card-meta"><time datetime="%s">%s</time></p>'
+            '<h3><a href="%s">%s</a></h3><p>%s</p></li>'
+            % (p["date"], pretty_date(p["date"]), p["path"], esc(p["title"]), esc(p["description"]))
+        )
+    return """<section class="home-blog"><div class="wrap">
+<div class="sec-head"><div><p class="eyebrow">Journal</p><h2>From the blog</h2></div>
+<p class="count"><a href="/blog/">All articles</a></p></div>
+<ul class="home-blog-list">
+%s
+</ul>
+</div></section>
+""" % "\n".join(items)

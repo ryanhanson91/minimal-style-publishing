@@ -1,17 +1,17 @@
 # Blog
 
-Daily publishing for [minimalstylepublishing.com](https://minimalstylepublishing.com/blog/). Posts are Markdown files. One build writes the article HTML and refreshes the blog index, RSS feed, sitemap and `llms.txt`.
+Daily publishing for [minimalstylepublishing.com](https://minimalstylepublishing.com/blog/). The rest of the site is hand-maintained HTML. Blog posts are Markdown files. One build writes the article HTML and refreshes the blog index, RSS feed, sitemap, `llms.txt`, and the Blog link in the site navigation.
 
 ## Two-step workflow
 
-1. Add one Markdown file in `blog/posts/`. Name it `YYYY-MM-DD-slug.md`. Copy the front matter from a launch post. Required fields: `title`, `description`, `date`, `tldr`. Optional: `slug`, `updated`, `games` (app slugs from `tools/build.py`), `image`, `image_alt`, `faq` (list of `q` / `a`).
+1. Add one Markdown file in `blog/posts/`. Name it `YYYY-MM-DD-slug.md`. Copy the front matter from a launch post. Required fields: `title`, `description`, `date`, `tldr`. Optional: `slug`, `updated`, `games` (app slugs such as `phi-bloom` or `nappy-cat`), `image`, `image_alt`, `faq` (list of `q` / `a`).
 2. From the repo root, run:
 
 ```bash
 python3 tools/build.py
 ```
 
-That command writes `blog/<slug>/index.html`, rebuilds `blog/index.html`, `blog/rss.xml`, `sitemap.xml`, `llms.txt` and `robots.txt`, and updates the rest of the static site (including the Blog link in the header and footer).
+That command writes `blog/<slug>/index.html`, rebuilds `blog/index.html`, `blog/rss.xml`, `sitemap.xml`, `llms.txt` and `robots.txt`, and adds the Blog link to the existing pages.
 
 Commit the new post and the generated files, then push. GitHub Pages serves the repo as static HTML.
 
@@ -28,10 +28,10 @@ The build inserts the TL;DR under the H1, renders the FAQ from front matter, and
 
 ## Facts
 
-Ground every claim in the game pages and files already in this repository. Do not invent features, reviews or download numbers. If a game is coming soon, say so.
+Ground every claim in the game and app pages already in this repository. Do not invent features, reviews or download numbers. If a title is coming soon, say so.
 
 ## Launch posts
 
-- [How to play Clappy Cat](posts/2026-12-18-how-to-play-clappy-cat.md)
+- [How to play Nappy Cat](posts/2026-12-18-how-to-play-nappy-cat.md)
 - [Phi Bloom: tap on the golden angle](posts/2026-12-19-phi-bloom-golden-angle.md)
 - [Cozy and minimalist iPhone games](posts/2026-12-20-cozy-minimalist-iphone-games.md)
