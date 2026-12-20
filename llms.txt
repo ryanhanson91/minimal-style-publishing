@@ -8,6 +8,7 @@
 - [Tools](https://minimalstylepublishing.com/tools/): free browser tools
 - [Privacy](https://minimalstylepublishing.com/privacy/)
 - [Contact](https://minimalstylepublishing.com/contact/)
+- [Copyright](https://minimalstylepublishing.com/copyright/): timestamped archive of original works
 
 ## Free games
 - [Daily Cat Logic Puzzle](https://minimalstylepublishing.com/play/cat-puzzle/): free daily cat sudoku. One cat in every row, column, and colored cushion. Cats cannot touch, even diagonally. Each puzzle has one verified solution.
