@@ -13,6 +13,7 @@ games:
   - the-deep
 image: /assets/apps/nappy-cat/01-home.webp
 image_alt: "The Nappy Cat home screen, with a cat asleep on a pink cushion"
+cat_picks: yes
 faq:
   - q: "What does Minimal Style Publishing make?"
     a: "Minimal Style Publishing makes simple, polished games and useful apps for iPhone. The home page lists 10 titles. Phi Bloom and Nappy Cat are live on the App Store. The other eight are coming soon."

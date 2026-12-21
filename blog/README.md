@@ -4,14 +4,14 @@ Daily publishing for [minimalstylepublishing.com](https://minimalstylepublishing
 
 ## Two-step workflow
 
-1. Add one Markdown file in `blog/posts/`. Name it `YYYY-MM-DD-slug.md`. Copy the front matter from a launch post. Required fields: `title`, `description`, `date`, `tldr`. Optional: `slug`, `updated`, `games` (app slugs such as `phi-bloom` or `nappy-cat`), `image`, `image_alt`, `faq` (list of `q` / `a`).
+1. Add one Markdown file in `blog/posts/`. Name it `YYYY-MM-DD-slug.md`. Copy the front matter from a launch post. Required fields: `title`, `description`, `date`, `tldr`. Optional: `slug`, `updated`, `games` (app slugs such as `phi-bloom` or `nappy-cat`), `image`, `image_alt`, `faq` (list of `q` / `a`), `cat_picks` (`yes` adds one “For cat lovers” card after the FAQ, linking to `/cozy-cat-picks/`).
 2. From the repo root, run:
 
 ```bash
 python3 tools/build.py
 ```
 
-That command writes `blog/<slug>/index.html`, rebuilds `blog/index.html`, `blog/rss.xml`, `sitemap.xml`, `llms.txt` and `robots.txt`, and adds the Blog and Advertise links to the existing pages. Sponsor cards live in `assets/sponsors.js`. A GA4 measurement ID in `site.config.json` (or `GA_MEASUREMENT_ID` / `NEXT_PUBLIC_GA_MEASUREMENT_ID`) is written into pages by this same command; leave it empty and no analytics tag is rendered.
+That command writes `blog/<slug>/index.html`, rebuilds `blog/index.html`, `blog/rss.xml`, `sitemap.xml`, `llms.txt` and `robots.txt`, and adds the Blog, Advertise, and Cozy cat picks links to the existing footers. Sponsor cards live in `assets/sponsors.js`. A GA4 measurement ID in `site.config.json` (or `GA_MEASUREMENT_ID` / `NEXT_PUBLIC_GA_MEASUREMENT_ID`) is written into pages by this same command; leave it empty and no analytics tag is rendered. The optional Adsly badge slot is `adslyBadgeHtml` in `tools/blog.py`; leave it empty and the footer shows no badge.
 
 Commit the new post and the generated files, then push. GitHub Pages serves the repo as static HTML.
 

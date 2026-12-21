@@ -13,9 +13,10 @@ reads blog/posts/*.md and writes:
   robots.txt
   llms.txt
 
-It also adds the Blog and Advertise links, the RSS link, and the current
-stylesheet version to the existing HTML pages, inserts the latest posts on
-the home page, and adds the Google tag only when a GA4 measurement ID is set.
+It also adds the Blog, Advertise, and Cozy cat picks links, the RSS link, and
+the current stylesheet version to the existing HTML pages, inserts the latest
+posts on the home page, keeps the optional Adsly badge slot in the footer, and
+adds the Google tag only when a GA4 measurement ID is set.
 
 ADDING A POST: add one Markdown file in blog/posts/ and rerun. See blog/README.md.
 """
@@ -68,13 +69,7 @@ def ensure_blog_chrome(html, posts):
         count=1,
         flags=re.S,
     )
-    html = re.sub(
-        r'(<nav aria-label="Footer">)(.*?)(</nav>)',
-        _inject_footer_nav,
-        html,
-        count=1,
-        flags=re.S,
-    )
+    html = apply_site_footer(html)
     if 'class="home-blog"' in html or "<section class=\"studio\">" in html:
         block = bloglib.home_blog_html(posts)
         if 'class="home-blog"' in html:
@@ -109,6 +104,13 @@ def _inject_footer_nav(match):
         else:
             inner = '<a href="/blog/">Blog</a>' + inner
     inner = _inject_advertise_link(inner)
+    if 'href="%s"' % bloglib.COZY_PICKS_HREF not in inner:
+        link = '<a href="%s">Cozy cat picks</a>' % bloglib.COZY_PICKS_HREF
+        mailto = re.search(r'<a href="mailto:', inner)
+        if mailto:
+            inner = inner[:mailto.start()] + link + inner[mailto.start():]
+        else:
+            inner += link
     return match.group(1) + inner + match.group(3)
 
 
@@ -122,6 +124,31 @@ def _inject_advertise_link(inner):
     if mailto:
         return inner[:mailto.start()] + '<a href="/advertise/">Advertise</a>' + inner[mailto.start():]
     return inner + '<a href="/advertise/">Advertise</a>'
+
+
+def apply_site_footer(html):
+    html = re.sub(
+        r'(<nav aria-label="Footer">)(.*?)(</nav>)',
+        _inject_footer_nav,
+        html,
+        count=1,
+        flags=re.S,
+    )
+    return ensure_adsly_slot(html)
+
+
+def ensure_adsly_slot(html):
+    slot = bloglib.adsly_slot_html()
+    pattern = re.compile(
+        re.escape(bloglib.ADSLY_START) + r".*?" + re.escape(bloglib.ADSLY_END),
+        re.S,
+    )
+    if pattern.search(html):
+        return pattern.sub(slot, html, count=1)
+    needle = "</nav>\n</div></footer>"
+    if needle in html:
+        return html.replace(needle, "</nav>\n" + slot + "\n</div></footer>", 1)
+    return html
 
 
 _GA_BLOCK = re.compile(r"\n?<!-- msp-ga:start -->.*?<!-- msp-ga:end -->", re.S)
@@ -157,7 +184,7 @@ def sitemap(posts):
     if os.path.exists(current):
         text = open(current, encoding="utf-8").read()
         urls = re.findall(r"<loc>(.*?)</loc>", text)
-    for extra in ["/advertise/", "/blog/"] + [p["path"] for p in posts]:
+    for extra in ["/advertise/", "/cozy-cat-picks/", "/blog/"] + [p["path"] for p in posts]:
         loc = SITE + extra
         if loc not in urls:
             urls.append(loc)
