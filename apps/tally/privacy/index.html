@@ -18,13 +18,14 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/style.css?v=1">
+<link rel="stylesheet" href="/assets/style.css?v=3">
+<link rel="alternate" type="application/rss+xml" title="Minimal Style Publishing Blog" href="https://minimalstylepublishing.com/blog/rss.xml">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="head"><div class="wrap head-in">
 <a class="brand" href="/" aria-label="Minimal Style Publishing, home"><img src="/favicon.svg" alt="" width="36" height="36"><span><b>Minimal</b> Style Publishing</span></a>
-<nav class="nav" aria-label="Main"><a href="/apps/tally/">Overview</a><a href="/tools/">Tools</a><a href="/contact/">Contact</a></nav>
+<nav class="nav" aria-label="Main"><a href="/apps/tally/">Overview</a><a href="/blog/">Blog</a><a href="/tools/">Tools</a><a href="/contact/">Contact</a></nav>
 </div></header>
 <main id="main">
 <section class="doc-hero"><div class="wrap">
@@ -34,27 +35,34 @@
 <section class="text"><div class="wrap doc-grid">
 <nav class="doc-nav" aria-label="Tally for Cal’ies pages"><p>Tally for Cal&rsquo;ies</p><ul><li><a href="/apps/tally/">Overview</a></li><li><a href="/apps/tally/privacy/" aria-current="page">Privacy policy</a></li><li><a href="/apps/tally/terms/">Terms of use</a></li><li><a href="/apps/tally/support/">Support</a></li></ul></nav>
 <div class="prose doc-body">
-<p class="small">Effective December 17, 2026.</p>
-<p>Tally for Cal&rsquo;ies (&ldquo;Tally&rdquo;) is a calorie counter for iPhone, published by Minimal Style Publishing. Tally has no ads, no analytics and no tracking. We do not sell your data or share it with data brokers.</p>
+<p class="small">Effective December 21, 2026.</p>
+<p>Tally for Cal&rsquo;ies (&ldquo;Tally&rdquo;) is a calorie counter for iPhone, published by Minimal Style Publishing. The free version of Tally shows ads from Google AdMob; Tally Pro has no ads. Tally has no analytics and does not track you across other companies&rsquo; apps or websites. We do not sell your data or share it with data brokers.</p>
 
 <h2>What we collect</h2>
 <ul class="plain-list">
 <li><strong>Your profile:</strong> sex, birth year, height, weight, goal, optional body fat percentage, the city or region you type, and your usual weather. We never collect your precise location or use GPS.</li>
 <li><strong>Your food logs:</strong> what you log, with calories and nutrients, plus the usual add-ins and recipes Tally learns.</li>
+<li><strong>Pregnancy and breastfeeding, if you turn them on:</strong> whether you&rsquo;re pregnant or breastfeeding, your due date, your weight before pregnancy and your baby&rsquo;s birth date. We use these only to set your calorie and water targets and to keep meal suggestions pregnancy-safe. Turn them off in Profile and we stop using them.</li>
 <li><strong>Apple Health data, if you allow it:</strong> weight, steps and workouts we read to set your target, and the nutrition we write back. You control this in the Health app. Health data is never used for ads.</li>
+<li><strong>Your shopping list and pantry:</strong> the items you add, so they sync between your devices.</li>
 <li><strong>Account details, if you sign in:</strong> an account ID, and your email if you sign in with email or share it through Sign in with Apple.</li>
-<li><strong>Meal photos and typed descriptions:</strong> sent to our server for AI nutrition analysis to identify the foods. Photos are processed in memory and deleted right away. We don&rsquo;t store them, they are never sold, and they are never used to train AI models.</li>
+<li><strong>Meal, fridge and pantry photos, and typed descriptions:</strong> sent to our server for AI nutrition analysis to identify the foods. Photos are processed in memory and deleted right away. We don&rsquo;t store them, they are never sold, and they are never used to train AI models.</li>
 </ul>
 <p>You can use Tally without signing in. Until you sign in, your logs stay on your iPhone, apart from an anonymous account used to count free scans.</p>
 
 <h2>How we use it</h2>
-<p>Only to run Tally: to set your calorie target, identify foods, save and sync your logs, and count free scans.</p>
+<p>Only to run Tally: to set your calorie target, identify foods, save and sync your logs, and count free scans. We never use your health, food or body information for advertising. Meal ideas, recipes, meal plans and search results are never sponsored or paid placements.</p>
+
+<h2>Ads in the free version</h2>
+<p>The free version shows ads from Google AdMob. Tally Pro has none. The ads are contextual, not personalized: we don&rsquo;t ask to track you, and we never give the ad service your health, food, weight, pregnancy or other personal information. Google&rsquo;s ad software receives what any app&rsquo;s ads need to show and count an ad, such as a device identifier, rough location from your IP address, and which ads were seen or tapped. In some regions Google asks for your consent first. See <a href="https://policies.google.com/privacy" rel="noopener">Google&rsquo;s privacy policy</a>.</p>
 
 <h2>Who processes it</h2>
 <ul class="plain-list">
 <li><strong>Supabase</strong> hosts the account and sync service that stores your account and logs.</li>
 <li><strong>Google (Gemini API)</strong> analyzes meal photos and typed descriptions to name foods and estimate portions, and, for Tally Pro meal ideas, a summary of your last 14 days (averages and common foods, no name or dates). We use Google&rsquo;s paid service, under which Google does not use the content to train its models.</li>
 <li><strong>USDA FoodData Central</strong> and <strong>Open Food Facts</strong> provide nutrition data. We send them food names and barcodes, never your personal details.</li>
+<li><strong>Google AdMob</strong> shows ads in the free version, as described above.</li>
+<li><strong>Instacart</strong>, only when you tap Order with Instacart: we send the names and amounts of the items on your shopping list, nothing else, so Instacart can make a list page for you. What happens on Instacart is covered by Instacart&rsquo;s privacy policy. Tally may earn a commission on orders.</li>
 <li><strong>Apple</strong> handles purchases. We never see your payment details.</li>
 </ul>
 
@@ -84,7 +92,7 @@
 </main>
 <footer class="foot"><div class="wrap foot-in">
 <div class="foot-brand"><img src="/favicon.svg" alt="" width="32" height="32"><div><p class="foot-name">Minimal Style Publishing</p><p class="foot-copy">&copy; 2026 Minimal Style Publishing. All rights reserved.<br>Tally for Cal&rsquo;ies &copy; 2026 Minimal Style Publishing.</p></div></div>
-<nav aria-label="Footer"><a href="/">Minimal Style Publishing</a><a href="/apps/tally/privacy/">Privacy</a><a href="mailto:support@minimalstylepublishing.com">support@minimalstylepublishing.com</a></nav>
+<nav aria-label="Footer"><a href="/">Minimal Style Publishing</a><a href="/blog/">Blog</a><a href="/apps/tally/privacy/">Privacy</a><a href="mailto:support@minimalstylepublishing.com">support@minimalstylepublishing.com</a></nav>
 </div></footer>
 </body>
 </html>

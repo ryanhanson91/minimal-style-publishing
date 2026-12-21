@@ -1,22 +1,65 @@
-# Minimal Style Publishing
+> Minimal Style Publishing is a small independent studio making simple, polished games and apps for iPhone. Site: https://minimalstylepublishing.com/
 
-> Minimal Style Publishing is a small independent studio making simple, polished games and apps for iPhone.
+The studio site lists each game and app, whether it is live on the App Store or coming soon, and links to privacy and support pages. The website itself collects nothing about visitors.
 
-## Main pages
-- [Home](https://minimalstylepublishing.com/): studio catalog
-- [Tools](https://minimalstylepublishing.com/tools/): free browser tools
-- [Privacy](https://minimalstylepublishing.com/privacy/)
-- [Contact](https://minimalstylepublishing.com/contact/)
-- [Copyright](https://minimalstylepublishing.com/copyright/): timestamped archive of original works
+## Games and apps
+
+- [Phi Bloom](https://minimalstylepublishing.com/apps/phi-bloom/): Tap on the golden angle. Plant each seed 137.5° from the last and grow real Fibonacci spirals, one tap at a time. Status: Live on the App Store. App Store: https://apps.apple.com/app/id6847935787
+  - Privacy: https://minimalstylepublishing.com/apps/phi-bloom/privacy/
+  - Support: https://minimalstylepublishing.com/apps/phi-bloom/support/
+- [Nappy Cat](https://minimalstylepublishing.com/apps/nappy-cat/): A cozy cat sudoku puzzle: one sleepy cat in every row, column and cushion, and no two cats touching. Status: Live on the App Store. App Store: https://apps.apple.com/app/id6847937350
+  - Privacy: https://minimalstylepublishing.com/apps/nappy-cat/privacy/
+  - Support: https://minimalstylepublishing.com/apps/nappy-cat/support/
+- [Block Party Smash](https://minimalstylepublishing.com/apps/block-party-smash/): Place jewel-like blocks on the 8×8 board, clear rows and columns in chain-reaction combos, and take on a new themed daily board every day. Status: Coming soon.
+  - Privacy: https://minimalstylepublishing.com/apps/block-party-smash/privacy/
+  - Support: https://minimalstylepublishing.com/apps/block-party-smash/support/
+- [Tidy Time Lane](https://minimalstylepublishing.com/apps/tidy-time-lane/): Tidy homes and shops down ten cozy streets, hear the story behind every object, and keep one treasure from each room for Bramble's burrow. Status: Coming soon.
+  - Privacy: https://minimalstylepublishing.com/apps/tidy-time-lane/privacy/
+  - Support: https://minimalstylepublishing.com/apps/tidy-time-lane/support/
+- [Lamplight Mine](https://minimalstylepublishing.com/apps/lamplight-mine/): A side-on dig for gems: sound the rock, free each gem without cracking it, and decide how deep to push. Status: Coming soon.
+  - Privacy: https://minimalstylepublishing.com/apps/lamplight-mine/privacy/
+  - Support: https://minimalstylepublishing.com/apps/lamplight-mine/support/
+- [Winnow: Word Duel](https://minimalstylepublishing.com/apps/winnow/): Take turns shrinking the dictionary until your opponent can't name a word. Status: Coming soon.
+  - Privacy: https://minimalstylepublishing.com/apps/winnow/privacy/
+  - Support: https://minimalstylepublishing.com/apps/winnow/support/
+- [ChaosDecide](https://minimalstylepublishing.com/apps/chaosdecide/): Can't decide? Let chaos decide. Spins, flips, rolls and draws for every time you just can't choose. Status: Coming soon.
+  - Privacy: https://minimalstylepublishing.com/apps/chaosdecide/privacy/
+  - Support: https://minimalstylepublishing.com/apps/chaosdecide/support/
+- [OneThing](https://minimalstylepublishing.com/apps/onething/): See just one next step, with a tiny way to start. Break big projects into small steps and focus with a timer that learns your pace. Status: Coming soon.
+  - Privacy: https://minimalstylepublishing.com/apps/onething/privacy/
+  - Support: https://minimalstylepublishing.com/apps/onething/support/
+- [The Deep: Text Dungeon](https://minimalstylepublishing.com/apps/the-deep/): No buttons. No menus. Type anything at all, from “sneak past the troll” to “suplex the zombie”, and the dungeon answers. Status: Coming soon.
+  - Privacy: https://minimalstylepublishing.com/apps/the-deep/privacy/
+  - Support: https://minimalstylepublishing.com/apps/the-deep/support/
+- [Tally for Cal'ies](https://minimalstylepublishing.com/apps/tally/): Snap a meal, scan a barcode or just type what you ate. Tally learns your usuals and keeps calorie counting quick. Status: Coming soon.
+  - Privacy: https://minimalstylepublishing.com/apps/tally/privacy/
+  - Support: https://minimalstylepublishing.com/apps/tally/support/
+- [StoryWeave](https://minimalstylepublishing.com/apps/storyweave/): Capture ideas freely, then weave them into storyboards, timelines, characters and lore. Status: Coming soon.
+  - Privacy: https://minimalstylepublishing.com/apps/storyweave/privacy/
+  - Support: https://minimalstylepublishing.com/apps/storyweave/support/
+
 
 ## Free tools
+
+- [Tools index](https://minimalstylepublishing.com/tools/)
 - [Word Duel helper](https://minimalstylepublishing.com/tools/word-duel-helper/): 5-letter Wordle / Word Duel pattern and letter helper
 - [Cozy puzzle finder](https://minimalstylepublishing.com/tools/cozy-puzzle-finder/): 4-question quiz recommending Nappy Cat, Phi Bloom, Clappy Cat, or Winnow
 - [Single-task focus timer](https://minimalstylepublishing.com/tools/single-task-timer/): Pomodoro and custom timer with a sound toggle
 
-## Apps
-- [Nappy Cat](https://minimalstylepublishing.com/apps/nappy-cat/): cozy cat logic puzzle, also known as Nap Spots. Live on the App Store.
-- [Phi Bloom](https://minimalstylepublishing.com/apps/phi-bloom/): Fibonacci rhythm game. Live on the App Store.
-- [Clappy Cat](https://minimalstylepublishing.com/apps/clappy-cat/): one-tap arcade game. Live on the App Store.
-- [Winnow: Word Duel](https://minimalstylepublishing.com/apps/winnow/): coming soon
-- [OneThing](https://minimalstylepublishing.com/apps/onething/): calm focus planner. Coming soon.
+## Blog
+
+- [Blog index](https://minimalstylepublishing.com/blog/)
+- [RSS](https://minimalstylepublishing.com/blog/rss.xml)
+- [Cozy and minimalist iPhone games from Minimal Style Publishing](https://minimalstylepublishing.com/blog/cozy-minimalist-iphone-games/): A factual guide to Minimal Style Publishing's iPhone catalog: live games Phi Bloom and Nappy Cat, plus the coming-soon games and apps on the studio site.
+- [Phi Bloom: tap on the golden angle and grow Fibonacci spirals](https://minimalstylepublishing.com/blog/phi-bloom-golden-angle/): Phi Bloom is an iPhone rhythm game from Minimal Style Publishing. Plant each seed 137.5 degrees from the last, grow Fibonacci spirals, and play Bloom free.
+- [How to play Nappy Cat, the cozy cat sudoku puzzle for iPhone](https://minimalstylepublishing.com/blog/how-to-play-nappy-cat/): Nappy Cat is a cozy cat sudoku puzzle for iPhone from Minimal Style Publishing: one sleepy cat in every row, column and cushion, and no two cats touching.
+
+## Studio
+
+- [Home](https://minimalstylepublishing.com/)
+- [Tools](https://minimalstylepublishing.com/tools/)
+- [Privacy](https://minimalstylepublishing.com/privacy/)
+- [Copyright](https://minimalstylepublishing.com/copyright/)
+- [Contact](https://minimalstylepublishing.com/contact/)
+- Email: support@minimalstylepublishing.com
+- [Sitemap](https://minimalstylepublishing.com/sitemap.xml)
