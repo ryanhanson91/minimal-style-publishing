@@ -26,3 +26,4 @@ User-agent: Applebot-Extended
 Allow: /
 
 Sitemap: https://minimalstylepublishing.com/sitemap.xml
+# LLM-oriented site summary: https://minimalstylepublishing.com/llms.txt

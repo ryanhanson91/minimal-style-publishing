@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Single-task focus timer | Free Pomodoro timer online</title>
+<meta name="description" content="A free, zero-distraction single-task focus timer. Use a 25-minute Pomodoro, a 5-minute break, or a custom countdown, with an optional sound toggle.">
+<link rel="canonical" href="https://minimalstylepublishing.com/tools/single-task-timer/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Minimal Style Publishing">
+<meta property="og:title" content="Single-task focus timer | Free Pomodoro timer online">
+<meta property="og:description" content="A quiet Pomodoro or custom timer for one task at a time.">
+<meta property="og:url" content="https://minimalstylepublishing.com/tools/single-task-timer/">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#f6f1e8">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=1">
+<link rel="stylesheet" href="/tools/tools.css?v=1">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Single-Task Focus Timer","url":"https://minimalstylepublishing.com/tools/single-task-timer/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"A free minimalist Pomodoro and custom focus timer for one task at a time.","publisher":{"@type":"Organization","name":"Minimal Style Publishing","url":"https://minimalstylepublishing.com/"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How does this Pomodoro timer work?","acceptedAnswer":{"@type":"Answer","text":"Choose a 25-minute focus session, a 5-minute break, or a custom length. Start the timer, pause if needed, and optionally turn the end chime off."}},{"@type":"Question","name":"Can I name the task I am focusing on?","acceptedAnswer":{"@type":"Answer","text":"Yes. Type one task name and the timer keeps that single task in view."}},{"@type":"Question","name":"Is there an iPhone app for one-task focus?","acceptedAnswer":{"@type":"Answer","text":"OneThing is Minimal Style Publishing's calm focus planner. It shows one next step at a time and includes a focus timer."}}]}]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="head"><div class="wrap head-in">
+<a class="brand" href="/" aria-label="Minimal Style Publishing, home"><img src="/favicon.svg" alt="" width="36" height="36"><span><b>Minimal</b> Style Publishing</span></a>
+<nav class="nav" aria-label="Main"><a href="/#apps">Apps</a><a href="/blog/">Blog</a><a href="/tools/">Tools</a><a href="/privacy/">Privacy</a><a href="/contact/">Contact</a></nav>
+</div></header>
+<main id="main">
+<section class="tool-hero"><div class="wrap">
+<p class="crumb"><a href="/tools/">&larr; Tools</a></p>
+<p class="eyebrow">Zero-distraction timer</p>
+<h1>Single-task focus timer</h1>
+<p class="lead">One task. One clock. A quiet Pomodoro, a short break, or a custom countdown.</p>
+</div></section>
+<section><div class="wrap">
+<div class="tool-panel">
+<div class="mode-row">
+<button type="button" id="mode-pomo" aria-pressed="true">Pomodoro 25</button>
+<button type="button" id="mode-break" aria-pressed="false">Break 5</button>
+<button type="button" id="mode-custom" aria-pressed="false">Custom</button>
+</div>
+<div class="field"><label for="task-name">The one task</label><input id="task-name" maxlength="80" placeholder="Write the next paragraph"></div>
+<div class="field"><label for="custom-min">Custom minutes</label><input id="custom-min" type="number" min="1" max="180" value="25"></div>
+<p class="timer-face" id="time-display">25:00</p>
+<p class="timer-status" id="timer-status">Ready when you are.</p>
+<div class="timer-actions">
+<button type="button" class="btn" id="start-btn">Start</button>
+<button type="button" id="pause-btn">Pause</button>
+<button type="button" id="reset-btn">Reset</button>
+<button type="button" id="sound-btn" aria-pressed="true">Sound on</button>
+</div>
+</div>
+<div class="cta-banner">
+<p>Want a planner that keeps one next step in view? OneThing is a calm ADHD focus planner for iPhone.</p>
+<p class="row"><a class="btn" href="/apps/onething/">See OneThing</a></p>
+</div>
+</div></section>
+<section class="faq"><div class="wrap narrow">
+<h2>Focus timer FAQ</h2>
+<details><summary>How does this Pomodoro timer work?</summary><p>Choose a 25-minute focus session, a 5-minute break, or a custom length. Start the timer, pause if needed, and optionally turn the end chime off.</p></details>
+<details><summary>Can I name the task I am focusing on?</summary><p>Yes. Type one task name and the timer keeps that single task in view.</p></details>
+<details><summary>Is there an iPhone app for one-task focus?</summary><p>OneThing is Minimal Style Publishing’s calm focus planner. It shows one next step at a time and includes a focus timer. See the <a href="/apps/onething/">OneThing page</a>.</p></details>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap foot-in">
+<div class="foot-brand"><img src="/favicon.svg" alt="" width="32" height="32"><div><p class="foot-name">Minimal Style Publishing</p><p class="foot-copy">&copy; 2026 Minimal Style Publishing. All rights reserved.</p></div></div>
+<nav aria-label="Footer"><a href="/#apps">Apps</a><a href="/blog/">Blog</a><a href="/tools/">Tools</a><a href="/privacy/">Privacy</a><a href="/contact/">Contact</a><a href="/copyright/">Copyright</a></nav>
+</div></footer>
+<script src="/tools/single-task-timer/app.js"></script>
+</body>
+</html>
