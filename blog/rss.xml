@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Minimal Style Publishing Blog</title>
+    <link>https://minimalstylepublishing.com/blog/</link>
+    <description>Notes from Minimal Style Publishing on its iPhone games and apps: how they play, what is live on the App Store, and what is coming soon.</description>
+    <language>en</language>
+    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://minimalstylepublishing.com/blog/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Cozy and minimalist iPhone games from Minimal Style Publishing</title>
+      <link>https://minimalstylepublishing.com/blog/cozy-minimalist-iphone-games/</link>
+      <guid isPermaLink="true">https://minimalstylepublishing.com/blog/cozy-minimalist-iphone-games/</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <description>A factual guide to Minimal Style Publishing's iPhone catalog: live games Phi Bloom and Nappy Cat, plus the coming-soon games and apps on the studio site.</description>
+    </item>
+    <item>
+      <title>Phi Bloom: tap on the golden angle and grow Fibonacci spirals</title>
+      <link>https://minimalstylepublishing.com/blog/phi-bloom-golden-angle/</link>
+      <guid isPermaLink="true">https://minimalstylepublishing.com/blog/phi-bloom-golden-angle/</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Phi Bloom is an iPhone rhythm game from Minimal Style Publishing. Plant each seed 137.5 degrees from the last, grow Fibonacci spirals, and play Bloom free.</description>
+    </item>
+    <item>
+      <title>How to play Nappy Cat, the cozy cat sudoku puzzle for iPhone</title>
+      <link>https://minimalstylepublishing.com/blog/how-to-play-nappy-cat/</link>
+      <guid isPermaLink="true">https://minimalstylepublishing.com/blog/how-to-play-nappy-cat/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Nappy Cat is a cozy cat sudoku puzzle for iPhone from Minimal Style Publishing: one sleepy cat in every row, column and cushion, and no two cats touching.</description>
+    </item>
+  </channel>
+</rss>
