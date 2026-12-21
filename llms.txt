@@ -1,9 +1,14 @@
+# Minimal Style Publishing
+
 > Minimal Style Publishing is a small independent studio making simple, polished games and apps for iPhone. Site: https://minimalstylepublishing.com/
 
 The studio site lists each game and app, whether it is live on the App Store or coming soon, and links to privacy and support pages. The website itself collects nothing about visitors.
 
 ## Games and apps
 
+- [Clappy Cat](https://minimalstylepublishing.com/apps/clappy-cat/): Tap to jump. Clap the bug. A one-tap timing game with 154 levels, 26 cats and one cat who just wants two hours of sleep. Status: Live on the App Store. App Store: https://apps.apple.com/app/id6788900569
+  - Privacy: https://clappycat.com/privacy/
+  - Support: https://clappycat.com/support/
 - [Phi Bloom](https://minimalstylepublishing.com/apps/phi-bloom/): Tap on the golden angle. Plant each seed 137.5° from the last and grow real Fibonacci spirals, one tap at a time. Status: Live on the App Store. App Store: https://apps.apple.com/app/id6847935787
   - Privacy: https://minimalstylepublishing.com/apps/phi-bloom/privacy/
   - Support: https://minimalstylepublishing.com/apps/phi-bloom/support/
@@ -38,7 +43,6 @@ The studio site lists each game and app, whether it is live on the App Store or 
   - Privacy: https://minimalstylepublishing.com/apps/storyweave/privacy/
   - Support: https://minimalstylepublishing.com/apps/storyweave/support/
 
-
 ## Free tools
 
 - [Tools index](https://minimalstylepublishing.com/tools/)
@@ -50,6 +54,7 @@ The studio site lists each game and app, whether it is live on the App Store or 
 
 - [Blog index](https://minimalstylepublishing.com/blog/)
 - [RSS](https://minimalstylepublishing.com/blog/rss.xml)
+- [How to play Clappy Cat, the one-tap iPhone game that claps bugs](https://minimalstylepublishing.com/blog/how-to-play-clappy-cat/): Clappy Cat is a one-tap timing game for iPhone from Minimal Style Publishing. Tap to jump, clap each bug, and play 154 levels. It is live on the App Store.
 - [Cozy and minimalist iPhone games from Minimal Style Publishing](https://minimalstylepublishing.com/blog/cozy-minimalist-iphone-games/): A factual guide to Minimal Style Publishing's iPhone catalog: live games Phi Bloom and Nappy Cat, plus the coming-soon games and apps on the studio site.
 - [Phi Bloom: tap on the golden angle and grow Fibonacci spirals](https://minimalstylepublishing.com/blog/phi-bloom-golden-angle/): Phi Bloom is an iPhone rhythm game from Minimal Style Publishing. Plant each seed 137.5 degrees from the last, grow Fibonacci spirals, and play Bloom free.
 - [How to play Nappy Cat, the cozy cat sudoku puzzle for iPhone](https://minimalstylepublishing.com/blog/how-to-play-nappy-cat/): Nappy Cat is a cozy cat sudoku puzzle for iPhone from Minimal Style Publishing: one sleepy cat in every row, column and cushion, and no two cats touching.
