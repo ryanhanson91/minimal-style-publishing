@@ -29,6 +29,12 @@ esc = html.escape
 
 # Current catalog, taken from the studio home page and each app page.
 APPS = [
+    {"slug": "clappy-cat", "name": "Clappy Cat", "kind": "One-tap timing game", "status": "live",
+     "tagline": "Tap to jump. Clap the bug. A one-tap timing game with 154 levels, 26 cats and one cat who just wants two hours of sleep.",
+     "store_url": "https://apps.apple.com/app/id6788900569",
+     "image": "/assets/apps/clappy-cat/01-garden.webp",
+     "privacy": "https://clappycat.com/privacy/",
+     "support": "https://clappycat.com/support/"},
     {"slug": "phi-bloom", "name": "Phi Bloom", "kind": "Rhythm game", "status": "live",
      "tagline": "Tap on the golden angle. Plant each seed 137.5° from the last and grow real Fibonacci spirals, one tap at a time.",
      "store_url": "https://apps.apple.com/app/id6847935787",
@@ -66,6 +72,18 @@ APPS = [
 
 def apps_by_slug():
     return {a["slug"]: a for a in APPS}
+
+
+def app_privacy_url(app):
+    return app.get("privacy") or "/apps/%s/privacy/" % app["slug"]
+
+
+def app_support_url(app):
+    return app.get("support") or "/apps/%s/support/" % app["slug"]
+
+
+def abs_or_site(url):
+    return url if url.startswith("http") else SITE + url
 
 
 def parse_front_matter(text):
@@ -408,13 +426,13 @@ def page_shell(title, desc, path, body, extra_head="", jsonld="", og_type="websi
 <a class="skip" href="#main">Skip to content</a>
 <header class="head"><div class="wrap head-in">
 <a class="brand" href="/" aria-label="%(n)s, home"><img src="/favicon.svg" alt="" width="36" height="36"><span><b>Minimal</b> Style Publishing</span></a>
-<nav class="nav" aria-label="Main"><a href="/#apps">Apps</a><a href="/blog/">Blog</a><a href="/privacy/">Privacy</a><a href="/contact/">Contact</a></nav>
+<nav class="nav" aria-label="Main"><a href="/#apps">Apps</a><a href="/blog/">Blog</a><a href="/tools/">Tools</a><a href="/privacy/">Privacy</a><a href="/contact/">Contact</a></nav>
 </div></header>
 <main id="main">
 %(b)s</main>
 <footer class="foot"><div class="wrap foot-in">
 <div class="foot-brand"><img src="/favicon.svg" alt="" width="32" height="32"><div><p class="foot-name">%(n)s</p><p class="foot-copy">&copy; 2026 %(n)s. All rights reserved.</p></div></div>
-<nav aria-label="Footer"><a href="/#apps">Apps</a><a href="/blog/">Blog</a><a href="/privacy/">Privacy</a><a href="/contact/">Contact</a><a href="/copyright/">Copyright</a><a href="mailto:%(e)s">%(e)s</a></nav>
+<nav aria-label="Footer"><a href="/#apps">Apps</a><a href="/blog/">Blog</a><a href="/tools/">Tools</a><a href="/privacy/">Privacy</a><a href="/contact/">Contact</a><a href="/copyright/">Copyright</a><a href="mailto:%(e)s">%(e)s</a></nav>
 </div></footer>
 </body>
 </html>
@@ -519,9 +537,13 @@ def article_body(post):
     related = []
     for slug in post["games"]:
         app = known[slug]
+        privacy = app_privacy_url(app)
+        support = app_support_url(app)
+        priv_rel = ' rel="noopener"' if privacy.startswith("http") else ""
+        supp_rel = ' rel="noopener"' if support.startswith("http") else ""
         related.append(
-            '<li><a href="/apps/%s/">%s</a> · <a href="/apps/%s/privacy/">Privacy</a> · <a href="/apps/%s/support/">Support</a></li>'
-            % (slug, esc(app["name"]), slug, slug)
+            '<li><a href="/apps/%s/">%s</a> · <a href="%s"%s>Privacy</a> · <a href="%s"%s>Support</a></li>'
+            % (slug, esc(app["name"]), esc(privacy, quote=True), priv_rel, esc(support, quote=True), supp_rel)
         )
     related_html = ""
     if related:
@@ -670,9 +692,22 @@ def llms_txt(posts):
         status = "Live on the App Store" if a["status"] == "live" else "Coming soon"
         extra = " App Store: %s" % a["store_url"] if a.get("store_url") else ""
         lines.append("- [%s](%s/apps/%s/): %s Status: %s.%s" % (a["name"], SITE, a["slug"], a["tagline"], status, extra))
-        lines.append("  - Privacy: %s/apps/%s/privacy/" % (SITE, a["slug"]))
-        lines.append("  - Support: %s/apps/%s/support/" % (SITE, a["slug"]))
-    lines += ["", "## Blog", "", "- [Blog index](%s/blog/)" % SITE, "- [RSS](%s/blog/rss.xml)" % SITE]
+        lines.append("  - Privacy: %s" % abs_or_site(app_privacy_url(a)))
+        lines.append("  - Support: %s" % abs_or_site(app_support_url(a)))
+    lines += [
+        "",
+        "## Free tools",
+        "",
+        "- [Tools index](%s/tools/)" % SITE,
+        "- [Word Duel helper](%s/tools/word-duel-helper/): 5-letter Wordle / Word Duel pattern and letter helper" % SITE,
+        "- [Cozy puzzle finder](%s/tools/cozy-puzzle-finder/): 4-question quiz recommending Nappy Cat, Phi Bloom, Clappy Cat, or Winnow" % SITE,
+        "- [Single-task focus timer](%s/tools/single-task-timer/): Pomodoro and custom timer with a sound toggle" % SITE,
+        "",
+        "## Blog",
+        "",
+        "- [Blog index](%s/blog/)" % SITE,
+        "- [RSS](%s/blog/rss.xml)" % SITE,
+    ]
     for p in posts:
         lines.append("- [%s](%s): %s" % (p["title"], p["url"], p["description"]))
     lines += [
@@ -680,6 +715,7 @@ def llms_txt(posts):
         "## Studio",
         "",
         "- [Home](%s/)" % SITE,
+        "- [Tools](%s/tools/)" % SITE,
         "- [Privacy](%s/privacy/)" % SITE,
         "- [Copyright](%s/copyright/)" % SITE,
         "- [Contact](%s/contact/)" % SITE,
@@ -693,7 +729,11 @@ def llms_txt(posts):
 def robots_txt():
     agents = ["*", "GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "anthropic-ai", "PerplexityBot", "Google-Extended", "Applebot-Extended"]
     blocks = ["User-agent: %s\nAllow: /" % agent for agent in agents]
-    return "\n\n".join(blocks) + "\n\nSitemap: %s/sitemap.xml\n" % SITE
+    return (
+        "\n\n".join(blocks)
+        + "\n\nSitemap: %s/sitemap.xml\n" % SITE
+        + "# LLM-oriented site summary: %s/llms.txt\n" % SITE
+    )
 
 
 def home_blog_html(posts):

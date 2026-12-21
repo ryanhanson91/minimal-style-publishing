@@ -35,3 +35,4 @@ Ground every claim in the game and app pages already in this repository. Do not 
 - [How to play Nappy Cat](posts/2026-12-18-how-to-play-nappy-cat.md)
 - [Phi Bloom: tap on the golden angle](posts/2026-12-19-phi-bloom-golden-angle.md)
 - [Cozy and minimalist iPhone games](posts/2026-12-20-cozy-minimalist-iphone-games.md)
+- [How to play Clappy Cat](posts/2026-12-21-how-to-play-clappy-cat.md)
