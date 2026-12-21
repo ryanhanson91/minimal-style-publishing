@@ -4,7 +4,7 @@ Daily publishing for [minimalstylepublishing.com](https://minimalstylepublishing
 
 ## Two-step workflow
 
-1. Add one Markdown file in `blog/posts/`. Name it `YYYY-MM-DD-slug.md`. Copy the front matter from a launch post. Required fields: `title`, `description`, `date`, `tldr`. Optional: `slug`, `updated`, `games` (app slugs such as `phi-bloom` or `nappy-cat`), `image`, `image_alt`, `faq` (list of `q` / `a`).
+1. Add one Markdown file in `blog/posts/`. Name it `YYYY-MM-DD-slug.md`. Copy the front matter from a launch post. Required fields: `title`, `description`, `date`, `tldr`. Optional: `slug`, `updated`, `games` (app slugs such as `phi-bloom` or `nappy-cat`), `image`, `image_alt`, `faq` (list of `q` / `a`), `cat_picks` (`true` adds one “For cat lovers” card after the FAQ, linking to `/cozy-cat-picks/`).
 2. From the repo root, run:
 
 ```bash

@@ -23,7 +23,7 @@ BLOG_DESC = (
     "Notes from Minimal Style Publishing on its iPhone games and apps: how they play, "
     "what is live on the App Store, and what is coming soon."
 )
-CSS_V = "7"
+CSS_V = "8"
 GA_ID_RE = re.compile(r"^G-[A-Za-z0-9]+$")
 _GA_WARNED = set()
 
@@ -296,6 +296,7 @@ def _normalize(meta, body, filename):
         "image": str(meta.get("image") or ""),
         "image_alt": str(meta.get("image_alt") or meta["title"]),
         "faq": faq,
+        "cat_picks": str(meta.get("cat_picks") or "").lower() in ("true", "yes", "1"),
         "body": body,
         "path": "/blog/%s/" % slug,
         "url": SITE + "/blog/%s/" % slug,
@@ -525,9 +526,11 @@ def page_shell(title, desc, path, body, extra_head="", jsonld="", og_type="websi
 %(b)s</main>
 <footer class="foot"><div class="wrap foot-in">
 <div class="foot-brand"><img src="/favicon.svg" alt="" width="32" height="32"><div><p class="foot-name">%(n)s</p><p class="foot-copy">&copy; 2026 %(n)s. All rights reserved.</p></div></div>
-<nav aria-label="Footer"><a href="/#apps">Apps</a><a href="/blog/">Blog</a><a href="/tools/">Tools</a><a href="/privacy/">Privacy</a><a href="/advertise/">Advertise</a><a href="/contact/">Contact</a><a href="/copyright/">Copyright</a><a href="mailto:%(e)s">%(e)s</a></nav>
+<nav aria-label="Footer"><a href="/#apps">Apps</a><a href="/blog/">Blog</a><a href="/tools/">Tools</a><a href="/privacy/">Privacy</a><a href="/advertise/">Advertise</a><a href="/contact/">Contact</a><a href="/copyright/">Copyright</a><a href="/cozy-cat-picks/">Cozy cat picks</a><a href="mailto:%(e)s">%(e)s</a></nav>
+<div class="foot-adsly" data-adsly-badge></div>
 </div></footer>
-%(scripts)s</body>
+%(scripts)s<script src="/assets/footer.js" defer></script>
+</body>
 </html>
 """ % {
         "t": esc(title), "d": esc(desc), "u": SITE + path, "n": NAME, "v": CSS_V,
@@ -674,7 +677,7 @@ def article_body(post):
 <div class="blog-body"><div class="wrap">
 <div class="prose blog-prose">
 %(body)s
-%(faq)s
+%(faq)s%(callout)s
 %(related)s
 <p class="blog-source">Facts in this article come from the Minimal Style Publishing pages. Questions: <a href="mailto:%(email)s">%(email)s</a>.</p>
 </div>
@@ -690,10 +693,23 @@ def article_body(post):
         "figure": figure,
         "body": markdown(post["body"]),
         "faq": faq_html,
+        "callout": cat_lovers_callout(post),
         "related": related_html,
         "email": EMAIL,
         "slot": sponsor_aside_html(),
     }
+
+
+def cat_lovers_callout(post):
+    if not post.get("cat_picks"):
+        return ""
+    return (
+        '\n<aside class="cat-callout">'
+        "<div><p class=\"cat-callout-k\">For cat lovers</p>"
+        "<p>A few cozy things for the cat at home: a perch, fresh water, and a small gift.</p></div>"
+        '<a href="/cozy-cat-picks/">See the cozy cat picks</a>'
+        "</aside>"
+    )
 
 
 def article_jsonld(post):
@@ -798,6 +814,10 @@ def llms_txt(posts):
         "- [Word Duel helper](%s/tools/word-duel-helper/): 5-letter Wordle / Word Duel pattern and letter helper" % SITE,
         "- [Cozy puzzle finder](%s/tools/cozy-puzzle-finder/): 4-question quiz recommending Nappy Cat, Phi Bloom, Clappy Cat, or Winnow" % SITE,
         "- [Single-task focus timer](%s/tools/single-task-timer/): Pomodoro and custom timer with a sound toggle" % SITE,
+        "",
+        "## Cozy cat picks",
+        "",
+        "- [Cozy cat picks](%s/cozy-cat-picks/): Six cozy cat things we like. Some links on that page are affiliate links." % SITE,
         "",
         "## Blog",
         "",
