@@ -2,7 +2,7 @@
 
 > Minimal Style Publishing is a small independent studio making simple, polished games and apps for iPhone. Site: https://minimalstylepublishing.com/
 
-The studio site lists each game and app, whether it is live on the App Store or coming soon, and links to privacy and support pages. The website itself collects nothing about visitors.
+The studio site lists each game and app, whether it is live on the App Store or coming soon, and links to privacy and support pages. Sponsor cards on the home page and blog are ordinary links. Google Analytics loads only when a GA4 measurement ID is configured; with that ID empty, the site does not send visitor data to Google.
 
 ## Games and apps
 
@@ -68,6 +68,7 @@ The studio site lists each game and app, whether it is live on the App Store or 
 - [Home](https://minimalstylepublishing.com/)
 - [Tools](https://minimalstylepublishing.com/tools/)
 - [Privacy](https://minimalstylepublishing.com/privacy/)
+- [Advertise](https://minimalstylepublishing.com/advertise/)
 - [Copyright](https://minimalstylepublishing.com/copyright/)
 - [Contact](https://minimalstylepublishing.com/contact/)
 - Email: support@minimalstylepublishing.com

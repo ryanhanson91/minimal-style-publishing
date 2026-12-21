@@ -23,9 +23,100 @@ BLOG_DESC = (
     "Notes from Minimal Style Publishing on its iPhone games and apps: how they play, "
     "what is live on the App Store, and what is coming soon."
 )
-CSS_V = "6"
+CSS_V = "8"
+GA_ID_RE = re.compile(r"^G-[A-Za-z0-9]+$")
+_GA_WARNED = set()
 
 esc = html.escape
+
+# Edit assets/sponsors.js to change the cards. These snippets only place the empty slot.
+SPONSOR_SCRIPTS = (
+    '<script src="/assets/sponsors.js" defer></script>\n'
+    '<script src="/assets/sponsor-slot.js" defer></script>\n'
+)
+
+
+def _repo_root():
+    return os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+def _site_config():
+    path = os.path.join(_repo_root(), "site.config.json")
+    try:
+        with open(path, encoding="utf-8") as fh:
+            data = json.load(fh)
+    except (FileNotFoundError, json.JSONDecodeError):
+        return {}
+    return data if isinstance(data, dict) else {}
+
+
+def ga_measurement_id():
+    """GA4 Measurement ID, or "" when analytics must not render.
+
+    GA_MEASUREMENT_ID and NEXT_PUBLIC_GA_MEASUREMENT_ID win when set.
+    Otherwise site.config.json "gaMeasurementId" is used. Anything that is
+    not a G- ID renders nothing.
+    """
+    source = ""
+    raw = ""
+    for key in ("GA_MEASUREMENT_ID", "NEXT_PUBLIC_GA_MEASUREMENT_ID"):
+        val = os.environ.get(key, "").strip()
+        if val:
+            source, raw = key, val
+            break
+    if not source:
+        raw = str(_site_config().get("gaMeasurementId") or "").strip()
+        source = "site.config.json"
+    if not raw:
+        return ""
+    if GA_ID_RE.fullmatch(raw):
+        return raw
+    if source not in _GA_WARNED:
+        _GA_WARNED.add(source)
+        print("  warning: %s is %r, not a GA4 id (G-...). Analytics stays off." % (source, raw))
+    return ""
+
+
+def ga_head_html():
+    mid = ga_measurement_id()
+    if not mid:
+        return ""
+    safe = esc(mid, quote=True)
+    return (
+        "\n<!-- msp-ga:start -->\n"
+        '<script async src="https://www.googletagmanager.com/gtag/js?id=' + safe + '"></script>\n'
+        '<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}'
+        'gtag("js",new Date());gtag("config","' + safe + '");</script>\n'
+        "<!-- msp-ga:end -->"
+    )
+
+
+def sponsor_aside_html():
+    return (
+        '<aside class="sponsor-slot" data-sponsor-slot hidden aria-label="Studio picks and an open sponsor spot"></aside>\n'
+        + _sponsor_noscript()
+    )
+
+
+def sponsor_band_html():
+    return (
+        '<section class="sponsor-band" aria-label="Studio picks and an open sponsor spot"><div class="wrap">\n'
+        '<div class="sponsor-slot" data-sponsor-slot hidden></div>\n'
+        + _sponsor_noscript()
+        + "</div></section>\n"
+    )
+
+
+def _sponsor_noscript():
+    return (
+        '<noscript><aside class="sponsor-slot" aria-label="Open sponsor spot">'
+        '<a class="sponsor-card is-open" href="/advertise/">'
+        '<span class="sponsor-mark" aria-hidden="true">+</span>'
+        '<span class="sponsor-copy"><span class="sponsor-kicker">This spot is open</span>'
+        "<strong>Your indie game or cat brand here — from $15/week</strong>"
+        '<span class="sponsor-text">A featured week, a free AdSwap, or a Cozy Cat Picks slot.</span>'
+        '<span class="sponsor-cta">See the spots</span></span></a></aside></noscript>\n'
+    )
 
 # Current catalog, taken from the studio home page and each app page.
 APPS = [
@@ -398,6 +489,8 @@ def game_node(app):
 def page_shell(title, desc, path, body, extra_head="", jsonld="", og_type="website", twitter_card="summary"):
     extra = ("\n" + extra_head) if extra_head else ""
     ld = ("\n" + jsonld) if jsonld else ""
+    scripts = SPONSOR_SCRIPTS if "data-sponsor-slot" in body else ""
+    ga = ga_head_html()
     return """<!doctype html>
 <html lang="en">
 <head>
@@ -421,7 +514,7 @@ def page_shell(title, desc, path, body, extra_head="", jsonld="", og_type="websi
 <link rel="alternate" type="application/rss+xml" title="%(bn)s" href="%(site)s/blog/rss.xml">
 <link rel="preload" href="/assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/style.css?v=%(v)s">%(x)s%(ld)s
+<link rel="stylesheet" href="/assets/style.css?v=%(v)s">%(x)s%(ld)s%(ga)s
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -433,16 +526,16 @@ def page_shell(title, desc, path, body, extra_head="", jsonld="", og_type="websi
 %(b)s</main>
 <footer class="foot"><div class="wrap foot-in">
 <div class="foot-brand"><img src="/favicon.svg" alt="" width="32" height="32"><div><p class="foot-name">%(n)s</p><p class="foot-copy">&copy; 2026 %(n)s. All rights reserved.</p></div></div>
-<nav aria-label="Footer"><a href="/#apps">Apps</a><a href="/blog/">Blog</a><a href="/tools/">Tools</a><a href="/privacy/">Privacy</a><a href="/contact/">Contact</a><a href="/copyright/">Copyright</a><a href="/cozy-cat-picks/">Cozy cat picks</a><a href="mailto:%(e)s">%(e)s</a></nav>
+<nav aria-label="Footer"><a href="/#apps">Apps</a><a href="/blog/">Blog</a><a href="/tools/">Tools</a><a href="/privacy/">Privacy</a><a href="/advertise/">Advertise</a><a href="/contact/">Contact</a><a href="/copyright/">Copyright</a><a href="/cozy-cat-picks/">Cozy cat picks</a><a href="mailto:%(e)s">%(e)s</a></nav>
 <div class="foot-adsly" data-adsly-badge></div>
 </div></footer>
-<script src="/assets/footer.js" defer></script>
+%(scripts)s<script src="/assets/footer.js" defer></script>
 </body>
 </html>
 """ % {
         "t": esc(title), "d": esc(desc), "u": SITE + path, "n": NAME, "v": CSS_V,
         "b": body, "e": EMAIL, "x": extra, "ld": ld, "og": og_type, "tw": twitter_card,
-        "bn": esc(BLOG_NAME, quote=True), "site": SITE,
+        "bn": esc(BLOG_NAME, quote=True), "site": SITE, "ga": ga, "scripts": scripts,
     }
 
 
@@ -491,8 +584,9 @@ def index_body(posts):
 </div></section>
 <section class="blog-index"><div class="wrap">
 %s
+%s
 </div></section>
-""" % listing
+""" % (listing, sponsor_aside_html())
 
 
 def index_jsonld(posts):
@@ -587,6 +681,7 @@ def article_body(post):
 %(related)s
 <p class="blog-source">Facts in this article come from the Minimal Style Publishing pages. Questions: <a href="mailto:%(email)s">%(email)s</a>.</p>
 </div>
+%(slot)s
 </div></div>
 </article>
 """ % {
@@ -601,6 +696,7 @@ def article_body(post):
         "callout": cat_lovers_callout(post),
         "related": related_html,
         "email": EMAIL,
+        "slot": sponsor_aside_html(),
     }
 
 
@@ -699,7 +795,7 @@ def llms_txt(posts):
         "",
         "> %s is a small independent studio making simple, polished games and apps for iPhone. Site: %s/" % (NAME, SITE),
         "",
-        "The studio site lists each game and app, whether it is live on the App Store or coming soon, and links to privacy and support pages. The website itself collects nothing about visitors.",
+        "The studio site lists each game and app, whether it is live on the App Store or coming soon, and links to privacy and support pages. Sponsor cards on the home page and blog are ordinary links. Google Analytics loads only when a GA4 measurement ID is configured; with that ID empty, the site does not send visitor data to Google.",
         "",
         "## Games and apps",
         "",
@@ -737,6 +833,7 @@ def llms_txt(posts):
         "- [Home](%s/)" % SITE,
         "- [Tools](%s/tools/)" % SITE,
         "- [Privacy](%s/privacy/)" % SITE,
+        "- [Advertise](%s/advertise/)" % SITE,
         "- [Copyright](%s/copyright/)" % SITE,
         "- [Contact](%s/contact/)" % SITE,
         "- Email: %s" % EMAIL,

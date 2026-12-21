@@ -1,6 +1,6 @@
 # Blog
 
-Daily publishing for [minimalstylepublishing.com](https://minimalstylepublishing.com/blog/). The rest of the site is hand-maintained HTML. Blog posts are Markdown files. One build writes the article HTML and refreshes the blog index, RSS feed, sitemap, `llms.txt`, and the Blog link in the site navigation.
+Daily publishing for [minimalstylepublishing.com](https://minimalstylepublishing.com/blog/). The rest of the site is hand-maintained HTML. Blog posts are Markdown files. One build writes the article HTML and refreshes the blog index, RSS feed, sitemap, `llms.txt`, and the Blog and Advertise links in the site footer.
 
 ## Two-step workflow
 
@@ -11,7 +11,7 @@ Daily publishing for [minimalstylepublishing.com](https://minimalstylepublishing
 python3 tools/build.py
 ```
 
-That command writes `blog/<slug>/index.html`, rebuilds `blog/index.html`, `blog/rss.xml`, `sitemap.xml`, `llms.txt` and `robots.txt`, and adds the Blog link to the existing pages.
+That command writes `blog/<slug>/index.html`, rebuilds `blog/index.html`, `blog/rss.xml`, `sitemap.xml`, `llms.txt` and `robots.txt`, and adds the Blog and Advertise links to the existing pages. Sponsor cards live in `assets/sponsors.js`. A GA4 measurement ID in `site.config.json` (or `GA_MEASUREMENT_ID` / `NEXT_PUBLIC_GA_MEASUREMENT_ID`) is written into pages by this same command; leave it empty and no analytics tag is rendered.
 
 Commit the new post and the generated files, then push. GitHub Pages serves the repo as static HTML.
 

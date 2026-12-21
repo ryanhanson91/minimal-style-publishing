@@ -13,8 +13,9 @@ reads blog/posts/*.md and writes:
   robots.txt
   llms.txt
 
-It also adds the Blog link, RSS link, and current stylesheet version to the
-existing HTML pages, and inserts the latest posts on the home page.
+It also adds the Blog and Advertise links, the RSS link, and the current
+stylesheet version to the existing HTML pages, inserts the latest posts on
+the home page, and adds the Google tag only when a GA4 measurement ID is set.
 
 ADDING A POST: add one Markdown file in blog/posts/ and rerun. See blog/README.md.
 """
@@ -28,7 +29,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import blog as bloglib
 
 SITE = bloglib.SITE
-SKIP_DIRS = {".git", "tools", "content", "assets", "books"}
+SKIP_DIRS = {".git", "content", "assets", "books"}
 
 
 def write(rel, text):
@@ -99,17 +100,55 @@ def _inject_main_nav(match):
 
 def _inject_footer_nav(match):
     inner = match.group(2)
-    if 'href="/blog/"' in inner:
-        return match.group(0)
-    if 'href="/#apps"' in inner:
-        inner = inner.replace('<a href="/#apps">Apps</a>', '<a href="/#apps">Apps</a><a href="/blog/">Blog</a>', 1)
-    elif 'href="/privacy/"' in inner:
-        inner = '<a href="/blog/">Blog</a>' + inner
-    elif 'href="/">' in inner:
-        inner = inner.replace('<a href="/">Minimal Style Publishing</a>', '<a href="/">Minimal Style Publishing</a><a href="/blog/">Blog</a>', 1)
-    else:
-        inner = '<a href="/blog/">Blog</a>' + inner
+    if 'href="/blog/"' not in inner:
+        if 'href="/#apps"' in inner:
+            inner = inner.replace('<a href="/#apps">Apps</a>', '<a href="/#apps">Apps</a><a href="/blog/">Blog</a>', 1)
+        elif 'href="/privacy/"' in inner:
+            inner = '<a href="/blog/">Blog</a>' + inner
+        elif 'href="/">' in inner:
+            inner = inner.replace('<a href="/">Minimal Style Publishing</a>', '<a href="/">Minimal Style Publishing</a><a href="/blog/">Blog</a>', 1)
+        else:
+            inner = '<a href="/blog/">Blog</a>' + inner
+    inner = _inject_advertise_link(inner)
     return match.group(1) + inner + match.group(3)
+
+
+def _inject_advertise_link(inner):
+    if 'href="/advertise/"' in inner:
+        return inner
+    contact = '<a href="/contact/">Contact</a>'
+    if contact in inner:
+        return inner.replace(contact, '<a href="/advertise/">Advertise</a>' + contact, 1)
+    mailto = re.search(r'<a href="mailto:', inner)
+    if mailto:
+        return inner[:mailto.start()] + '<a href="/advertise/">Advertise</a>' + inner[mailto.start():]
+    return inner + '<a href="/advertise/">Advertise</a>'
+
+
+_GA_BLOCK = re.compile(r"\n?<!-- msp-ga:start -->.*?<!-- msp-ga:end -->", re.S)
+
+
+def ensure_home_sponsor(html):
+    if "data-sponsor-slot" in html:
+        return html
+    needle = '<section class="studio">'
+    if 'class="home-blog"' in html and needle in html:
+        return html.replace(needle, bloglib.sponsor_band_html() + needle, 1)
+    return html
+
+
+def ensure_sponsor_scripts(html):
+    if "data-sponsor-slot" not in html or "/assets/sponsor-slot.js" in html:
+        return html
+    return html.replace("</body>", bloglib.SPONSOR_SCRIPTS + "</body>", 1)
+
+
+def ensure_ga(html):
+    html = _GA_BLOCK.sub("", html)
+    snippet = bloglib.ga_head_html()
+    if snippet:
+        html = html.replace("</head>", snippet + "\n</head>", 1)
+    return html
 
 
 PICKS_LINK = '<a href="/cozy-cat-picks/">Cozy cat picks</a>'
@@ -172,7 +211,7 @@ def sitemap(posts):
     if os.path.exists(current):
         text = open(current, encoding="utf-8").read()
         urls = re.findall(r"<loc>(.*?)</loc>", text)
-    for extra in ["/cozy-cat-picks/", "/blog/"] + [p["path"] for p in posts]:
+    for extra in ["/advertise/", "/cozy-cat-picks/", "/blog/"] + [p["path"] for p in posts]:
         loc = SITE + extra
         if loc not in urls:
             urls.append(loc)
@@ -210,6 +249,9 @@ def main():
         with open(path, encoding="utf-8") as fh:
             original = fh.read()
         updated = ensure_blog_chrome(original, posts)
+        updated = ensure_home_sponsor(updated)
+        updated = ensure_sponsor_scripts(updated)
+        updated = ensure_ga(updated)
         if updated != original:
             with open(path, "w", encoding="utf-8") as fh:
                 fh.write(updated)

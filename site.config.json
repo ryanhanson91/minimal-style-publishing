@@ -1,0 +1,4 @@
+{
+  "_comment": "Optional GA4 Measurement ID. Leave gaMeasurementId empty and the build renders no gtag.js. Set it to your G- ID, or export GA_MEASUREMENT_ID or NEXT_PUBLIC_GA_MEASUREMENT_ID, then run python3 tools/build.py.",
+  "gaMeasurementId": ""
+}
