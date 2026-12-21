@@ -23,9 +23,17 @@ BLOG_DESC = (
     "Notes from Minimal Style Publishing on its iPhone games and apps: how they play, "
     "what is live on the App Store, and what is coming soon."
 )
-CSS_V = "7"
+CSS_V = "8"
 GA_ID_RE = re.compile(r"^G-[A-Za-z0-9]+$")
 _GA_WARNED = set()
+
+# Optional footer badge. Paste the free "Featured on Adsly" snippet here when
+# Adsly issues it, then run python3 tools/build.py. Leave this empty until then.
+# An empty string keeps a placeholder in the footer and shows no badge.
+adslyBadgeHtml = ""
+ADSLY_START = "<!-- adslyBadgeHtml:start -->"
+ADSLY_END = "<!-- adslyBadgeHtml:end -->"
+COZY_PICKS_HREF = "/cozy-cat-picks/"
 
 esc = html.escape
 
@@ -296,10 +304,55 @@ def _normalize(meta, body, filename):
         "image": str(meta.get("image") or ""),
         "image_alt": str(meta.get("image_alt") or meta["title"]),
         "faq": faq,
+        "cat_picks": _flag(meta.get("cat_picks")),
         "body": body,
         "path": "/blog/%s/" % slug,
         "url": SITE + "/blog/%s/" % slug,
     }
+
+
+def _flag(value):
+    return str(value or "").strip().lower() in ("yes", "true", "1")
+
+
+def adsly_slot_html():
+    badge = (adslyBadgeHtml or "").strip()
+    inner = '<div class="foot-adsly">%s</div>' % badge if badge else ""
+    return ADSLY_START + inner + ADSLY_END
+
+
+def studio_footer_nav():
+    return (
+        '<a href="/#apps">Apps</a>'
+        '<a href="/blog/">Blog</a>'
+        '<a href="/tools/">Tools</a>'
+        '<a href="/privacy/">Privacy</a>'
+        '<a href="/advertise/">Advertise</a>'
+        '<a href="/contact/">Contact</a>'
+        '<a href="/copyright/">Copyright</a>'
+        '<a href="%s">Cozy cat picks</a>'
+        '<a href="mailto:%s">%s</a>'
+    ) % (COZY_PICKS_HREF, EMAIL, EMAIL)
+
+
+def footer_html(nav_inner):
+    return """<footer class="foot"><div class="wrap foot-in">
+<div class="foot-brand"><img src="/favicon.svg" alt="" width="32" height="32"><div><p class="foot-name">%s</p><p class="foot-copy">&copy; 2026 %s. All rights reserved.</p></div></div>
+<nav aria-label="Footer">%s</nav>
+%s
+</div></footer>""" % (NAME, NAME, nav_inner, adsly_slot_html())
+
+
+def cat_lovers_callout():
+    return (
+        '<aside class="cat-lovers" aria-label="For cat lovers">'
+        '<div class="cat-lovers-copy">'
+        '<p class="cat-lovers-k">For cat lovers</p>'
+        '<p>Six little things we like for a cozy cat, from a better nap spot to a monthly box of toys.</p>'
+        '</div>'
+        '<a class="cat-lovers-link" href="%s">See the picks</a>'
+        '</aside>'
+    ) % COZY_PICKS_HREF
 
 
 def _slug_from_filename(filename):
@@ -523,16 +576,14 @@ def page_shell(title, desc, path, body, extra_head="", jsonld="", og_type="websi
 </div></header>
 <main id="main">
 %(b)s</main>
-<footer class="foot"><div class="wrap foot-in">
-<div class="foot-brand"><img src="/favicon.svg" alt="" width="32" height="32"><div><p class="foot-name">%(n)s</p><p class="foot-copy">&copy; 2026 %(n)s. All rights reserved.</p></div></div>
-<nav aria-label="Footer"><a href="/#apps">Apps</a><a href="/blog/">Blog</a><a href="/tools/">Tools</a><a href="/privacy/">Privacy</a><a href="/advertise/">Advertise</a><a href="/contact/">Contact</a><a href="/copyright/">Copyright</a><a href="mailto:%(e)s">%(e)s</a></nav>
-</div></footer>
+%(foot)s
 %(scripts)s</body>
 </html>
 """ % {
         "t": esc(title), "d": esc(desc), "u": SITE + path, "n": NAME, "v": CSS_V,
         "b": body, "e": EMAIL, "x": extra, "ld": ld, "og": og_type, "tw": twitter_card,
         "bn": esc(BLOG_NAME, quote=True), "site": SITE, "ga": ga, "scripts": scripts,
+        "foot": footer_html(studio_footer_nav()),
     }
 
 
@@ -645,6 +696,7 @@ def article_body(post):
             '<aside class="blog-related" aria-labelledby="related-games">'
             '<h2 id="related-games">Game and app pages</h2><ul>%s</ul></aside>' % "".join(related)
         )
+    cat_html = cat_lovers_callout() if post.get("cat_picks") else ""
     faq_html = ""
     if post["faq"]:
         items = []
@@ -675,6 +727,7 @@ def article_body(post):
 <div class="prose blog-prose">
 %(body)s
 %(faq)s
+%(cat)s
 %(related)s
 <p class="blog-source">Facts in this article come from the Minimal Style Publishing pages. Questions: <a href="mailto:%(email)s">%(email)s</a>.</p>
 </div>
@@ -690,6 +743,7 @@ def article_body(post):
         "figure": figure,
         "body": markdown(post["body"]),
         "faq": faq_html,
+        "cat": cat_html,
         "related": related_html,
         "email": EMAIL,
         "slot": sponsor_aside_html(),
@@ -816,6 +870,7 @@ def llms_txt(posts):
         "- [Advertise](%s/advertise/)" % SITE,
         "- [Copyright](%s/copyright/)" % SITE,
         "- [Contact](%s/contact/)" % SITE,
+        "- [Cozy cat picks](%s/cozy-cat-picks/): a short list of cozy cat things. Some links on that page are affiliate links." % SITE,
         "- Email: %s" % EMAIL,
         "- [Sitemap](%s/sitemap.xml)" % SITE,
         "",

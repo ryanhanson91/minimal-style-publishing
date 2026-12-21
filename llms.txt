@@ -67,5 +67,6 @@ The studio site lists each game and app, whether it is live on the App Store or 
 - [Advertise](https://minimalstylepublishing.com/advertise/)
 - [Copyright](https://minimalstylepublishing.com/copyright/)
 - [Contact](https://minimalstylepublishing.com/contact/)
+- [Cozy cat picks](https://minimalstylepublishing.com/cozy-cat-picks/): a short list of cozy cat things. Some links on that page are affiliate links.
 - Email: support@minimalstylepublishing.com
 - [Sitemap](https://minimalstylepublishing.com/sitemap.xml)
