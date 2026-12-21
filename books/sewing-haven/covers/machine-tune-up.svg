@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" role="img" aria-label="Placeholder cover: 20-Minute Tune-Up">
+  <rect width="400" height="560" fill="#2f3a2c"/>
+  <rect x="18" y="18" width="364" height="524" fill="none" stroke="#e0b15a" stroke-width="1.5" stroke-dasharray="5 7"/>
+  <rect x="0" y="0" width="18" height="560" fill="#e0b15a"/>
+  <text x="48" y="78" fill="#e0b15a" font-family="Georgia, serif" font-size="15" letter-spacing="3">THE SEWING HAVEN</text>
+  <text x="48" y="118" fill="#f6efe4" font-family="Georgia, serif" font-size="14" letter-spacing="2">PDF GUIDE</text>
+  <path d="M48 150h120" stroke="#e0b15a" stroke-width="2"/>
+  <text fill="#fbf6ee" font-family="Georgia, serif" font-size="34"><tspan x="48" y="250">20-Minute</tspan><tspan x="48" y="292">Tune-Up</tspan></text>
+  <text x="48" y="430" fill="#e8dfd2" font-family="Georgia, serif" font-size="18">Maintenance guide</text>
+  <text x="48" y="500" fill="#e0b15a" font-family="Georgia, serif" font-size="13" letter-spacing="2">PLACEHOLDER COVER</text>
+</svg>
