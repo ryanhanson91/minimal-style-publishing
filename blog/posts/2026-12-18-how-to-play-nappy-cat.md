@@ -9,6 +9,7 @@ games:
   - nappy-cat
 image: /assets/apps/nappy-cat/01-home.webp
 image_alt: "The Nappy Cat home screen, with a cat asleep on a pink cushion"
+cat_picks: true
 faq:
   - q: "What is Nappy Cat?"
     a: "Nappy Cat is a cozy cat sudoku puzzle for iPhone published by Minimal Style Publishing. One sleepy cat goes in every row, column and cushion, and no two cats touch."

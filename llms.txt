@@ -50,6 +50,10 @@ The studio site lists each game and app, whether it is live on the App Store or 
 - [Cozy puzzle finder](https://minimalstylepublishing.com/tools/cozy-puzzle-finder/): 4-question quiz recommending Nappy Cat, Phi Bloom, Clappy Cat, or Winnow
 - [Single-task focus timer](https://minimalstylepublishing.com/tools/single-task-timer/): Pomodoro and custom timer with a sound toggle
 
+## Cozy cat picks
+
+- [Cozy cat picks](https://minimalstylepublishing.com/cozy-cat-picks/): Six cozy cat things we like. Some links on that page are affiliate links.
+
 ## Blog
 
 - [Blog index](https://minimalstylepublishing.com/blog/)

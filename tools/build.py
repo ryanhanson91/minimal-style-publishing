@@ -74,6 +74,7 @@ def ensure_blog_chrome(html, posts):
         count=1,
         flags=re.S,
     )
+    html = ensure_picks_footer(html)
     if 'class="home-blog"' in html or "<section class=\"studio\">" in html:
         block = bloglib.home_blog_html(posts)
         if 'class="home-blog"' in html:
@@ -111,6 +112,59 @@ def _inject_footer_nav(match):
     return match.group(1) + inner + match.group(3)
 
 
+PICKS_LINK = '<a href="/cozy-cat-picks/">Cozy cat picks</a>'
+ADSLY_SLOT = '<div class="foot-adsly" data-adsly-badge></div>'
+FOOTER_SCRIPT = '<script src="/assets/footer.js" defer></script>'
+
+
+def ensure_picks_footer(html):
+    """Footer-only: cozy cat picks link, empty Adsly badge slot, footer config script.
+
+    Never touches the top navigation. The picks link stays in the footer.
+    """
+    if '<footer class="foot">' not in html or 'aria-label="Sewing Haven footer"' in html:
+        return html
+
+    def repl(match):
+        inner = match.group(2)
+        if 'href="/cozy-cat-picks/"' not in inner:
+            mailto = re.search(r'<a href="mailto:', inner)
+            if mailto:
+                inner = inner[:mailto.start()] + PICKS_LINK + inner[mailto.start():]
+            else:
+                inner += PICKS_LINK
+        return match.group(1) + inner + match.group(3)
+
+    html = re.sub(
+        r'(<nav aria-label="Footer">)(.*?)(</nav>)',
+        repl,
+        html,
+        count=1,
+        flags=re.S,
+    )
+    if "data-adsly-badge" not in html:
+        html = re.sub(
+            r'(<footer class="foot">[\s\S]*?)(</div>\s*</footer>)',
+            r"\1" + ADSLY_SLOT + "\n" + r"\2",
+            html,
+            count=1,
+        )
+    if "/assets/footer.js" not in html:
+        html = html.replace("</body>", FOOTER_SCRIPT + "\n</body>", 1)
+    return html
+
+
+def tool_pages():
+    pages = []
+    tools = os.path.join(ROOT, "tools")
+    for dirpath, dirnames, filenames in os.walk(tools):
+        dirnames[:] = [d for d in dirnames if not d.startswith(".")]
+        for name in filenames:
+            if name.endswith(".html"):
+                pages.append(os.path.join(dirpath, name))
+    return pages
+
+
 def sitemap(posts):
     urls = []
     # Keep the existing hand-maintained URLs, then add blog URLs.
@@ -118,7 +172,7 @@ def sitemap(posts):
     if os.path.exists(current):
         text = open(current, encoding="utf-8").read()
         urls = re.findall(r"<loc>(.*?)</loc>", text)
-    for extra in ["/blog/"] + [p["path"] for p in posts]:
+    for extra in ["/cozy-cat-picks/", "/blog/"] + [p["path"] for p in posts]:
         loc = SITE + extra
         if loc not in urls:
             urls.append(loc)
@@ -156,6 +210,15 @@ def main():
         with open(path, encoding="utf-8") as fh:
             original = fh.read()
         updated = ensure_blog_chrome(original, posts)
+        if updated != original:
+            with open(path, "w", encoding="utf-8") as fh:
+                fh.write(updated)
+            print("  updated", os.path.relpath(path, ROOT))
+    for path in tool_pages():
+        with open(path, encoding="utf-8") as fh:
+            original = fh.read()
+        updated = ensure_picks_footer(original)
+        updated = re.sub(r"/assets/style\.css\?v=\d+", "/assets/style.css?v=%s" % bloglib.CSS_V, updated)
         if updated != original:
             with open(path, "w", encoding="utf-8") as fh:
                 fh.write(updated)
