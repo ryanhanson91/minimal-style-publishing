@@ -1,5 +1,3 @@
-# Minimal Style Publishing
-
 > Minimal Style Publishing is a small independent studio making simple, polished games and apps for iPhone. Site: https://minimalstylepublishing.com/
 
 The studio site lists each game and app, whether it is live on the App Store or coming soon, and links to privacy and support pages. The website itself collects nothing about visitors.
@@ -40,6 +38,14 @@ The studio site lists each game and app, whether it is live on the App Store or 
   - Privacy: https://minimalstylepublishing.com/apps/storyweave/privacy/
   - Support: https://minimalstylepublishing.com/apps/storyweave/support/
 
+
+## Free tools
+
+- [Tools index](https://minimalstylepublishing.com/tools/)
+- [Word Duel helper](https://minimalstylepublishing.com/tools/word-duel-helper/): 5-letter Wordle / Word Duel pattern and letter helper
+- [Cozy puzzle finder](https://minimalstylepublishing.com/tools/cozy-puzzle-finder/): 4-question quiz recommending Nappy Cat, Phi Bloom, Clappy Cat, or Winnow
+- [Single-task focus timer](https://minimalstylepublishing.com/tools/single-task-timer/): Pomodoro and custom timer with a sound toggle
+
 ## Blog
 
 - [Blog index](https://minimalstylepublishing.com/blog/)
@@ -51,6 +57,7 @@ The studio site lists each game and app, whether it is live on the App Store or 
 ## Studio
 
 - [Home](https://minimalstylepublishing.com/)
+- [Tools](https://minimalstylepublishing.com/tools/)
 - [Privacy](https://minimalstylepublishing.com/privacy/)
 - [Copyright](https://minimalstylepublishing.com/copyright/)
 - [Contact](https://minimalstylepublishing.com/contact/)
