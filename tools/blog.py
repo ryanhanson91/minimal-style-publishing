@@ -23,7 +23,7 @@ BLOG_DESC = (
     "Notes from Minimal Style Publishing on its iPhone games and apps: how they play, "
     "what is live on the App Store, and what is coming soon."
 )
-CSS_V = "8"
+CSS_V = "10"
 GA_ID_RE = re.compile(r"^G-[A-Za-z0-9]+$")
 _GA_WARNED = set()
 
@@ -34,6 +34,12 @@ adslyBadgeHtml = ""
 ADSLY_START = "<!-- adslyBadgeHtml:start -->"
 ADSLY_END = "<!-- adslyBadgeHtml:end -->"
 COZY_PICKS_HREF = "/cozy-cat-picks/"
+CLAPPY_SITE = "https://clappycat.com"
+TALLY_SITE = "https://tallyforcalies.com"
+TALLY_STORE = "https://apps.apple.com/app/id6788913612"
+ARCADE_SITE = "https://webgames.minimalstylepublishing.com"
+ECO_START = "<!-- ecosystemNav:start -->"
+ECO_END = "<!-- ecosystemNav:end -->"
 
 esc = html.escape
 
@@ -131,6 +137,7 @@ APPS = [
     {"slug": "clappy-cat", "name": "Clappy Cat", "kind": "One-tap timing game", "status": "live",
      "tagline": "Tap to jump. Clap the bug. A one-tap timing game with 154 levels, 26 cats and one cat who just wants two hours of sleep.",
      "store_url": "https://apps.apple.com/app/id6788900569",
+     "site": CLAPPY_SITE,
      "image": "/assets/apps/clappy-cat/01-garden.webp",
      "privacy": "https://clappycat.com/privacy/",
      "support": "https://clappycat.com/support/"},
@@ -163,9 +170,15 @@ APPS = [
      "tagline": "No buttons. No menus. Type anything at all, from “sneak past the troll” to “suplex the zombie”, and the dungeon answers.",
      "image": "/assets/apps/the-deep/1-type-anything.webp"},
     {"slug": "tally", "name": "Tally for Cal'ies", "kind": "Calorie counter", "status": "soon",
-     "tagline": "Snap a meal, scan a barcode or just type what you ate. Tally learns your usuals and keeps calorie counting quick."},
+     "tagline": "Snap a meal, scan a barcode or just type what you ate. Tally learns your usuals and keeps calorie counting quick.",
+     "site": TALLY_SITE,
+     "store_url": TALLY_STORE},
     {"slug": "storyweave", "name": "StoryWeave", "kind": "Creative writing studio", "status": "soon",
      "tagline": "Capture ideas freely, then weave them into storyboards, timelines, characters and lore."},
+    {"slug": "the-apprentice", "name": "The Apprentice", "kind": "Teaching game", "status": "soon",
+     "tagline": "Your child teaches Pip the rules by showing examples, then helps Pip fix its mistakes. Six worlds of gentle puzzles about sorting, rules and reasoning."},
+    {"slug": "not-the-news", "name": "Not The News", "kind": "Civic news", "status": "soon",
+     "tagline": "Truth without slant. Strictly neutral, fact-checked news on U.S. and local government, for iPhone and the web."},
 ]
 
 
@@ -335,12 +348,25 @@ def studio_footer_nav():
     ) % (COZY_PICKS_HREF, EMAIL, EMAIL)
 
 
+def ecosystem_nav_html():
+    return (
+        ECO_START
+        + '<nav class="foot-eco" aria-label="Studio sites">'
+        + '<a href="%s" rel="noopener">Clappy Cat</a>' % CLAPPY_SITE
+        + '<a href="%s" rel="noopener">Tally for Cal&rsquo;ies</a>' % TALLY_SITE
+        + '<a href="%s" rel="noopener">Web Arcade</a>' % ARCADE_SITE
+        + "</nav>"
+        + ECO_END
+    )
+
+
 def footer_html(nav_inner):
     return """<footer class="foot"><div class="wrap foot-in">
 <div class="foot-brand"><img src="/favicon.svg" alt="" width="32" height="32"><div><p class="foot-name">%s</p><p class="foot-copy">&copy; 2026 %s. All rights reserved.</p></div></div>
 <nav aria-label="Footer">%s</nav>
 %s
-</div></footer>""" % (NAME, NAME, nav_inner, adsly_slot_html())
+%s
+</div></footer>""" % (NAME, NAME, nav_inner, ecosystem_nav_html(), adsly_slot_html())
 
 
 def cat_lovers_callout():
@@ -513,6 +539,7 @@ def org_node():
         "url": SITE + "/",
         "email": EMAIL,
         "logo": SITE + "/apple-touch-icon.png",
+        "sameAs": [CLAPPY_SITE, TALLY_SITE, ARCADE_SITE],
     }
 
 
@@ -530,11 +557,19 @@ def game_node(app):
         "publisher": {"@id": SITE + "/#organization"},
         "description": app["tagline"],
     }
+    same_as = []
+    if app.get("site"):
+        same_as.append(app["site"])
+        node["sameAs"] = app["site"]
     if app.get("store_url"):
         node["installUrl"] = app["store_url"]
-        node["offers"] = {"@type": "Offer", "url": app["store_url"], "availability": "https://schema.org/InStock"}
+        same_as.append(app["store_url"])
+        availability = "https://schema.org/InStock" if app.get("status") == "live" else "https://schema.org/PreOrder"
+        node["offers"] = {"@type": "Offer", "url": app["store_url"], "availability": availability}
     else:
         node["offers"] = {"@type": "Offer", "availability": "https://schema.org/PreOrder"}
+    if len(same_as) > 1:
+        node["sameAs"] = same_as
     return node
 
 
@@ -842,6 +877,8 @@ def llms_txt(posts):
         status = "Live on the App Store" if a["status"] == "live" else "Coming soon"
         extra = " App Store: %s" % a["store_url"] if a.get("store_url") else ""
         lines.append("- [%s](%s/apps/%s/): %s Status: %s.%s" % (a["name"], SITE, a["slug"], a["tagline"], status, extra))
+        if a.get("site"):
+            lines.append("  - Official site: %s" % a["site"])
         lines.append("  - Privacy: %s" % abs_or_site(app_privacy_url(a)))
         lines.append("  - Support: %s" % abs_or_site(app_support_url(a)))
     lines += [
@@ -852,6 +889,7 @@ def llms_txt(posts):
         "- [Word Duel helper](%s/tools/word-duel-helper/): 5-letter Wordle / Word Duel pattern and letter helper" % SITE,
         "- [Cozy puzzle finder](%s/tools/cozy-puzzle-finder/): 4-question quiz recommending Nappy Cat, Phi Bloom, Clappy Cat, or Winnow" % SITE,
         "- [Single-task focus timer](%s/tools/single-task-timer/): Pomodoro and custom timer with a sound toggle" % SITE,
+        "- [MSP Web Arcade](%s): browser games from Minimal Style Publishing" % ARCADE_SITE,
         "",
         "## Blog",
         "",
@@ -866,6 +904,9 @@ def llms_txt(posts):
         "",
         "- [Home](%s/)" % SITE,
         "- [Tools](%s/tools/)" % SITE,
+        "- [Clappy Cat](%s): official Clappy Cat site" % CLAPPY_SITE,
+        "- [Tally for Cal'ies](%s): dedicated Tally for Cal'ies site" % TALLY_SITE,
+        "- [MSP Web Arcade](%s): browser games from Minimal Style Publishing" % ARCADE_SITE,
         "- [Privacy](%s/privacy/)" % SITE,
         "- [Advertise](%s/advertise/)" % SITE,
         "- [Copyright](%s/copyright/)" % SITE,

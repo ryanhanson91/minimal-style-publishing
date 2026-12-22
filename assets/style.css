@@ -196,6 +196,9 @@ p{margin:0 0 1em}
 .foot nav{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:.93rem}
 .foot nav a{color:var(--text);text-decoration:none}
 .foot nav a:hover{color:var(--clay);text-decoration:underline}
+.foot-eco{flex-basis:100%;display:flex;flex-wrap:wrap;gap:6px 18px;font-size:.9rem}
+.foot-eco a{color:var(--muted);text-decoration:none}
+.foot-eco a:hover{color:var(--clay);text-decoration:underline}
 
 @media (max-width:430px){.brand span{display:none}}
 @media (max-width:380px){
