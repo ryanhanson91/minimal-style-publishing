@@ -42,6 +42,12 @@ The studio site lists each game and app, whether it is live on the App Store or 
 - [StoryWeave](https://minimalstylepublishing.com/apps/storyweave/): Capture ideas freely, then weave them into storyboards, timelines, characters and lore. Status: Coming soon.
   - Privacy: https://minimalstylepublishing.com/apps/storyweave/privacy/
   - Support: https://minimalstylepublishing.com/apps/storyweave/support/
+- [The Apprentice](https://minimalstylepublishing.com/apps/the-apprentice/): Your child teaches Pip the rules by showing examples, then helps Pip fix its mistakes. Six worlds of gentle puzzles about sorting, rules and reasoning. Status: Coming soon.
+  - Privacy: https://minimalstylepublishing.com/apps/the-apprentice/privacy/
+  - Support: https://minimalstylepublishing.com/apps/the-apprentice/support/
+- [Not The News](https://minimalstylepublishing.com/apps/not-the-news/): Truth without slant. Strictly neutral, fact-checked news on U.S. and local government, for iPhone and the web. Status: Coming soon.
+  - Privacy: https://minimalstylepublishing.com/apps/not-the-news/privacy/
+  - Support: https://minimalstylepublishing.com/apps/not-the-news/support/
 
 ## Free tools
 
