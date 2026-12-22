@@ -15,8 +15,9 @@ reads blog/posts/*.md and writes:
 
 It also adds the Blog, Advertise, and Cozy cat picks links, the RSS link, and
 the current stylesheet version to the existing HTML pages, inserts the latest
-posts on the home page, keeps the optional Adsly badge slot in the footer, and
-adds the Google tag only when a GA4 measurement ID is set.
+posts on the home page, keeps the optional Adsly badge slot and the studio-site
+footer links in the footer, and adds the Google tag only when a GA4 measurement
+ID is set.
 
 ADDING A POST: add one Markdown file in blog/posts/ and rerun. See blog/README.md.
 """
@@ -134,7 +135,25 @@ def apply_site_footer(html):
         count=1,
         flags=re.S,
     )
+    html = ensure_ecosystem_nav(html)
     return ensure_adsly_slot(html)
+
+
+def ensure_ecosystem_nav(html):
+    slot = bloglib.ecosystem_nav_html()
+    pattern = re.compile(
+        re.escape(bloglib.ECO_START) + r".*?" + re.escape(bloglib.ECO_END),
+        re.S,
+    )
+    if pattern.search(html):
+        return pattern.sub(slot, html, count=1)
+    needle = '</nav>\n<!-- adslyBadgeHtml:start -->'
+    if needle in html:
+        return html.replace(needle, "</nav>\n" + slot + "\n<!-- adslyBadgeHtml:start -->", 1)
+    needle = "</nav>\n</div></footer>"
+    if needle in html:
+        return html.replace(needle, "</nav>\n" + slot + "\n</div></footer>", 1)
+    return html
 
 
 def ensure_adsly_slot(html):

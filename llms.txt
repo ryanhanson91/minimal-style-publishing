@@ -7,6 +7,7 @@ The studio site lists each game and app, whether it is live on the App Store or 
 ## Games and apps
 
 - [Clappy Cat](https://minimalstylepublishing.com/apps/clappy-cat/): Tap to jump. Clap the bug. A one-tap timing game with 154 levels, 26 cats and one cat who just wants two hours of sleep. Status: Live on the App Store. App Store: https://apps.apple.com/app/id6788900569
+  - Official site: https://clappycat.com
   - Privacy: https://clappycat.com/privacy/
   - Support: https://clappycat.com/support/
 - [Phi Bloom](https://minimalstylepublishing.com/apps/phi-bloom/): Tap on the golden angle. Plant each seed 137.5° from the last and grow real Fibonacci spirals, one tap at a time. Status: Live on the App Store. App Store: https://apps.apple.com/app/id6847935787
@@ -36,7 +37,8 @@ The studio site lists each game and app, whether it is live on the App Store or 
 - [The Deep: Text Dungeon](https://minimalstylepublishing.com/apps/the-deep/): No buttons. No menus. Type anything at all, from “sneak past the troll” to “suplex the zombie”, and the dungeon answers. Status: Coming soon.
   - Privacy: https://minimalstylepublishing.com/apps/the-deep/privacy/
   - Support: https://minimalstylepublishing.com/apps/the-deep/support/
-- [Tally for Cal'ies](https://minimalstylepublishing.com/apps/tally/): Snap a meal, scan a barcode or just type what you ate. Tally learns your usuals and keeps calorie counting quick. Status: Coming soon.
+- [Tally for Cal'ies](https://minimalstylepublishing.com/apps/tally/): Snap a meal, scan a barcode or just type what you ate. Tally learns your usuals and keeps calorie counting quick. Status: Coming soon. App Store: https://apps.apple.com/app/id6788913612
+  - Official site: https://tallyforcalies.com
   - Privacy: https://minimalstylepublishing.com/apps/tally/privacy/
   - Support: https://minimalstylepublishing.com/apps/tally/support/
 - [StoryWeave](https://minimalstylepublishing.com/apps/storyweave/): Capture ideas freely, then weave them into storyboards, timelines, characters and lore. Status: Coming soon.
@@ -55,6 +57,7 @@ The studio site lists each game and app, whether it is live on the App Store or 
 - [Word Duel helper](https://minimalstylepublishing.com/tools/word-duel-helper/): 5-letter Wordle / Word Duel pattern and letter helper
 - [Cozy puzzle finder](https://minimalstylepublishing.com/tools/cozy-puzzle-finder/): 4-question quiz recommending Nappy Cat, Phi Bloom, Clappy Cat, or Winnow
 - [Single-task focus timer](https://minimalstylepublishing.com/tools/single-task-timer/): Pomodoro and custom timer with a sound toggle
+- [MSP Web Arcade](https://webgames.minimalstylepublishing.com): browser games from Minimal Style Publishing
 
 ## Blog
 
@@ -69,6 +72,9 @@ The studio site lists each game and app, whether it is live on the App Store or 
 
 - [Home](https://minimalstylepublishing.com/)
 - [Tools](https://minimalstylepublishing.com/tools/)
+- [Clappy Cat](https://clappycat.com): official Clappy Cat site
+- [Tally for Cal'ies](https://tallyforcalies.com): dedicated Tally for Cal'ies site
+- [MSP Web Arcade](https://webgames.minimalstylepublishing.com): browser games from Minimal Style Publishing
 - [Privacy](https://minimalstylepublishing.com/privacy/)
 - [Advertise](https://minimalstylepublishing.com/advertise/)
 - [Copyright](https://minimalstylepublishing.com/copyright/)
