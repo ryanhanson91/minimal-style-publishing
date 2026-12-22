@@ -2,13 +2,13 @@
 title: "How to play Clappy Cat, the one-tap iPhone game that claps bugs"
 slug: how-to-play-clappy-cat
 date: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-22
 description: "Clappy Cat is a one-tap timing game for iPhone from Minimal Style Publishing. Tap to jump, clap each bug, and play 154 levels. It is live on the App Store."
 tldr: "Clappy Cat is a one-tap timing game for iPhone from Minimal Style Publishing. Bugs fly in from the right. Tap to jump and clap each bug before it gets past. A bug that gets past costs one of three lives. The game has 154 levels in 17 areas, 177 kinds of bug and 26 cats. It is free to play and live on the App Store."
 games:
   - clappy-cat
-image: /assets/apps/clappy-cat/01-garden.webp
-image_alt: "Clappy Cat gameplay in the garden: the tabby cat clapping a fly"
+image: /assets/apps/clappy-cat/01-winter-santa.webp
+image_alt: "Clappy Cat gameplay on a snowy night: Santa Claws in a Santa hat jumping toward a gingerbread house"
 faq:
   - q: "What is Clappy Cat?"
     a: "Clappy Cat is a one-tap timing game for iPhone published by Minimal Style Publishing. Tap to jump, clap each bug, and play through 154 levels in 17 areas."
@@ -68,7 +68,7 @@ The App Store listing adds that mashing will not save you: a jump that claps not
 
 The game page says the run starts in the garden and ends in space. Named places on that page are a garden, a pirate ship, the ocean floor, Wonderland, the Moon and an alien invasion of Earth. Each area has its own look, creatures and music.
 
-Screenshots on the game page show the garden, a pirate ship with Captain Cat, Glowcap Grove, the level map with seasonal holiday levels, the Moon with Astro Cat, and a Christmas market with Santa Claws.
+Screenshots on the game page show a snowy night with Santa Claws, Lake Shallows underwater, the night forest, a sunny garden, the Level 74 Lake Shallows intro, the Level 1 garden intro, the out of lives screen, and how to play.
 
 The App Store listing says there are 154 levels across 17 areas, from a garden to outer space, plus 25 holiday levels.
 

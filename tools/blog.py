@@ -131,7 +131,7 @@ APPS = [
     {"slug": "clappy-cat", "name": "Clappy Cat", "kind": "One-tap timing game", "status": "live",
      "tagline": "Tap to jump. Clap the bug. A one-tap timing game with 154 levels, 26 cats and one cat who just wants two hours of sleep.",
      "store_url": "https://apps.apple.com/app/id6788900569",
-     "image": "/assets/apps/clappy-cat/01-garden.webp",
+     "image": "/assets/apps/clappy-cat/01-winter-santa.webp",
      "privacy": "https://clappycat.com/privacy/",
      "support": "https://clappycat.com/support/"},
     {"slug": "phi-bloom", "name": "Phi Bloom", "kind": "Rhythm game", "status": "live",
