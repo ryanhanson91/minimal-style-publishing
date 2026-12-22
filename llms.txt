@@ -15,19 +15,19 @@ The studio site lists each game and app, whether it is live on the App Store or 
 - [Nappy Cat](https://minimalstylepublishing.com/apps/nappy-cat/): A cozy cat sudoku puzzle: one sleepy cat in every row, column and cushion, and no two cats touching. Status: Live on the App Store. App Store: https://apps.apple.com/app/id6847937350
   - Privacy: https://minimalstylepublishing.com/apps/nappy-cat/privacy/
   - Support: https://minimalstylepublishing.com/apps/nappy-cat/support/
-- [Block Party Smash](https://minimalstylepublishing.com/apps/block-party-smash/): Place jewel-like blocks on the 8×8 board, clear rows and columns in chain-reaction combos, and take on a new themed daily board every day. Status: Coming soon.
+- [Block Party Smash](https://minimalstylepublishing.com/apps/block-party-smash/): Place jewel-like blocks on the 8×8 board, clear rows and columns in chain-reaction combos, and take on a new themed daily board every day. Status: Live on the App Store. App Store: https://apps.apple.com/app/id6849725487
   - Privacy: https://minimalstylepublishing.com/apps/block-party-smash/privacy/
   - Support: https://minimalstylepublishing.com/apps/block-party-smash/support/
-- [Tidy Time Lane](https://minimalstylepublishing.com/apps/tidy-time-lane/): Tidy homes and shops down ten cozy streets, hear the story behind every object, and keep one treasure from each room for Bramble's burrow. Status: Coming soon.
+- [Tidy Time Lane](https://minimalstylepublishing.com/apps/tidy-time-lane/): Tidy homes and shops down ten cozy streets, hear the story behind every object, and keep one treasure from each room for Bramble's burrow. Status: Live on the App Store. App Store: https://apps.apple.com/app/id6849665447
   - Privacy: https://minimalstylepublishing.com/apps/tidy-time-lane/privacy/
   - Support: https://minimalstylepublishing.com/apps/tidy-time-lane/support/
-- [Lamplight Mine](https://minimalstylepublishing.com/apps/lamplight-mine/): A side-on dig for gems: sound the rock, free each gem without cracking it, and decide how deep to push. Status: Coming soon.
+- [Lamplight Mine](https://minimalstylepublishing.com/apps/lamplight-mine/): A side-on dig for gems: sound the rock, free each gem without cracking it, and decide how deep to push. Status: Live on the App Store. App Store: https://apps.apple.com/app/id6847919463
   - Privacy: https://minimalstylepublishing.com/apps/lamplight-mine/privacy/
   - Support: https://minimalstylepublishing.com/apps/lamplight-mine/support/
-- [Winnow: Word Duel](https://minimalstylepublishing.com/apps/winnow/): Take turns shrinking the dictionary until your opponent can't name a word. Status: Coming soon.
+- [Winnow: Word Duel](https://minimalstylepublishing.com/apps/winnow/): Take turns shrinking the dictionary until your opponent can't name a word. Status: Live on the App Store. App Store: https://apps.apple.com/app/id6847920323
   - Privacy: https://minimalstylepublishing.com/apps/winnow/privacy/
   - Support: https://minimalstylepublishing.com/apps/winnow/support/
-- [ChaosDecide](https://minimalstylepublishing.com/apps/chaosdecide/): Can't decide? Let chaos decide. Spins, flips, rolls and draws for every time you just can't choose. Status: Coming soon.
+- [ChaosDecide](https://minimalstylepublishing.com/apps/chaosdecide/): Can't decide? Let chaos decide. Spins, flips, rolls and draws for every time you just can't choose. Status: Live on the App Store. App Store: https://apps.apple.com/app/id6849664303
   - Privacy: https://minimalstylepublishing.com/apps/chaosdecide/privacy/
   - Support: https://minimalstylepublishing.com/apps/chaosdecide/support/
 - [OneThing](https://minimalstylepublishing.com/apps/onething/): See just one next step, with a tiny way to start. Break big projects into small steps and focus with a timer that learns your pace. Status: Coming soon.
@@ -60,6 +60,7 @@ The studio site lists each game and app, whether it is live on the App Store or 
 
 - [Blog index](https://minimalstylepublishing.com/blog/)
 - [RSS](https://minimalstylepublishing.com/blog/rss.xml)
+- [How to play Winnow: Word Duel, the iPhone game that shrinks the dictionary](https://minimalstylepublishing.com/blog/how-to-play-winnow-word-duel/): Winnow: Word Duel is a 1v1 iPhone word game from Minimal Style Publishing. Play a rule card, type a word that survives, and be the last one who can still name a word.
 - [How to play Clappy Cat, the one-tap iPhone game that claps bugs](https://minimalstylepublishing.com/blog/how-to-play-clappy-cat/): Clappy Cat is a one-tap timing game for iPhone from Minimal Style Publishing. Tap to jump, clap each bug, and play 154 levels. It is live on the App Store.
 - [Cozy and minimalist iPhone games from Minimal Style Publishing](https://minimalstylepublishing.com/blog/cozy-minimalist-iphone-games/): A factual guide to Minimal Style Publishing's iPhone catalog: live games Phi Bloom and Nappy Cat, plus the coming-soon games and apps on the studio site.
 - [Phi Bloom: tap on the golden angle and grow Fibonacci spirals](https://minimalstylepublishing.com/blog/phi-bloom-golden-angle/): Phi Bloom is an iPhone rhythm game from Minimal Style Publishing. Plant each seed 137.5 degrees from the last, grow Fibonacci spirals, and play Bloom free.
