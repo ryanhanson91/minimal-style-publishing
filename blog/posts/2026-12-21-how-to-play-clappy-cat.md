@@ -8,7 +8,7 @@ tldr: "Clappy Cat is a one-tap timing game for iPhone from Minimal Style Publish
 games:
   - clappy-cat
 image: /assets/apps/clappy-cat/01-garden.webp
-image_alt: "Clappy Cat gameplay in the garden: the tabby cat clapping a fly"
+image_alt: "Clappy Cat gameplay in the sunny garden: Tabby watching a fly come in"
 faq:
   - q: "What is Clappy Cat?"
     a: "Clappy Cat is a one-tap timing game for iPhone published by Minimal Style Publishing. Tap to jump, clap each bug, and play through 154 levels in 17 areas."
