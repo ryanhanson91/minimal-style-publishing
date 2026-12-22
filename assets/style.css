@@ -479,3 +479,8 @@ p{margin:0 0 1em}
   .sc-tag{display:none}
   .sc-pills{margin-top:8px}
 }
+/* Very narrow phones: keep the Featured badge beside the icon so the carousel and pills stay above the fold. */
+@media (max-width:374px){
+  .sc-top{flex-wrap:nowrap;gap:6px}
+  .sc-top .badge{white-space:nowrap;padding:6px 7px;letter-spacing:.05em}
+}
