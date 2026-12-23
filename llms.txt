@@ -30,7 +30,7 @@ The studio site lists each game and app, whether it is live on the App Store or 
 - [ChaosDecide](https://minimalstylepublishing.com/apps/chaosdecide/): Can't decide? Let chaos decide. Spins, flips, rolls and draws for every time you just can't choose. Status: Live on the App Store. App Store: https://apps.apple.com/app/id6849664303
   - Privacy: https://minimalstylepublishing.com/apps/chaosdecide/privacy/
   - Support: https://minimalstylepublishing.com/apps/chaosdecide/support/
-- [OneThing](https://minimalstylepublishing.com/apps/onething/): See just one next step, with a tiny way to start. Break big projects into small steps and focus with a timer that learns your pace. Status: Coming soon.
+- [OneThing](https://minimalstylepublishing.com/apps/onething/): See just one next step, with a tiny way to start. Break big projects into small steps and focus with a timer that learns your pace. Status: Live on the App Store. App Store: https://apps.apple.com/app/id6849198309
   - Privacy: https://minimalstylepublishing.com/apps/onething/privacy/
   - Support: https://minimalstylepublishing.com/apps/onething/support/
 - [The Deep: Text Dungeon](https://minimalstylepublishing.com/apps/the-deep/): No buttons. No menus. Type anything at all, from “sneak past the troll” to “suplex the zombie”, and the dungeon answers. Status: Coming soon.
