@@ -37,3 +37,4 @@ Ground every claim in the game and app pages already in this repository. Do not 
 - [Cozy and minimalist iPhone games](posts/2026-12-20-cozy-minimalist-iphone-games.md)
 - [How to play Clappy Cat](posts/2026-12-21-how-to-play-clappy-cat.md)
 - [How to play Winnow: Word Duel](posts/2026-12-22-how-to-play-winnow-word-duel.md)
+- [How to play Lamplight Mine](posts/2026-12-23-how-to-play-lamplight-mine.md)
