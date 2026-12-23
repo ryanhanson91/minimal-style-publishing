@@ -60,6 +60,7 @@ The studio site lists each game and app, whether it is live on the App Store or 
 
 - [Blog index](https://minimalstylepublishing.com/blog/)
 - [RSS](https://minimalstylepublishing.com/blog/rss.xml)
+- [How to play Lamplight Mine, the iPhone gem-digging game you play by feel](https://minimalstylepublishing.com/blog/how-to-play-lamplight-mine/): Lamplight Mine is a hand-drawn iPhone digging game from Minimal Style Publishing. Sound the rock, free each gem without cracking it, and decide how deep to push.
 - [How to play Winnow: Word Duel, the iPhone game that shrinks the dictionary](https://minimalstylepublishing.com/blog/how-to-play-winnow-word-duel/): Winnow: Word Duel is a 1v1 iPhone word game from Minimal Style Publishing. Play a rule card, type a word that survives, and be the last one who can still name a word.
 - [How to play Clappy Cat, the one-tap iPhone game that claps bugs](https://minimalstylepublishing.com/blog/how-to-play-clappy-cat/): Clappy Cat is a one-tap timing game for iPhone from Minimal Style Publishing. Tap to jump, clap each bug, and play 154 levels. It is live on the App Store.
 - [Cozy and minimalist iPhone games from Minimal Style Publishing](https://minimalstylepublishing.com/blog/cozy-minimalist-iphone-games/): A factual guide to Minimal Style Publishing's iPhone catalog: live games Phi Bloom and Nappy Cat, plus the coming-soon games and apps on the studio site.
