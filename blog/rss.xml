@@ -5,8 +5,15 @@
     <link>https://minimalstylepublishing.com/blog/</link>
     <description>Notes from Minimal Style Publishing on its iPhone games and apps: how they play, what is live on the App Store, and what is coming soon.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://minimalstylepublishing.com/blog/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Nappy Cat strategy guide: how to solve cat sudoku boards without guessing</title>
+      <link>https://minimalstylepublishing.com/blog/nappy-cat-strategy-guide/</link>
+      <guid isPermaLink="true">https://minimalstylepublishing.com/blog/nappy-cat-strategy-guide/</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Solve Nappy Cat without guessing: start with small cushions, drag-mark × across rows, columns and corners, lock cushions to rows, and use hints that teach the next step.</description>
+    </item>
     <item>
       <title>How to play The Deep: Text Dungeon, the offline iPhone text roguelike with no buttons or menus</title>
       <link>https://minimalstylepublishing.com/blog/how-to-play-the-deep-text-dungeon/</link>

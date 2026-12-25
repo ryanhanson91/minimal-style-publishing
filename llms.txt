@@ -60,6 +60,7 @@ The studio site lists each game and app, whether it is live on the App Store or 
 
 - [Blog index](https://minimalstylepublishing.com/blog/)
 - [RSS](https://minimalstylepublishing.com/blog/rss.xml)
+- [Nappy Cat strategy guide: how to solve cat sudoku boards without guessing](https://minimalstylepublishing.com/blog/nappy-cat-strategy-guide/): Solve Nappy Cat without guessing: start with small cushions, drag-mark × across rows, columns and corners, lock cushions to rows, and use hints that teach the next step.
 - [How to play The Deep: Text Dungeon, the offline iPhone text roguelike with no buttons or menus](https://minimalstylepublishing.com/blog/how-to-play-the-deep-text-dungeon/): The Deep: Text Dungeon is an offline iPhone text roguelike from Minimal Style Publishing. No buttons, no menus: type what you would do, and the dungeon answers. Coming Soon on the App Store.
 - [How to play Winnow: Word Duel, the iPhone game that shrinks the dictionary](https://minimalstylepublishing.com/blog/how-to-play-winnow-word-duel/): Winnow: Word Duel is a 1v1 iPhone word game from Minimal Style Publishing. Play a rule card, type a word that survives, and be the last one who can still name a word.
 - [How to play Clappy Cat, the one-tap iPhone game that claps bugs](https://minimalstylepublishing.com/blog/how-to-play-clappy-cat/): Clappy Cat is a one-tap timing game for iPhone from Minimal Style Publishing. Tap to jump, clap each bug, and play 154 levels. It is live on the App Store.
