@@ -1,0 +1,7 @@
+{
+  "maxEnergy": 5,
+  "rechargeMinutesPerGame": 30,
+  "rewardedAdEnergyGrant": 3,
+  "maxRewardedAdsPerDay": 6,
+  "refillTo": 10
+}
