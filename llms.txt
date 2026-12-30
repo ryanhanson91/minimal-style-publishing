@@ -33,12 +33,12 @@ The studio site lists each game and app, whether it is live on the App Store or 
 - [OneThing](https://minimalstylepublishing.com/apps/onething/): See just one next step, with a tiny way to start. Break big projects into small steps and focus with a timer that learns your pace. Status: Live on the App Store. App Store: https://apps.apple.com/app/id6849198309
   - Privacy: https://minimalstylepublishing.com/apps/onething/privacy/
   - Support: https://minimalstylepublishing.com/apps/onething/support/
-- [Tally for Cal'ies](https://minimalstylepublishing.com/apps/tally/): Snap a meal, scan a barcode or just type what you ate. Tally learns your usuals and keeps calorie counting quick. Status: Live on the App Store. App Store: https://apps.apple.com/app/id6788913612
-  - Privacy: https://minimalstylepublishing.com/apps/tally/privacy/
-  - Support: https://minimalstylepublishing.com/apps/tally/support/
 - [The Deep: Text Dungeon](https://minimalstylepublishing.com/apps/the-deep/): No buttons. No menus. Type anything at all, from “sneak past the troll” to “suplex the zombie”, and the dungeon answers. Status: Coming soon.
   - Privacy: https://minimalstylepublishing.com/apps/the-deep/privacy/
   - Support: https://minimalstylepublishing.com/apps/the-deep/support/
+- [Tally for Cal'ies](https://minimalstylepublishing.com/apps/tally/): Snap a meal, scan a barcode or just type what you ate. Tally learns your usuals and keeps calorie counting quick. Status: Coming soon.
+  - Privacy: https://minimalstylepublishing.com/apps/tally/privacy/
+  - Support: https://minimalstylepublishing.com/apps/tally/support/
 - [StoryWeave: Writing Studio](https://minimalstylepublishing.com/apps/storyweave/): Capture ideas freely, then weave them into storyboards, timelines, characters and lore. Status: Coming soon.
   - Privacy: https://minimalstylepublishing.com/apps/storyweave/privacy/
   - Support: https://minimalstylepublishing.com/apps/storyweave/support/
