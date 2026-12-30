@@ -129,9 +129,9 @@ def _sponsor_noscript():
 # Current catalog, taken from the studio home page and each app page.
 APPS = [
     {"slug": "clappy-cat", "name": "Clappy Cat", "kind": "One-tap timing game", "status": "live",
-     "tagline": "Tap to jump. Clap the bug. A one-tap timing game with 154 levels, 26 cats and one cat who just wants two hours of sleep.",
+     "tagline": "Tap to jump. Clap the bug. A one-tap arcade game with 262 levels, 26 cats and one cat who just wants two hours of sleep.",
      "store_url": "https://apps.apple.com/app/id6788900569",
-     "image": "/assets/apps/clappy-cat/01-garden.webp",
+     "image": "/assets/apps/clappy-cat/20-garden-sunny.webp",
      "privacy": "https://clappycat.com/privacy/",
      "support": "https://clappycat.com/support/"},
     {"slug": "phi-bloom", "name": "Phi Bloom", "kind": "Rhythm game", "status": "live",
@@ -151,11 +151,11 @@ APPS = [
      "store_url": "https://apps.apple.com/app/id6849665447",
      "image": "/assets/apps/tidy-time-lane/02-room.webp"},
     {"slug": "lamplight-mine", "name": "Lamplight Mine", "kind": "Digging adventure", "status": "live",
-     "tagline": "A side-on dig for gems: sound the rock, free each gem without cracking it, and decide how deep to push.",
+     "tagline": "Sound the rock, free each gem without cracking it, and decide how deep to push.",
      "store_url": "https://apps.apple.com/app/id6847919463",
      "image": "/assets/apps/lamplight-mine/01-mine.webp"},
     {"slug": "winnow", "name": "Winnow: Word Duel", "kind": "Word duel", "status": "live",
-     "tagline": "Take turns shrinking the dictionary until your opponent can't name a word.",
+     "tagline": "Take turns shrinking the dictionary until your rival can't name a word.",
      "store_url": "https://apps.apple.com/app/id6847920323",
      "image": "/assets/apps/winnow/01-start.webp"},
     {"slug": "chaosdecide", "name": "ChaosDecide", "kind": "Decision maker", "status": "live",
@@ -170,12 +170,21 @@ APPS = [
      "tagline": "No buttons. No menus. Type anything at all, from “sneak past the troll” to “suplex the zombie”, and the dungeon answers.",
      "image": "/assets/apps/the-deep/1-type-anything.webp"},
     {"slug": "tally", "name": "Tally for Cal'ies", "kind": "Calorie counter", "status": "soon",
-     "tagline": "Snap a meal, scan a barcode or just type what you ate. Tally learns your usuals and keeps calorie counting quick."},
-    {"slug": "storyweave", "name": "StoryWeave", "kind": "Creative writing studio", "status": "soon",
+     "tagline": "Snap a meal, scan a barcode or just type what you ate. Tally learns your usuals and keeps calorie counting quick.",
+     "image": "/assets/apps/tally/01-today.webp"},
+    {"slug": "storyweave", "name": "StoryWeave: Writing Studio", "kind": "Creative writing studio", "status": "soon",
      "tagline": "Capture ideas freely, then weave them into storyboards, timelines, characters and lore."},
-    {"slug": "the-apprentice", "name": "The Apprentice", "kind": "Teaching game", "status": "soon",
-     "tagline": "Your child teaches Pip the rules by showing examples, then helps Pip fix its mistakes. Six worlds of gentle puzzles about sorting, rules and reasoning.",
+    {"slug": "the-apprentice", "name": "Pip: Learning through Teaching", "kind": "Logic and sorting game", "status": "soon",
+     "tagline": "Your child is the teacher. Kids sort cards, watch Pip guess the secret rule, and fix its mistakes.",
      "image": "/assets/apps/the-apprentice/01-home.webp"},
+    {"slug": "sewpilot", "name": "SewPilot", "kind": "Sewing machine helper", "status": "soon",
+     "tagline": "Point your iPhone at a sewing machine. SewPilot names the problem and plays the fix in 3D."},
+    {"slug": "whole-wide-empire", "name": "Whole Wide Empire", "kind": "Strategy game", "status": "soon",
+     "tagline": "Grow cities, march troops, and take every rival's capital."},
+    {"slug": "squeaky-hinge", "name": "Squeaky Hinge: Repair Jobs", "kind": "Handyman jobs", "status": "soon",
+     "tagline": "Price a job, send the estimate, do the work, and bill it."},
+    {"slug": "stillroom", "name": "Stillroom: Home Apothecary", "kind": "Home remedies reference", "status": "soon",
+     "tagline": "An educational home remedies reference. Planned for the United States only."},
     {"slug": "not-the-news", "name": "Not The News", "kind": "Civic news", "status": "soon",
      "tagline": "Truth without slant. Strictly neutral, fact-checked news on U.S. and local government, for iPhone and the web."},
 ]
@@ -854,8 +863,12 @@ def llms_txt(posts):
         status = "Live on the App Store" if a["status"] == "live" else "Coming soon"
         extra = " App Store: %s" % a["store_url"] if a.get("store_url") else ""
         lines.append("- [%s](%s/apps/%s/): %s Status: %s.%s" % (a["name"], SITE, a["slug"], a["tagline"], status, extra))
-        lines.append("  - Privacy: %s" % abs_or_site(app_privacy_url(a)))
-        lines.append("  - Support: %s" % abs_or_site(app_support_url(a)))
+        privacy = app_privacy_url(a)
+        support = app_support_url(a)
+        if privacy.startswith("http") or os.path.exists(os.path.join(_repo_root(), privacy.lstrip("/"), "index.html")):
+            lines.append("  - Privacy: %s" % abs_or_site(privacy))
+        if support.startswith("http") or os.path.exists(os.path.join(_repo_root(), support.lstrip("/"), "index.html")):
+            lines.append("  - Support: %s" % abs_or_site(support))
     lines += [
         "",
         "## Free tools",

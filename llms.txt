@@ -6,7 +6,7 @@ The studio site lists each game and app, whether it is live on the App Store or 
 
 ## Games and apps
 
-- [Clappy Cat](https://minimalstylepublishing.com/apps/clappy-cat/): Tap to jump. Clap the bug. A one-tap timing game with 154 levels, 26 cats and one cat who just wants two hours of sleep. Status: Live on the App Store. App Store: https://apps.apple.com/app/id6788900569
+- [Clappy Cat](https://minimalstylepublishing.com/apps/clappy-cat/): Tap to jump. Clap the bug. A one-tap arcade game with 262 levels, 26 cats and one cat who just wants two hours of sleep. Status: Live on the App Store. App Store: https://apps.apple.com/app/id6788900569
   - Privacy: https://clappycat.com/privacy/
   - Support: https://clappycat.com/support/
 - [Phi Bloom](https://minimalstylepublishing.com/apps/phi-bloom/): Tap on the golden angle. Plant each seed 137.5° from the last and grow real Fibonacci spirals, one tap at a time. Status: Live on the App Store. App Store: https://apps.apple.com/app/id6847935787
@@ -21,10 +21,10 @@ The studio site lists each game and app, whether it is live on the App Store or 
 - [Tidy Time Lane](https://minimalstylepublishing.com/apps/tidy-time-lane/): Tidy homes and shops down ten cozy streets, hear the story behind every object, and keep one treasure from each room for Bramble's burrow. Status: Live on the App Store. App Store: https://apps.apple.com/app/id6849665447
   - Privacy: https://minimalstylepublishing.com/apps/tidy-time-lane/privacy/
   - Support: https://minimalstylepublishing.com/apps/tidy-time-lane/support/
-- [Lamplight Mine](https://minimalstylepublishing.com/apps/lamplight-mine/): A side-on dig for gems: sound the rock, free each gem without cracking it, and decide how deep to push. Status: Live on the App Store. App Store: https://apps.apple.com/app/id6847919463
+- [Lamplight Mine](https://minimalstylepublishing.com/apps/lamplight-mine/): Sound the rock, free each gem without cracking it, and decide how deep to push. Status: Live on the App Store. App Store: https://apps.apple.com/app/id6847919463
   - Privacy: https://minimalstylepublishing.com/apps/lamplight-mine/privacy/
   - Support: https://minimalstylepublishing.com/apps/lamplight-mine/support/
-- [Winnow: Word Duel](https://minimalstylepublishing.com/apps/winnow/): Take turns shrinking the dictionary until your opponent can't name a word. Status: Live on the App Store. App Store: https://apps.apple.com/app/id6847920323
+- [Winnow: Word Duel](https://minimalstylepublishing.com/apps/winnow/): Take turns shrinking the dictionary until your rival can't name a word. Status: Live on the App Store. App Store: https://apps.apple.com/app/id6847920323
   - Privacy: https://minimalstylepublishing.com/apps/winnow/privacy/
   - Support: https://minimalstylepublishing.com/apps/winnow/support/
 - [ChaosDecide](https://minimalstylepublishing.com/apps/chaosdecide/): Can't decide? Let chaos decide. Spins, flips, rolls and draws for every time you just can't choose. Status: Live on the App Store. App Store: https://apps.apple.com/app/id6849664303
@@ -39,12 +39,20 @@ The studio site lists each game and app, whether it is live on the App Store or 
 - [Tally for Cal'ies](https://minimalstylepublishing.com/apps/tally/): Snap a meal, scan a barcode or just type what you ate. Tally learns your usuals and keeps calorie counting quick. Status: Coming soon.
   - Privacy: https://minimalstylepublishing.com/apps/tally/privacy/
   - Support: https://minimalstylepublishing.com/apps/tally/support/
-- [StoryWeave](https://minimalstylepublishing.com/apps/storyweave/): Capture ideas freely, then weave them into storyboards, timelines, characters and lore. Status: Coming soon.
+- [StoryWeave: Writing Studio](https://minimalstylepublishing.com/apps/storyweave/): Capture ideas freely, then weave them into storyboards, timelines, characters and lore. Status: Coming soon.
   - Privacy: https://minimalstylepublishing.com/apps/storyweave/privacy/
   - Support: https://minimalstylepublishing.com/apps/storyweave/support/
-- [The Apprentice](https://minimalstylepublishing.com/apps/the-apprentice/): Your child teaches Pip the rules by showing examples, then helps Pip fix its mistakes. Six worlds of gentle puzzles about sorting, rules and reasoning. Status: Coming soon.
+- [Pip: Learning through Teaching](https://minimalstylepublishing.com/apps/the-apprentice/): Your child is the teacher. Kids sort cards, watch Pip guess the secret rule, and fix its mistakes. Status: Coming soon.
   - Privacy: https://minimalstylepublishing.com/apps/the-apprentice/privacy/
   - Support: https://minimalstylepublishing.com/apps/the-apprentice/support/
+- [SewPilot](https://minimalstylepublishing.com/apps/sewpilot/): Point your iPhone at a sewing machine. SewPilot names the problem and plays the fix in 3D. Status: Coming soon.
+  - Privacy: https://minimalstylepublishing.com/apps/sewpilot/privacy/
+  - Support: https://minimalstylepublishing.com/apps/sewpilot/support/
+- [Whole Wide Empire](https://minimalstylepublishing.com/apps/whole-wide-empire/): Grow cities, march troops, and take every rival's capital. Status: Coming soon.
+- [Squeaky Hinge: Repair Jobs](https://minimalstylepublishing.com/apps/squeaky-hinge/): Price a job, send the estimate, do the work, and bill it. Status: Coming soon.
+- [Stillroom: Home Apothecary](https://minimalstylepublishing.com/apps/stillroom/): An educational home remedies reference. Planned for the United States only. Status: Coming soon.
+  - Privacy: https://minimalstylepublishing.com/apps/stillroom/privacy/
+  - Support: https://minimalstylepublishing.com/apps/stillroom/support/
 - [Not The News](https://minimalstylepublishing.com/apps/not-the-news/): Truth without slant. Strictly neutral, fact-checked news on U.S. and local government, for iPhone and the web. Status: Coming soon.
   - Privacy: https://minimalstylepublishing.com/apps/not-the-news/privacy/
   - Support: https://minimalstylepublishing.com/apps/not-the-news/support/
