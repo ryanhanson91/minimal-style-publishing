@@ -923,6 +923,7 @@ def llms_txt(posts):
         "- [Sewing Machine SOS](%s/books/sewing-machine-sos/): 63 problems, one to a page. Tap the stitch that looks like yours to see where it starts and the first thing to try. SewPilot, the iPhone app that goes with the book, is coming soon." % SITE,
         "- [The Sewing Haven](%s/books/sewing-haven/): plain-language books about sewing machines." % SITE,
         "- [After Dessert](%s/date): the page the squares in the After Dessert book open." % SITE,
+        "- [The Quilt Coloring Studio](%s/quilts/): the page the QR codes in The Quilt Coloring Studio book open." % SITE,
         "- [Clappy Cat](%s): official Clappy Cat site" % CLAPPY_SITE,
         "- [Tally for Cal'ies](%s): dedicated Tally for Cal'ies site. Coming soon on the App Store." % TALLY_SITE,
         "- [MSP Web Arcade](%s): browser games from Minimal Style Publishing" % ARCADE_SITE,

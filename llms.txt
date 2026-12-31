@@ -97,6 +97,7 @@ The studio site lists each game and app, whether it is live on the App Store or 
 - [Sewing Machine SOS](https://minimalstylepublishing.com/books/sewing-machine-sos/): 63 problems, one to a page. Tap the stitch that looks like yours to see where it starts and the first thing to try. SewPilot, the iPhone app that goes with the book, is coming soon.
 - [The Sewing Haven](https://minimalstylepublishing.com/books/sewing-haven/): plain-language books about sewing machines.
 - [After Dessert](https://minimalstylepublishing.com/date): the page the squares in the After Dessert book open.
+- [The Quilt Coloring Studio](https://minimalstylepublishing.com/quilts/): the page the QR codes in The Quilt Coloring Studio book open.
 - [Clappy Cat](https://clappycat.com): official Clappy Cat site
 - [Tally for Cal'ies](https://tallyforcalies.com): dedicated Tally for Cal'ies site. Coming soon on the App Store.
 - [MSP Web Arcade](https://webgames.minimalstylepublishing.com): browser games from Minimal Style Publishing
