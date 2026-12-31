@@ -1,0 +1,35 @@
+/* Payday paycheck budget planner. Uses the studio tokens in style.css. */
+.planner-hero{padding:clamp(36px,6vw,80px) 0 clamp(28px,4vw,56px)}
+.planner-hero-grid{display:grid;gap:32px;align-items:center}
+.planner-hero-grid>*{min-width:0}
+@media(min-width:900px){.planner-hero-grid{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:48px}}
+.planner-hero h1{font-size:clamp(2.2rem,5vw,3.8rem);margin:0 0 16px}
+.planner-shot{margin:0;min-width:0}
+.planner-shot img,.planner-home-card img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:16px;background:var(--card);box-shadow:var(--shadow)}
+.planner-shot figcaption{color:var(--muted);font-size:.85rem;margin-top:10px}
+.planner-price{font-family:var(--serif);font-size:clamp(2rem,4vw,2.8rem);color:var(--ink);margin:20px 0 16px;line-height:1}
+.planner-price span{font:400 .95rem/1.4 var(--sans);color:var(--muted);margin-left:8px}
+.planner-note{margin:14px 0 0;color:var(--muted);font-size:.95rem}
+.planner-band{padding:clamp(36px,5vw,72px) 0}
+.planner-band.alt{background:var(--paper-2);border-block:1px solid var(--line)}
+.planner-band h2{margin-bottom:12px}
+.planner-grid,.planner-two{display:grid;gap:28px}
+.planner-grid{margin-top:22px;gap:14px}
+.planner-grid article{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.planner-grid h3{font-size:1.45rem;margin:0 0 8px}
+.planner-grid p{margin:0;color:var(--muted)}
+@media(min-width:760px){.planner-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.planner-two{grid-template-columns:repeat(2,minmax(0,1fr));gap:56px}}
+.planner-example{margin-top:22px;padding:22px 24px;border:1px solid var(--line-2);border-radius:16px;background:var(--card)}
+.planner-example p:last-child{font-family:var(--serif);font-size:clamp(1.2rem,2.2vw,1.5rem);line-height:1.4;margin:8px 0 0;max-width:60em}
+.planner-two li{margin-bottom:10px}
+.planner-facts{display:grid;gap:0;margin:22px 0 0;max-width:900px}
+.planner-facts div{display:grid;gap:4px;padding:16px 0;border-bottom:1px solid var(--line)}
+.planner-facts dt{font-weight:650;color:var(--ink)}
+.planner-facts dd{margin:0;color:var(--muted)}
+@media(min-width:700px){.planner-facts div{grid-template-columns:220px minmax(0,1fr);gap:24px}}
+.planner-home-card{display:grid;gap:24px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:clamp(20px,4vw,36px)}
+.planner-home-card h2{margin:0 0 12px}
+.planner-home-card p{margin-bottom:16px}
+.planner-home-card>*{min-width:0}
+@media(min-width:760px){.planner-home-card{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:40px}}
+@media(max-width:560px){.planner-price span{display:block;margin:8px 0 0}}

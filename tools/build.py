@@ -141,6 +141,9 @@ def apply_site_footer(html):
 
 
 def ensure_ecosystem_nav(html):
+    # The planner product page does not promote other apps in its footer.
+    if '<link rel="canonical" href="%s/planners/paycheck-budget-planner/">' % SITE in html:
+        return html
     slot = bloglib.ecosystem_nav_html()
     pattern = re.compile(
         re.escape(bloglib.ECO_START) + r".*?" + re.escape(bloglib.ECO_END),
