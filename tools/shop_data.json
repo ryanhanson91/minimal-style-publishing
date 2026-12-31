@@ -11,6 +11,11 @@
       "description": "Printable activity books, coloring pages and other printables."
     },
     {
+      "slug": "coloring",
+      "name": "Coloring",
+      "description": "Coloring books, coloring pages and coloring trackers."
+    },
+    {
       "slug": "games",
       "name": "Games",
       "description": "Downloadable games for friends and family."
@@ -37,58 +42,890 @@
       "currency": "USD",
       "images": [
         {
-          "source": "https://i.etsystatic.com/69943418/r/il/851722/9136239772/il_1080xN.9136239772_nd2w.jpg",
-          "alt": "Payday paycheck budget planner showing an example with $317.00 available above reserve. A $480.00 purchase is $163.00 over budget today and first fits on January 5 after deposits clear.",
-          "caption": "Example data from the Etsy listing."
+          "source": "https://i.etsystatic.com/69943418/r/il/851722/9136239772/il_fullxfull.9136239772_nd2w.jpg",
+          "alt": "Paycheck Budget Planner with Bill Tracker and Purchase Calculator"
+        },
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/7f1907/9136239774/il_fullxfull.9136239774_3qfu.jpg",
+          "alt": "Paycheck Budget Planner with Bill Tracker and Purchase Calculator, image 2"
+        },
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/4fd168/9184039805/il_fullxfull.9184039805_8dlv.jpg",
+          "alt": "Paycheck Budget Planner with Bill Tracker and Purchase Calculator, image 3"
         }
       ],
       "description": [
-        "You have $2,140 in checking. Can you spend $480 before payday? In the included example, rent, groceries, fuel and a $300 reserve leave just $317 available. Payday shows the $163 gap and the first date the purchase fits after deposits clear.",
-        "Enter your own numbers to compare balances with and without a purchase over 30, 60 or 90 days. Add one-time, weekly, every-other-week or monthly entries. See where the balance dips, print your plan and export backups to keep different scenarios."
+        "You have $2,140 in checking. Can you spend $480 before payday?",
+        "In the included example, rent, groceries, fuel and a $300 reserve leave just $317 available. Payday shows the $163 gap and the first date the purchase fits after deposits clear.",
+        "Enter your own numbers to compare balances with and without a purchase over 30, 60 or 90 days. Add one-time, weekly, every-other-week or monthly entries. See where the balance dips, print your plan and export backups to keep different scenarios.",
+        "One purchase includes both Mac and Windows downloads. From Etsy in a web browser, choose Payday-Mac.zip or Payday-Windows.zip. Each contains the same offline HTML planner and a quick-start guide for your computer. Extract the ZIP and open Payday.html in Google Chrome on your desktop or laptop. No separate installer is needed.",
+        "US dollars only. Manual entry. Runs offline without a bank connection, subscription or spreadsheet software. Keep backups, as browser storage can be cleared. No mobile app, cloud sync or physical shipment. Estimates depend on your entries. For personal household use.",
+        "Created with AI assistance, including code and listing materials."
       ],
-      "included": [
-        "One purchase includes both Mac and Windows downloads: Payday-Mac.zip and Payday-Windows.zip.",
-        "Each ZIP contains the same offline HTML planner and a quick-start guide for your computer.",
-        "Instant download: your files are available once payment is confirmed."
-      ],
-      "steps": [
-        "From Etsy in a web browser, choose Payday-Mac.zip or Payday-Windows.zip.",
-        "Extract the ZIP.",
-        "Open Payday.html in Google Chrome on your desktop or laptop. No separate installer is needed."
-      ],
-      "facts": [
-        {
-          "label": "Currency and entry",
-          "value": "US dollars only. You enter everything manually."
-        },
-        {
-          "label": "Offline use",
-          "value": "Runs offline without a bank connection, subscription or spreadsheet software."
-        },
-        {
-          "label": "Backups",
-          "value": "Keep backups, because browser storage can be cleared."
-        },
-        {
-          "label": "Not included",
-          "value": "No mobile app, cloud sync or physical shipment."
-        },
-        {
-          "label": "Estimates",
-          "value": "Estimates depend on your entries."
-        },
-        {
-          "label": "Use",
-          "value": "For personal household use. Created with AI assistance, including code and listing materials."
-        },
-        {
-          "label": "Downloads and returns",
-          "value": "Instant download items don't accept returns, exchanges or cancellations. If you have any problems with your order, contact the seller on Etsy."
-        }
-      ],
+      "included": [],
+      "steps": [],
+      "facts": [],
       "redirects": [
         "/planners/paycheck-budget-planner/"
-      ]
+      ],
+      "etsy_content_hash": "f3ea026878873a28fc8e",
+      "etsy_title_hash": "70bddf8cb304baa2a4ec"
+    },
+    {
+      "etsy_id": "4652837282",
+      "active": true,
+      "title": "Camera Roll Court Party Game, 40 Funny Photo Challenges for Friends and Family, Digital Download",
+      "url": "https://www.etsy.com/listing/4652837282/camera-roll-court-party-game-40-funny",
+      "price": "7.00",
+      "currency": "USD",
+      "images": [
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/3fa972/9184211519/il_fullxfull.9184211519_4stz.jpg",
+          "alt": "Camera Roll Court Party Game"
+        },
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/7d98b2/9184211503/il_fullxfull.9184211503_te2f.jpg",
+          "alt": "Camera Roll Court Party Game, image 2"
+        }
+      ],
+      "format": "Digital download",
+      "etsy_content_hash": "7bdbdb0d6584904a54aa",
+      "etsy_title_hash": "5124e1b4405ded9c6ddc",
+      "name": "Camera Roll Court Party Game",
+      "summary": "Choose a harmless photo before you hear the charge. You have 20 seconds to explain why it proves your innocence. The judge gets a follow-up question and awards a point for the funniest defense.",
+      "description": [
+        "Choose a harmless photo before you hear the charge. You have 20 seconds to explain why it proves your innocence. The judge gets a follow-up question and awards a point for the funniest defense.",
+        "40 cases with 40 follow-ups, including 10 New Year’s Eve cases. For 3–6 players or teams. Players can use an object in the room instead of a photo. Everyone keeps their phone and no photos are uploaded.",
+        "The phone-friendly PDF includes all cases and instructions for manual play. The ZIP includes that same PDF, a quick start guide and a desktop browser version with a timer, shuffled cases and automatic scoring. Extract the ZIP before opening the HTML game. No app installation required.",
+        "Digital download only. No physical product or props. Personal use. Created with AI assistance including writing, code and promotional imagery."
+      ],
+      "included": [],
+      "steps": [],
+      "facts": [],
+      "slug": "camera-roll-court-party-game",
+      "category": "games"
+    },
+    {
+      "etsy_id": "4652846233",
+      "active": true,
+      "title": "Daycare Year-End Statement Generator, Child Care Payment Receipts and Refund Tracker for Mac and Windows",
+      "url": "https://www.etsy.com/listing/4652846233/daycare-year-end-statement-generator",
+      "price": "19.99",
+      "currency": "USD",
+      "images": [
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/e25851/9136440686/il_fullxfull.9136440686_imde.jpg",
+          "alt": "Daycare Year-End Statement Generator"
+        },
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/ac3e78/9136440738/il_fullxfull.9136440738_qca6.jpg",
+          "alt": "Daycare Year-End Statement Generator, image 2"
+        },
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/0f949a/9184241927/il_fullxfull.9184241927_3zz4.jpg",
+          "alt": "Daycare Year-End Statement Generator, image 3"
+        }
+      ],
+      "format": "Digital download",
+      "etsy_content_hash": "953dcc741bf5c900c342",
+      "etsy_title_hash": "99b820b89823e8d78a3b",
+      "name": "Daycare Year-End Statement Generator",
+      "summary": "Enter monthly payments and refunds once, then print an annual statement for each family. Designed for home daycare providers, preschools and small child care businesses.",
+      "description": [
+        "Enter monthly payments and refunds once, then print an annual statement for each family. Designed for home daycare providers, preschools and small child care businesses.",
+        "Automatic monthly and annual totals in US dollars; Copy a recurring January payment into empty months; Print or save an individual family PDF, or print a private batch; Include business name, address and optional business EIN; Up to 250 records per workbook. Start a fresh workbook each year.",
+        "You receive a ZIP file with the offline HTML tool and a quick guide. Extract the ZIP and open the tool in current desktop Chrome or Edge on Mac or Windows. US Letter print format. No account or subscription. Save an unencrypted JSON backup privately before closing. No automatic saving. Screenshots show fictional records.",
+        "Payment records only. Does not determine tax eligibility, file returns or replace IRS Form W-10. Digital download only. For use by one provider. Created with AI assistance including generated code and copy."
+      ],
+      "included": [],
+      "steps": [],
+      "facts": [],
+      "slug": "daycare-year-end-statement-generator",
+      "category": "planners"
+    },
+    {
+      "etsy_id": "4652840896",
+      "active": true,
+      "title": "Kids Wedding Activity Book, Printable Reception Games and Coloring Pages, Standard PDF",
+      "url": "https://www.etsy.com/listing/4652840896/kids-wedding-activity-book-printable",
+      "price": "8.99",
+      "currency": "USD",
+      "images": [
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/77f170/9184244561/il_fullxfull.9184244561_4t0h.jpg",
+          "alt": "Kids Wedding Activity Book"
+        },
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/38eb73/9136443324/il_fullxfull.9136443324_l050.jpg",
+          "alt": "Kids Wedding Activity Book, image 2"
+        }
+      ],
+      "format": "Digital download",
+      "etsy_content_hash": "4d3541e478475cd6b39b",
+      "etsy_title_hash": "afac9ac821ac124360e7",
+      "name": "Kids Wedding Activity Book",
+      "summary": "Set out crayons and give the youngest guests a mission. Spot a bow tie, find a path to the cake, then draw a portrait the newlyweds can take home.",
+      "description": [
+        "Set out crayons and give the youngest guests a mission. Spot a bow tie, find a path to the cake, then draw a portrait the newlyweds can take home.",
+        "Standard includes a 14-page US Letter PDF with a name cover, cake and puppy coloring, a seated scavenger hunt, two mazes, a word search, wedding portraits, a bouquet, tic-tac-toe, word scramble, keepsake page, mini placemat, one bingo board and an answer key.",
+        "Print single-sided in black and white for one private celebration. Choose activities by reading level for ages 4–10. Adults should help younger readers and handle cutting. Deluxe includes the Standard content, so choose one edition.",
+        "Instant digital download. Extract the ZIP before opening. No physical item ships. For personal use only. Created with AI assistance, including the design and listing materials."
+      ],
+      "included": [],
+      "steps": [],
+      "facts": [],
+      "slug": "kids-wedding-activity-book",
+      "category": "printables"
+    },
+    {
+      "etsy_id": "4652847869",
+      "active": true,
+      "title": "Deluxe Kids Wedding Activity Book with Personalized Cover Tool, Bingo and Coloring Poster",
+      "url": "https://www.etsy.com/listing/4652847869/deluxe-kids-wedding-activity-book-with",
+      "price": "14.99",
+      "currency": "USD",
+      "images": [
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/45e635/9136453768/il_fullxfull.9136453768_rkib.jpg",
+          "alt": "Deluxe Kids Wedding Activity Book with Personalized Cover Tool"
+        },
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/21d042/9136453766/il_fullxfull.9136453766_4rlm.jpg",
+          "alt": "Deluxe Kids Wedding Activity Book with Personalized Cover Tool, image 2"
+        }
+      ],
+      "format": "Digital download",
+      "etsy_content_hash": "6c57e974d8068f2a89cc",
+      "etsy_title_hash": "3159c2e9c3b5260c10f7",
+      "name": "Deluxe Kids Wedding Activity Book with Personalized Cover Tool",
+      "summary": "Set out crayons and give the youngest guests a mission. Spot a bow tie, find a path to the cake, then draw a portrait the newlyweds can take home.",
+      "description": [
+        "Set out crayons and give the youngest guests a mission. Spot a bow tie, find a path to the cake, then draw a portrait the newlyweds can take home.",
+        "Deluxe includes the Standard activities in a 25-page US Letter PDF with eight different bingo boards, a trickier maze, conversation cards, silly toast and foldable place cards. Also includes an 18 x 24 inch puppy and cake coloring poster PDF and an offline HTML cover maker for desktop Chrome. Enter names and print at home. Only the cover can be personalized.",
+        "Print single-sided in black and white for one private celebration. Choose activities by reading level for ages 4–10. Adults should help younger readers and handle cutting. Deluxe includes the Standard content, so choose one edition.",
+        "Instant digital download. Extract the ZIP before opening. No physical item ships. For personal use only. Created with AI assistance, including the design and listing materials."
+      ],
+      "included": [],
+      "steps": [],
+      "facts": [],
+      "slug": "deluxe-kids-wedding-activity-book-with-personalized-cover-tool",
+      "category": "printables"
+    },
+    {
+      "etsy_id": "4652849797",
+      "active": true,
+      "title": "100 Beautiful Quilts Coloring Book, Printable Patchwork Pages for Adults, Letter and A4",
+      "url": "https://www.etsy.com/listing/4652849797/100-beautiful-quilts-coloring-book",
+      "price": "9.99",
+      "currency": "USD",
+      "images": [
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/e7d24a/9136468956/il_fullxfull.9136468956_6yst.jpg",
+          "alt": "100 Beautiful Quilts Coloring Book"
+        },
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/417851/9184269493/il_fullxfull.9184269493_p70x.jpg",
+          "alt": "100 Beautiful Quilts Coloring Book, image 2"
+        }
+      ],
+      "format": "Digital download",
+      "etsy_content_hash": "e7a2e09c6f0bf7b96124",
+      "etsy_title_hash": "4f44e82635ebe3c2b545",
+      "name": "100 Beautiful Quilts Coloring Book",
+      "summary": "Try a color combination before cutting fabric, or settle in with a handful of pencils. Choose from 10 families of designs including stars, cottages, tulips, cabins and medallions.",
+      "description": [
+        "Try a color combination before cutting fabric, or settle in with a handful of pencils. Choose from 10 families of designs including stars, cottages, tulips, cabins and medallions. Each has ten variations with a strip for testing eight colors. The same 100 black and white designs come in US Letter and A4 PDFs. For coloring only, without sewing instructions.",
+        "Standard includes the two PDFs and a print guide. Choose Deluxe instead if you also want the digital studio.",
+        "Instant digital download. Extract the ZIP before opening. No physical item ships. For personal use only. Created with AI assistance, including the design and listing materials."
+      ],
+      "included": [],
+      "steps": [],
+      "facts": [],
+      "slug": "100-beautiful-quilts-coloring-book",
+      "category": "coloring"
+    },
+    {
+      "etsy_id": "4652844434",
+      "active": true,
+      "title": "Deluxe Quilt Coloring Studio for Mac and Windows, 100 Printable Quilt Designs and Offline App",
+      "url": "https://www.etsy.com/listing/4652844434/deluxe-quilt-coloring-studio-for-mac-and",
+      "price": "14.99",
+      "currency": "USD",
+      "images": [
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/d85f9e/9184273001/il_fullxfull.9184273001_7io8.jpg",
+          "alt": "Deluxe Quilt Coloring Studio for Mac and Windows"
+        },
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/24f579/9136472542/il_fullxfull.9136472542_tiyt.jpg",
+          "alt": "Deluxe Quilt Coloring Studio for Mac and Windows, image 2"
+        }
+      ],
+      "format": "Digital download",
+      "etsy_content_hash": "87c772647979ac443106",
+      "etsy_title_hash": "d682c10fb264d2ea67b4",
+      "name": "Deluxe Quilt Coloring Studio for Mac and Windows",
+      "summary": "Try a color combination before cutting fabric, or settle in with a handful of pencils. Choose from 10 families of designs including stars, cottages, tulips, cabins and medallions.",
+      "description": [
+        "Try a color combination before cutting fabric, or settle in with a handful of pencils. Choose from 10 families of designs including stars, cottages, tulips, cabins and medallions. Each has ten variations with a strip for testing eight colors. The same 100 black and white designs come in US Letter and A4 PDFs. For coloring only, without sewing instructions.",
+        "Deluxe includes the complete Standard collection plus fabric and palette worksheets and QuiltGarden, an offline HTML coloring app. Open in desktop Chrome or Edge on Mac or Windows. Click to color, preview palettes and export PNGs. Browser storage is local. No subscription.",
+        "Instant digital download. Extract the ZIP before opening. No physical item ships. For personal use only. Created with AI assistance, including the design and listing materials."
+      ],
+      "included": [],
+      "steps": [],
+      "facts": [],
+      "slug": "deluxe-quilt-coloring-studio-for-mac-and-windows",
+      "category": "coloring"
+    },
+    {
+      "etsy_id": "4652845788",
+      "active": true,
+      "title": "Wedding Budget and Seating Planner App, Offline Guest List and RSVP Tracker for Mac and Windows",
+      "url": "https://www.etsy.com/listing/4652845788/wedding-budget-and-seating-planner-app",
+      "price": "19.99",
+      "currency": "USD",
+      "images": [
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/7fd262/9136483476/il_fullxfull.9136483476_ajlg.jpg",
+          "alt": "Wedding Budget and Seating Planner App"
+        },
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/260123/9184283693/il_fullxfull.9184283693_lx0r.jpg",
+          "alt": "Wedding Budget and Seating Planner App, image 2"
+        }
+      ],
+      "format": "Digital download",
+      "etsy_content_hash": "2e181e496f610bbf3b46",
+      "etsy_title_hash": "3b418025ae9ba8a813c0",
+      "name": "Wedding Budget and Seating Planner App",
+      "summary": "Change an RSVP and see who still needs a seat. Gather flags crowded tables, tracks expected costs and payments in USD and lets you print guest assignments by table.",
+      "description": [
+        "Change an RSVP and see who still needs a seat. Gather flags crowded tables, tracks expected costs and payments in USD and lets you print guest assignments by table. Manage vendors, meals and a checklist with owners and due dates. Includes an offline HTML app and a US Letter PDF with a guide and printable worksheets. The photos show the paper companion. Open the app in current desktop Chrome or Edge. Save JSON backups regularly. No subscription or cloud sync. Seating is a table list without a floor plan.",
+        "Standard includes five worksheets plus the app and guide.",
+        "Instant digital download. Extract the ZIP before opening. No physical item ships. For personal use only. Created with AI assistance, including the design and listing materials."
+      ],
+      "included": [],
+      "steps": [],
+      "facts": [],
+      "slug": "wedding-budget-and-seating-planner-app",
+      "category": "planners"
+    },
+    {
+      "etsy_id": "4652851851",
+      "active": true,
+      "title": "Murder Mystery for Two, The Last Guest at Blackwood Manor, Printable Date Night Game and Phone PDF",
+      "url": "https://www.etsy.com/listing/4652851851/murder-mystery-for-two-the-last-guest-at",
+      "price": "16.99",
+      "currency": "USD",
+      "images": [
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/0589c2/9184285669/il_fullxfull.9184285669_7f22.jpg",
+          "alt": "Murder Mystery for Two"
+        },
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/571eb3/9184285671/il_fullxfull.9184285671_6s9w.jpg",
+          "alt": "Murder Mystery for Two, image 2"
+        },
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/6a9f91/9136485344/il_fullxfull.9136485344_gb7q.jpg",
+          "alt": "Murder Mystery for Two, image 3"
+        }
+      ],
+      "format": "Digital download",
+      "etsy_content_hash": "81309a86cf06f79a5cab",
+      "etsy_title_hash": "66fc71042aa3d84e4b02",
+      "name": "Murder Mystery for Two",
+      "summary": "Spend a snowy evening in 1938 at Blackwood Manor. One of you investigates the household while the other examines the technical evidence.",
+      "description": [
+        "At half past nine, four dinner guests hear Julian Wren make a promise. By the end of the first verse of a song, his daughter has found him dead. Someone at the table knows why.",
+        "Spend a snowy evening in 1938 at Blackwood Manor. One of you investigates the household while the other examines the technical evidence. Compare witness interviews, follow the sound of a broken teacup and work out who could have crossed the gallery in time. A musical puzzle hides one last family secret.",
+        "Both of you get to solve the case. No host, prior reading or acting needed. Expect a little arithmetic, a lot of comparing notes and one final accusation. Bring two pencils and some paper. Play on screens or print the case on 17 sheets of US Letter paper.",
+        "Included in five PDFs: Start Here with an invitation, place cards and detective notebook; Pocket edition with a linked index; Table edition of the same mystery; Optional hints organized by act; Separate verdict with explanations, scoring and an epilogue.",
+        "One original fictional case for two adults. Contains a non-graphic murder and themes of loss. All audio evidence is presented as written transcripts. The period-style imagery is AI-generated. Open the verdict last.",
+        "Digital download in English. Unzip the folder before opening the files. No physical item will ship. For personal use only. Please do not resell, share or redistribute the files. Created with assistance from generative AI."
+      ],
+      "included": [],
+      "steps": [],
+      "facts": [],
+      "slug": "murder-mystery-for-two",
+      "category": "games"
+    },
+    {
+      "etsy_id": "4652846298",
+      "active": true,
+      "title": "Deluxe Wedding Planner App, Budget, Seating Chart and Day Timeline for Mac and Windows",
+      "url": "https://www.etsy.com/listing/4652846298/deluxe-wedding-planner-app-budget",
+      "price": "31.99",
+      "currency": "USD",
+      "images": [
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/15dfd7/9136487592/il_fullxfull.9136487592_9ul0.jpg",
+          "alt": "Deluxe Wedding Planner App"
+        },
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/8ef8b4/9136487602/il_fullxfull.9136487602_aid8.jpg",
+          "alt": "Deluxe Wedding Planner App, image 2"
+        }
+      ],
+      "format": "Digital download",
+      "etsy_content_hash": "7bc738deaa73f4707e30",
+      "etsy_title_hash": "d14367c05247c391f4f6",
+      "name": "Deluxe Wedding Planner App",
+      "summary": "Change an RSVP and see who still needs a seat. Gather flags crowded tables, tracks expected costs and payments in USD and lets you print guest assignments by table.",
+      "description": [
+        "Change an RSVP and see who still needs a seat. Gather flags crowded tables, tracks expected costs and payments in USD and lets you print guest assignments by table. Manage vendors, meals and a checklist with owners and due dates. Includes an offline HTML app and a US Letter PDF with a guide and printable worksheets. The photos show the paper companion. Open the app in current desktop Chrome or Edge. Save JSON backups regularly. No subscription or cloud sync. Seating is a table list without a floor plan.",
+        "Deluxe includes all Standard features plus timeline, group photos, transport, gift tracking and packing sections. Ten worksheets in total.",
+        "Instant digital download. Extract the ZIP before opening. No physical item ships. For personal use only. Created with AI assistance, including the design and listing materials."
+      ],
+      "included": [],
+      "steps": [],
+      "facts": [],
+      "slug": "deluxe-wedding-planner-app",
+      "category": "planners"
+    },
+    {
+      "etsy_id": "4652846724",
+      "active": true,
+      "title": "Wedding Venue Comparison Spreadsheet for Excel, Cost Calculator, Tour Checklist and Booking Guide",
+      "url": "https://www.etsy.com/listing/4652846724/wedding-venue-comparison-spreadsheet-for",
+      "price": "12.99",
+      "currency": "USD",
+      "images": [
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/1c6e7c/9184291051/il_fullxfull.9184291051_pom5.jpg",
+          "alt": "Wedding Venue Comparison Spreadsheet for Excel"
+        },
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/654129/9136490830/il_fullxfull.9136490830_8n5k.jpg",
+          "alt": "Wedding Venue Comparison Spreadsheet for Excel, image 2"
+        },
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/d9f301/9136490836/il_fullxfull.9136490836_d3k5.jpg",
+          "alt": "Wedding Venue Comparison Spreadsheet for Excel, image 3"
+        }
+      ],
+      "format": "Digital download",
+      "etsy_content_hash": "150e1f089bf8d127da3d",
+      "etsy_title_hash": "9973803646390cfaf227",
+      "name": "Wedding Venue Comparison Spreadsheet for Excel",
+      "summary": "A lower room rental can disappear under a catering minimum. Put up to 15 venues on one shortlist and see what each would cost for the same guest count. The Excel workbook calculates food and bar minimums, service and gratuity, tax, rental costs, overtime, discounts and more.",
+      "description": [
+        "A lower room rental can disappear under a catering minimum. Put up to 15 venues on one shortlist and see what each would cost for the same guest count.",
+        "The Excel workbook calculates food and bar minimums, service and gratuity, tax, rental costs, overtime, discounts and more. Compare cost per guest, budget left, payment due now and the amount you could lose if you cancel. A separate fit ranking uses your priorities for setting, access and service.",
+        "Change the headcount to see which venues still fit. Incomplete quotes stay out of the rankings. Three fictional examples show how the workbook works.",
+        "Includes one editable XLSX file and an eight-page US Letter PDF with instructions, tour questions, quote capture, a payment calendar, negotiation scripts and a final decision worksheet.",
+        "Requires Microsoft Excel for Mac or Windows and a PDF reader. Prices are in US dollars. No macros. This is a planning estimate. Check fees, tax treatment and contract terms against written venue quotes before booking.",
+        "Digital download in English. Unzip the folder before opening the files. No physical item will ship. For personal use only. Please do not resell, share or redistribute the files. Created with assistance from generative AI."
+      ],
+      "included": [],
+      "steps": [],
+      "facts": [],
+      "slug": "wedding-venue-comparison-spreadsheet-for-excel",
+      "category": "templates"
+    },
+    {
+      "etsy_id": "4652847248",
+      "active": true,
+      "title": "Quilt Project Planner and 12-Month UFO Challenge, Printable Sewing Journal with 100 Quilt Coloring Pages",
+      "url": "https://www.etsy.com/listing/4652847248/quilt-project-planner-and-12-month-ufo",
+      "price": "14.99",
+      "currency": "USD",
+      "images": [
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/50e97a/9184295687/il_fullxfull.9184295687_a40g.jpg",
+          "alt": "Quilt Project Planner and 12-Month UFO Challenge"
+        },
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/4e5c1e/9136495508/il_fullxfull.9136495508_gcnp.jpg",
+          "alt": "Quilt Project Planner and 12-Month UFO Challenge, image 2"
+        },
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/26fb7e/9184295693/il_fullxfull.9184295693_a7k2.jpg",
+          "alt": "Quilt Project Planner and 12-Month UFO Challenge, image 3"
+        }
+      ],
+      "format": "Digital download",
+      "etsy_content_hash": "dc0f390fca4e6d1f082f",
+      "etsy_title_hash": "6437bb4c74b75877b8f3",
+      "name": "Quilt Project Planner and 12-Month UFO Challenge",
+      "summary": "The Sewing Haven’s undated challenge includes 12 different monthly prompts, from finding a missing print to deciding what to do with an odd block. Begin in any month and set a finish line that fits your time.",
+      "description": [
+        "Open one basket. Somewhere under the fabric is the reason you put that quilt away. Find it, write down the next seam and give yourself a place to start again.",
+        "The Sewing Haven’s undated challenge includes 12 different monthly prompts, from finding a missing print to deciding what to do with an odd block. Begin in any month and set a finish line that fits your time.",
+        "Two PDF files, 129 pages in all: A 29-page workbook with project inventory, progress plans, fabric and swatch records, block counts, layout grid, expense tracker, machine care log, project tags and a finish certificate; Quilt Garden, 100 black-and-white quilt designs to color, each with an eight-color palette strip.",
+        "Already own Quilt Garden? The 100 coloring designs are from that collection. This kit adds the 29-page project workbook.",
+        "Print only the pages you need. US Letter size. Choose fit to page for A4. The coloring designs are for experimenting with color. Cutting instructions, sewing patterns, fabric and the Quilt Garden app are excluded.",
+        "Digital download in English. Unzip the folder before opening the files. No physical item will ship. For personal use only. Please do not resell, share or redistribute the files. Created with assistance from generative AI."
+      ],
+      "included": [],
+      "steps": [],
+      "facts": [],
+      "slug": "quilt-project-planner-and-12-month-ufo-challenge",
+      "category": "planners"
+    },
+    {
+      "etsy_id": "4652847536",
+      "active": true,
+      "title": "Dead Air Murder Mystery Dinner Party for 6 Players, Printable 1930s Radio Game",
+      "url": "https://www.etsy.com/listing/4652847536/dead-air-murder-mystery-dinner-party-for",
+      "price": "24.99",
+      "currency": "USD",
+      "images": [
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/67be11/9184298075/il_fullxfull.9184298075_c502.jpg",
+          "alt": "Dead Air Murder Mystery Dinner Party for 6 Players"
+        },
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/69b8cf/9184298083/il_fullxfull.9184298083_lond.jpg",
+          "alt": "Dead Air Murder Mystery Dinner Party for 6 Players, image 2"
+        }
+      ],
+      "format": "Digital download",
+      "etsy_content_hash": "5c5ae9b7cfea41f4d509",
+      "etsy_title_hash": "19154169b0d26f717e9c",
+      "name": "Dead Air Murder Mystery Dinner Party for 6 Players",
+      "summary": "Play the cast of a 1938 radio station through three rounds of accusations, sponsor scandals and conflicting alibis. Everyone gets a private role, a side mission and facts to share. The host plays too.",
+      "description": [
+        "The weather report ends. A director is dead in the record archive. Someone at dinner knows exactly what happened. Play the cast of a 1938 radio station through three rounds of accusations, sponsor scandals and conflicting alibis. Everyone gets a private role, a side mission and facts to share. The host plays too. Allow 60–90 minutes. Fictional, non-graphic murder. One fixed solution.",
+        "Print single-sided on US Letter. Includes host directions, opening script, evidence, verdict sheet, investigation board and solution. Keep the solution and private pages hidden. Bring pencils and print extra verdict sheets.",
+        "Standard is a 14-page PDF for exactly six people including the host.",
+        "Instant digital download. Extract the ZIP before opening. No physical item ships. For personal use only. Created with AI assistance, including the design and listing materials."
+      ],
+      "included": [],
+      "steps": [],
+      "facts": [],
+      "slug": "dead-air-murder-mystery-dinner-party-for-6-players",
+      "category": "games"
+    },
+    {
+      "etsy_id": "4652853909",
+      "active": true,
+      "title": "Dead Air Deluxe Murder Mystery Dinner Party for 6 to 8 Players, Printable 1930s Game",
+      "url": "https://www.etsy.com/listing/4652853909/dead-air-deluxe-murder-mystery-dinner",
+      "price": "39.99",
+      "currency": "USD",
+      "images": [
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/469321/9184301717/il_fullxfull.9184301717_tfk4.jpg",
+          "alt": "Dead Air Deluxe Murder Mystery Dinner Party for 6 to 8 Players"
+        },
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/e43a95/9136501932/il_fullxfull.9136501932_qgsi.jpg",
+          "alt": "Dead Air Deluxe Murder Mystery Dinner Party for 6 to 8 Players, image 2"
+        }
+      ],
+      "format": "Digital download",
+      "etsy_content_hash": "acacc47f60db875c04da",
+      "etsy_title_hash": "97ee285119dd7f306a8c",
+      "name": "Dead Air Deluxe Murder Mystery Dinner Party for 6 to 8 Players",
+      "summary": "Play the cast of a 1938 radio station through three rounds of accusations, sponsor scandals and conflicting alibis. Everyone gets a private role, a side mission and facts to share. The host plays too.",
+      "description": [
+        "The weather report ends. A director is dead in the record archive. Someone at dinner knows exactly what happened. Play the cast of a 1938 radio station through three rounds of accusations, sponsor scandals and conflicting alibis. Everyone gets a private role, a side mission and facts to share. The host plays too. Allow 60–90 minutes. Fictional, non-graphic murder. One fixed solution.",
+        "Print single-sided on US Letter. Includes host directions, opening script, evidence, verdict sheet, investigation board and solution. Keep the solution and private pages hidden. Bring pencils and print extra verdict sheets.",
+        "Deluxe is a 20-page PDF with the same six-person case and two optional witnesses for seven or eight players. Includes invitations, place cards, award ballots and eight radio ad improv prompts.",
+        "Instant digital download. Extract the ZIP before opening. No physical item ships. For personal use only. Created with AI assistance, including the design and listing materials."
+      ],
+      "included": [],
+      "steps": [],
+      "facts": [],
+      "slug": "dead-air-deluxe-murder-mystery-dinner-party-for-6-to-8-players",
+      "category": "games"
+    },
+    {
+      "etsy_id": "4652848926",
+      "active": true,
+      "title": "Printable Family Emergency Binder, 19 Page Household Organizer and Caregiver Contact Sheets",
+      "url": "https://www.etsy.com/listing/4652848926/printable-family-emergency-binder-19",
+      "price": "14.99",
+      "currency": "USD",
+      "images": [
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/640e1f/9184309555/il_fullxfull.9184309555_sn8s.jpg",
+          "alt": "Printable Family Emergency Binder"
+        },
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/dbec8e/9184309557/il_fullxfull.9184309557_d5x9.jpg",
+          "alt": "Printable Family Emergency Binder, image 2"
+        }
+      ],
+      "format": "Digital download",
+      "etsy_content_hash": "6dc5a9789c8af78812e2",
+      "etsy_title_hash": "f7e996c9ef1d68a58fbb",
+      "name": "Printable Family Emergency Binder",
+      "summary": "Put the phone numbers, care notes and records your household relies on in one binder. Print a separate pickup page for school routines or share just the pet care sheet with a sitter.",
+      "description": [
+        "Put the phone numbers, care notes and records your household relies on in one binder. Print a separate pickup page for school routines or share just the pet care sheet with a sitter. Includes a page index, call tree, meeting plan, health records, home contacts, document locations, supply inventory and check-in log. US Letter. Blank organizer only. Record your own verified plans. Store completed pages privately. No medical or legal advice.",
+        "Standard includes 19 pages to print and complete by hand.",
+        "Instant digital download. Extract the ZIP before opening. No physical item ships. For personal use only. Created with AI assistance, including the design and listing materials."
+      ],
+      "included": [],
+      "steps": [],
+      "facts": [],
+      "slug": "printable-family-emergency-binder",
+      "category": "printables"
+    },
+    {
+      "etsy_id": "4652849380",
+      "active": true,
+      "title": "Deluxe Fillable Family Emergency Binder, 33 Page Printable Household Planner PDF",
+      "url": "https://www.etsy.com/listing/4652849380/deluxe-fillable-family-emergency-binder",
+      "price": "23.99",
+      "currency": "USD",
+      "images": [
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/6ef99e/9184313137/il_fullxfull.9184313137_dgju.jpg",
+          "alt": "Deluxe Fillable Family Emergency Binder"
+        },
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/6841c6/9184313145/il_fullxfull.9184313145_tmio.jpg",
+          "alt": "Deluxe Fillable Family Emergency Binder, image 2"
+        }
+      ],
+      "format": "Digital download",
+      "etsy_content_hash": "3d69d96a0c55b76c38cc",
+      "etsy_title_hash": "abfdccd279a7cbadf0c2",
+      "name": "Deluxe Fillable Family Emergency Binder",
+      "summary": "Put the phone numbers, care notes and records your household relies on in one binder. Print a separate pickup page for school routines or share just the pet care sheet with a sitter.",
+      "description": [
+        "Put the phone numbers, care notes and records your household relies on in one binder. Print a separate pickup page for school routines or share just the pet care sheet with a sitter. Includes a page index, call tree, meeting plan, health records, home contacts, document locations, supply inventory and check-in log. US Letter. Blank organizer only. Record your own verified plans. Store completed pages privately. No medical or legal advice.",
+        "Deluxe includes 33 pages with 256 fillable fields on 32 forms. Includes the Standard topics plus 14 additional forms covering travel, accessibility, elder care, household inventory, claims, expenses and more. Use a desktop PDF form reader and save separate copies for each person.",
+        "Instant digital download. Extract the ZIP before opening. No physical item ships. For personal use only. Created with AI assistance, including the design and listing materials."
+      ],
+      "included": [],
+      "steps": [],
+      "facts": [],
+      "slug": "deluxe-fillable-family-emergency-binder",
+      "category": "printables"
+    },
+    {
+      "etsy_id": "4652856149",
+      "active": true,
+      "title": "Kids Restaurant Activity Sheets, 17 Printable Table Games with Mazes and Menu Drawing",
+      "url": "https://www.etsy.com/listing/4652856149/kids-restaurant-activity-sheets-17",
+      "price": "12.99",
+      "currency": "USD",
+      "images": [
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/8b1c0d/9184321605/il_fullxfull.9184321605_i9lc.jpg",
+          "alt": "Kids Restaurant Activity Sheets"
+        },
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/f4fb19/9136521388/il_fullxfull.9136521388_2ntv.jpg",
+          "alt": "Kids Restaurant Activity Sheets, image 2"
+        }
+      ],
+      "format": "Digital download",
+      "etsy_content_hash": "7b4f756ad87a3b0d763c",
+      "etsy_title_hash": "d41719351ac6e42e6da4",
+      "name": "Kids Restaurant Activity Sheets",
+      "summary": "Give kids a pencil and a small project while they wait. Design a menu, decode the secret special, navigate a maze, draw toppings and find ten hidden words. Includes table detectives and a doodle relay.",
+      "description": [
+        "Give kids a pencil and a small project while they wait. Design a menu, decode the secret special, navigate a maze, draw toppings and find ten hidden words. Includes table detectives and a doodle relay. Younger guests can draw with help. Word games are for readers. Black and white US Letter PDF.",
+        "Standard includes 17 activities, three answer pages and a guide. Pizza parlor, ice cream shop and breakfast club.",
+        "Print unlimited copies for one household or for guests at one restaurant location. No resale or digital redistribution. Instant digital download. Extract the ZIP before opening. No physical item ships. Created with AI assistance, including the design and listing materials."
+      ],
+      "included": [],
+      "steps": [],
+      "facts": [],
+      "slug": "kids-restaurant-activity-sheets",
+      "category": "printables"
+    },
+    {
+      "etsy_id": "4652850826",
+      "active": true,
+      "title": "Deluxe Kids Restaurant Activity Bundle, 34 Printable Games and Puzzles for Six Food Themes",
+      "url": "https://www.etsy.com/listing/4652850826/deluxe-kids-restaurant-activity-bundle",
+      "price": "20.99",
+      "currency": "USD",
+      "images": [
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/084e09/9136524816/il_fullxfull.9136524816_8dd1.jpg",
+          "alt": "Deluxe Kids Restaurant Activity Bundle"
+        },
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/81ef27/9136524828/il_fullxfull.9136524828_6ihb.jpg",
+          "alt": "Deluxe Kids Restaurant Activity Bundle, image 2"
+        }
+      ],
+      "format": "Digital download",
+      "etsy_content_hash": "0557a1b6d35bfc67765d",
+      "etsy_title_hash": "7c1dcf975219038f96fc",
+      "name": "Deluxe Kids Restaurant Activity Bundle",
+      "summary": "Give kids a pencil and a small project while they wait. Design a menu, decode the secret special, navigate a maze, draw toppings and find ten hidden words. Includes table detectives and a doodle relay.",
+      "description": [
+        "Give kids a pencil and a small project while they wait. Design a menu, decode the secret special, navigate a maze, draw toppings and find ten hidden words. Includes table detectives and a doodle relay. Younger guests can draw with help. Word games are for readers. Black and white US Letter PDF.",
+        "Deluxe includes all Standard activities plus burger stand, bakery and noodle bar themes, a taste test and conversation game. 34 activities, six key pages and a guide.",
+        "Print unlimited copies for one household or for guests at one restaurant location. No resale or digital redistribution. Instant digital download. Extract the ZIP before opening. No physical item ships. Created with AI assistance, including the design and listing materials."
+      ],
+      "included": [],
+      "steps": [],
+      "facts": [],
+      "slug": "deluxe-kids-restaurant-activity-bundle",
+      "category": "printables"
+    },
+    {
+      "etsy_id": "4652857381",
+      "active": true,
+      "title": "24 Classroom Valentine Coloring Cards, Printable Kids Friendship Exchange PDF",
+      "url": "https://www.etsy.com/listing/4652857381/24-classroom-valentine-coloring-cards",
+      "price": "4.99",
+      "currency": "USD",
+      "images": [
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/175b0a/9136532260/il_fullxfull.9136532260_n9lj.jpg",
+          "alt": "24 Classroom Valentine Coloring Cards"
+        },
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/ae0d89/9136532262/il_fullxfull.9136532262_fzx1.jpg",
+          "alt": "24 Classroom Valentine Coloring Cards, image 2"
+        }
+      ],
+      "format": "Digital download",
+      "etsy_content_hash": "eaccf2a1af3bdfda8d19",
+      "etsy_title_hash": "aac8e3f632f94e011f81",
+      "name": "24 Classroom Valentine Coloring Cards",
+      "summary": "Color a heart, star, flower or smiling sun. Cut along the straight lines and sign the From space. Each black and white US Letter page prints four cards in these four recurring themes.",
+      "description": [
+        "Color a heart, star, flower or smiling sun. Cut along the straight lines and sign the From space. Each black and white US Letter page prints four cards in these four recurring themes. No candy or special paper needed. Print at Fit and have an adult help with cutting.",
+        "Standard includes six pages with 24 different messages.",
+        "For one household or one classroom, including exchanging printed cards. No resale or digital redistribution. Instant digital download. Extract the ZIP before opening. No physical item ships. Created with AI assistance, including the design and listing materials."
+      ],
+      "included": [],
+      "steps": [],
+      "facts": [],
+      "slug": "24-classroom-valentine-coloring-cards",
+      "category": "printables"
+    },
+    {
+      "etsy_id": "4652852014",
+      "active": true,
+      "title": "Deluxe Classroom Valentine Coloring Cards, 48 Friendship Messages and Blank Versions",
+      "url": "https://www.etsy.com/listing/4652852014/deluxe-classroom-valentine-coloring",
+      "price": "7.99",
+      "currency": "USD",
+      "images": [
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/d94fbd/9184335649/il_fullxfull.9184335649_raaw.jpg",
+          "alt": "Deluxe Classroom Valentine Coloring Cards"
+        },
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/84c385/9136535562/il_fullxfull.9136535562_9znf.jpg",
+          "alt": "Deluxe Classroom Valentine Coloring Cards, image 2"
+        }
+      ],
+      "format": "Digital download",
+      "etsy_content_hash": "5e0f63af7bfb01218fb7",
+      "etsy_title_hash": "eb6764f99c26615080a8",
+      "name": "Deluxe Classroom Valentine Coloring Cards",
+      "summary": "Color a heart, star, flower or smiling sun. Cut along the straight lines and sign the From space. Each black and white US Letter page prints four cards in these four recurring themes.",
+      "description": [
+        "Color a heart, star, flower or smiling sun. Cut along the straight lines and sign the From space. Each black and white US Letter page prints four cards in these four recurring themes. No candy or special paper needed. Print at Fit and have an adult help with cutting.",
+        "Deluxe includes all 24 Standard messages plus 24 more, and a matching set with blank lines for handwritten messages. 24 pages total, with 48 prewritten and 48 write-your-own cards.",
+        "For one household or one classroom, including exchanging printed cards. No resale or digital redistribution. Instant digital download. Extract the ZIP before opening. No physical item ships. Created with AI assistance, including the design and listing materials."
+      ],
+      "included": [],
+      "steps": [],
+      "facts": [],
+      "slug": "deluxe-classroom-valentine-coloring-cards",
+      "category": "printables"
+    },
+    {
+      "etsy_id": "4652852794",
+      "active": true,
+      "title": "Debt Payoff Coloring Challenge, Printable 25 and 100 Step Balance Trackers",
+      "url": "https://www.etsy.com/listing/4652852794/debt-payoff-coloring-challenge-printable",
+      "price": "5.99",
+      "currency": "USD",
+      "images": [
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/5e741a/9136541938/il_fullxfull.9136541938_nazw.jpg",
+          "alt": "Debt Payoff Coloring Challenge"
+        },
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/0fecd7/9136541946/il_fullxfull.9136541946_mksj.jpg",
+          "alt": "Debt Payoff Coloring Challenge, image 2"
+        }
+      ],
+      "format": "Digital download",
+      "etsy_content_hash": "c7e0482072f9db67d5f8",
+      "etsy_title_hash": "bcd74917ec0bd3ab201e",
+      "name": "Debt Payoff Coloring Challenge",
+      "summary": "Pick a design, write your starting balance and color each milestone as your statement balance comes down. Choose 25 or 100 steps for every design. Includes a worked example and a guide to tracking changes when fees or interest affect your balance.",
+      "description": [
+        "Pick a design, write your starting balance and color each milestone as your statement balance comes down. Choose 25 or 100 steps for every design. Includes a worked example and a guide to tracking changes when fees or interest affect your balance. Handwritten US Letter printable PDF. No automated calculations or financial advice.",
+        "Standard has 11 pages. Four designs in two sizes each, a statement log, account overview and guide.",
+        "Instant digital download. Extract the ZIP before opening. No physical item ships. For personal use only. Created with AI assistance, including the design and listing materials."
+      ],
+      "included": [],
+      "steps": [],
+      "facts": [],
+      "slug": "debt-payoff-coloring-challenge",
+      "category": "coloring"
+    },
+    {
+      "etsy_id": "4652858977",
+      "active": true,
+      "title": "Deluxe Debt Payoff Coloring Challenge, 24 Printable Trackers and Six Record Sheets",
+      "url": "https://www.etsy.com/listing/4652858977/deluxe-debt-payoff-coloring-challenge-24",
+      "price": "9.49",
+      "currency": "USD",
+      "images": [
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/50da22/9136545336/il_fullxfull.9136545336_9thq.jpg",
+          "alt": "Deluxe Debt Payoff Coloring Challenge"
+        },
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/4a3469/9136545340/il_fullxfull.9136545340_jftd.jpg",
+          "alt": "Deluxe Debt Payoff Coloring Challenge, image 2"
+        }
+      ],
+      "format": "Digital download",
+      "etsy_content_hash": "ac5245e6aaf3bbf3970d",
+      "etsy_title_hash": "500ccc6741ef3c053a1f",
+      "name": "Deluxe Debt Payoff Coloring Challenge",
+      "summary": "Pick a design, write your starting balance and color each milestone as your statement balance comes down. Choose 25 or 100 steps for every design. Includes a worked example and a guide to tracking changes when fees or interest affect your balance.",
+      "description": [
+        "Pick a design, write your starting balance and color each milestone as your statement balance comes down. Choose 25 or 100 steps for every design. Includes a worked example and a guide to tracking changes when fees or interest affect your balance. Handwritten US Letter printable PDF. No automated calculations or financial advice.",
+        "Deluxe has 31 pages. All Standard materials plus eight more designs in both scales, a monthly review, milestone diary, payment record and annual snapshot.",
+        "Instant digital download. Extract the ZIP before opening. No physical item ships. For personal use only. Created with AI assistance, including the design and listing materials."
+      ],
+      "included": [],
+      "steps": [],
+      "facts": [],
+      "slug": "deluxe-debt-payoff-coloring-challenge",
+      "category": "coloring"
+    },
+    {
+      "etsy_id": "4652859791",
+      "active": true,
+      "title": "14 Day Scripture Coloring Book, Printable KJV Bible Devotional and Journal Pages",
+      "url": "https://www.etsy.com/listing/4652859791/14-day-scripture-coloring-book-printable",
+      "price": "7.99",
+      "currency": "USD",
+      "images": [
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/e46fdb/9184352689/il_fullxfull.9184352689_rkha.jpg",
+          "alt": "14 Day Scripture Coloring Book"
+        },
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/27df59/9184352685/il_fullxfull.9184352685_319m.jpg",
+          "alt": "14 Day Scripture Coloring Book, image 2"
+        }
+      ],
+      "format": "Digital download",
+      "etsy_content_hash": "5f2569bda7e46e81a57b",
+      "etsy_title_hash": "b2b407eb2c7a29a01e7c",
+      "name": "14 Day Scripture Coloring Book",
+      "summary": "Read a short King James Bible excerpt, color a circular pattern and write a few lines in response to the day’s question. Each page includes the reference so you can read the full passage in your own Bible.",
+      "description": [
+        "Read a short King James Bible excerpt, color a circular pattern and write a few lines in response to the day’s question. Each page includes the reference so you can read the full passage in your own Bible. Designs use repeating petals, stars, flowers and hearts. One daily design per black and white US Letter PDF page.",
+        "Standard includes 14 days with 14 questions and designs.",
+        "Instant digital download. Extract the ZIP before opening. No physical item ships. For personal use only. Created with AI assistance, including the design and listing materials."
+      ],
+      "included": [],
+      "steps": [],
+      "facts": [],
+      "slug": "14-day-scripture-coloring-book",
+      "category": "coloring"
+    },
+    {
+      "etsy_id": "4652860193",
+      "active": true,
+      "title": "Deluxe 31 Day Scripture Coloring Book, Printable KJV Devotional and Reflection Journal",
+      "url": "https://www.etsy.com/listing/4652860193/deluxe-31-day-scripture-coloring-book",
+      "price": "12.49",
+      "currency": "USD",
+      "images": [
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/168b11/9184356751/il_fullxfull.9184356751_o63a.jpg",
+          "alt": "Deluxe 31 Day Scripture Coloring Book"
+        },
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/b5c3d2/9184356753/il_fullxfull.9184356753_ls9j.jpg",
+          "alt": "Deluxe 31 Day Scripture Coloring Book, image 2"
+        }
+      ],
+      "format": "Digital download",
+      "etsy_content_hash": "0d019457f64250d62f69",
+      "etsy_title_hash": "97e114bf458c5e3060cc",
+      "name": "Deluxe 31 Day Scripture Coloring Book",
+      "summary": "Read a short King James Bible excerpt, color a circular pattern and write a few lines in response to the day’s question. Each page includes the reference so you can read the full passage in your own Bible.",
+      "description": [
+        "Read a short King James Bible excerpt, color a circular pattern and write a few lines in response to the day’s question. Each page includes the reference so you can read the full passage in your own Bible. Designs use repeating petals, stars, flowers and hearts. One daily design per black and white US Letter PDF page.",
+        "Deluxe includes the same first 14 days plus 17 additional days of Scripture, coloring and reflection. 31 pages in total.",
+        "Instant digital download. Extract the ZIP before opening. No physical item ships. For personal use only. Created with AI assistance, including the design and listing materials."
+      ],
+      "included": [],
+      "steps": [],
+      "facts": [],
+      "slug": "deluxe-31-day-scripture-coloring-book",
+      "category": "coloring"
+    },
+    {
+      "etsy_id": "4652861075",
+      "active": true,
+      "title": "Kids Road Trip Survival Kit, Printable Car Bingo, Travel Journal and Games, 21 Pages",
+      "url": "https://www.etsy.com/listing/4652861075/kids-road-trip-survival-kit-printable",
+      "price": "9.99",
+      "currency": "USD",
+      "images": [
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/7fb93d/9136565066/il_fullxfull.9136565066_r5ww.jpg",
+          "alt": "Kids Road Trip Survival Kit"
+        },
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/244cb3/9184365353/il_fullxfull.9184365353_c6g9.jpg",
+          "alt": "Kids Road Trip Survival Kit, image 2"
+        }
+      ],
+      "format": "Digital download",
+      "etsy_content_hash": "753f2b239a4f427f1a0c",
+      "etsy_title_hash": "5ac7ff0f0e9a113efcc2",
+      "name": "Kids Road Trip Survival Kit",
+      "summary": "Hand each passenger a different window bingo board. Spot all 50 US states on license plates over time, race to find car colors and collect the alphabet on signs.",
+      "description": [
+        "Hand each passenger a different window bingo board. Spot all 50 US states on license plates over time, race to find car colors and collect the alphabet on signs. Each themed stop adds a word search, a maze and a postcard drawing prompt. Includes a journal page to reprint for each stop and puzzle answer keys. Black and white US Letter PDF. Readers can play on their own, younger kids can team up with another passenger.",
+        "Standard has 21 pages with four bingo boards and highway, forest and lakeside themes.",
+        "Instant digital download. Extract the ZIP before opening. No physical item ships. For personal use only. Created with AI assistance, including the design and listing materials."
+      ],
+      "included": [],
+      "steps": [],
+      "facts": [],
+      "slug": "kids-road-trip-survival-kit",
+      "category": "printables"
+    },
+    {
+      "etsy_id": "4652855704",
+      "active": true,
+      "title": "Deluxe Kids Road Trip Survival Kit, Eight Car Bingo Boards and Travel Games, 45 Pages",
+      "url": "https://www.etsy.com/listing/4652855704/deluxe-kids-road-trip-survival-kit-eight",
+      "price": "15.99",
+      "currency": "USD",
+      "images": [
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/94f952/9184369223/il_fullxfull.9184369223_qy9y.jpg",
+          "alt": "Deluxe Kids Road Trip Survival Kit"
+        },
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/497ea7/9184369227/il_fullxfull.9184369227_b91k.jpg",
+          "alt": "Deluxe Kids Road Trip Survival Kit, image 2"
+        }
+      ],
+      "format": "Digital download",
+      "etsy_content_hash": "5479f5bb5c49f6c25d10",
+      "etsy_title_hash": "32a07a9f452daef3848d",
+      "name": "Deluxe Kids Road Trip Survival Kit",
+      "summary": "Hand each passenger a different window bingo board. Spot all 50 US states on license plates over time, race to find car colors and collect the alphabet on signs.",
+      "description": [
+        "Hand each passenger a different window bingo board. Spot all 50 US states on license plates over time, race to find car colors and collect the alphabet on signs. Each themed stop adds a word search, a maze and a postcard drawing prompt. Includes a journal page to reprint for each stop and puzzle answer keys. Black and white US Letter PDF. Readers can play on their own, younger kids can team up with another passenger.",
+        "Deluxe has 45 pages including the Standard activities. Eight boards total and six themes including big city, mountain and desert. Adds storytelling, passenger interviews, choices, memory drawing, packing, route planning, souvenir budgeting and trip awards.",
+        "Instant digital download. Extract the ZIP before opening. No physical item ships. For personal use only. Created with AI assistance, including the design and listing materials."
+      ],
+      "included": [],
+      "steps": [],
+      "facts": [],
+      "slug": "deluxe-kids-road-trip-survival-kit",
+      "category": "printables"
     }
   ]
 }

@@ -6,7 +6,8 @@ Usage (from the repository root):
   python3 tools/shop.py --upsert new.json  # add/update products, then rebuild
   python3 tools/shop.py --check            # validate data and links; write nothing
 
-Hourly sync: read every page of https://www.etsy.com/shop/MinStylePub and open
+Hourly sync: run python3 tools/etsy_sync.py (see its header). Alternatively,
+read every page of https://www.etsy.com/shop/MinStylePub and open
 each active listing. Add one entry per Etsy listing to "products" in
 tools/shop_data.json (copy the existing entry), or put new/changed entries in a
 JSON list and run --upsert. Entries are matched by etsy_id; --upsert replaces
@@ -196,36 +197,49 @@ def webp_size(path):
 
 
 def download_images(data):
-    for p in active(data):
-        for i, image in enumerate(p["images"]):
-            path = image_paths(p, i)
-            target = ROOT / path.lstrip("/")
-            preview = target.with_suffix(".jpg")
-            if target.exists() and (i != 0 or preview.exists()):
-                webp_size(target)
-                continue
-            from PIL import Image, ImageOps
-            req = urllib.request.Request(image["source"], headers={"User-Agent": "Mozilla/5.0"})
-            with urllib.request.urlopen(req, timeout=30) as response:
-                raw = response.read(25 * 1024 * 1024 + 1)
-            if len(raw) > 25 * 1024 * 1024:
-                raise ValueError("Image too large: " + image["source"])
-            im = ImageOps.exif_transpose(Image.open(io.BytesIO(raw)))
-            im.thumbnail((1400, 1400))
-            if im.mode not in ("RGB", "RGBA"):
-                im = im.convert("RGBA" if "transparency" in im.info else "RGB")
+    from concurrent.futures import ThreadPoolExecutor
+
+    def download(task):
+        p, i, image = task
+        path = image_paths(p, i)
+        target = ROOT / path.lstrip("/")
+        preview = target.with_suffix(".jpg")
+        if target.exists() and (i != 0 or preview.exists()):
+            webp_size(target)
+            return
+        from PIL import Image, ImageOps
+        req = urllib.request.Request(image["source"], headers={"User-Agent": "Mozilla/5.0"})
+        for attempt in range(3):
+            try:
+                with urllib.request.urlopen(req, timeout=30) as response:
+                    raw = response.read(25 * 1024 * 1024 + 1)
+                break
+            except OSError:
+                if attempt == 2:
+                    raise
+        if len(raw) > 25 * 1024 * 1024:
+            raise ValueError("Image too large: " + image["source"])
+        im = ImageOps.exif_transpose(Image.open(io.BytesIO(raw)))
+        im.thumbnail((1200, 1200))
+        if im.mode not in ("RGB", "RGBA"):
+            im = im.convert("RGBA" if "transparency" in im.info else "RGB")
+        out = io.BytesIO()
+        im.save(out, "WEBP", quality=80, method=4)
+        write(target, out.getvalue())
+        if i == 0:
+            bg = Image.new("RGB", im.size, "white")
+            if im.mode == "RGBA":
+                bg.paste(im, mask=im.getchannel("A"))
+            else:
+                bg.paste(im)
+            bg.thumbnail((1000, 1000))
             out = io.BytesIO()
-            im.save(out, "WEBP", quality=84, method=6)
-            write(target, out.getvalue())
-            if i == 0:
-                bg = Image.new("RGB", im.size, "white")
-                if im.mode == "RGBA":
-                    bg.paste(im, mask=im.getchannel("A"))
-                else:
-                    bg.paste(im)
-                out = io.BytesIO()
-                bg.save(out, "JPEG", quality=85, optimize=True)
-                write(preview, out.getvalue())
+            bg.save(out, "JPEG", quality=78, optimize=True)
+            write(preview, out.getvalue())
+
+    tasks = [(p, i, image) for p in active(data) for i, image in enumerate(p["images"])]
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        list(pool.map(download, tasks))
 
 
 def img(p, i=0, priority=False):
