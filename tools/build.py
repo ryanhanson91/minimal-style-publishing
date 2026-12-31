@@ -49,7 +49,7 @@ def html_pages():
         if rel_dir == "blog" or rel_dir.startswith("blog" + os.sep):
             continue
         for name in filenames:
-            if name.endswith(".html"):
+            if name.endswith(".html") and name != "date.html":
                 pages.append(os.path.join(dirpath, name))
     return pages
 
@@ -134,7 +134,25 @@ def apply_site_footer(html):
         count=1,
         flags=re.S,
     )
+    html = ensure_ecosystem_nav(html)
     return ensure_adsly_slot(html)
+
+
+def ensure_ecosystem_nav(html):
+    slot = bloglib.ecosystem_nav_html()
+    pattern = re.compile(
+        re.escape(bloglib.ECO_START) + r".*?" + re.escape(bloglib.ECO_END),
+        re.S,
+    )
+    if pattern.search(html):
+        return pattern.sub(slot, html, count=1)
+    needle = "</nav>\n<!-- adslyBadgeHtml:start -->"
+    if needle in html:
+        return html.replace(needle, "</nav>\n" + slot + "\n<!-- adslyBadgeHtml:start -->", 1)
+    needle = "</nav>\n</div></footer>"
+    if needle in html:
+        return html.replace(needle, "</nav>\n" + slot + "\n</div></footer>", 1)
+    return html
 
 
 def ensure_adsly_slot(html):
@@ -184,7 +202,7 @@ def sitemap(posts):
     if os.path.exists(current):
         text = open(current, encoding="utf-8").read()
         urls = re.findall(r"<loc>(.*?)</loc>", text)
-    for extra in ["/advertise/", "/cozy-cat-picks/", "/blog/"] + [p["path"] for p in posts]:
+    for extra in ["/advertise/", "/cozy-cat-picks/", "/date", "/blog/"] + [p["path"] for p in posts]:
         loc = SITE + extra
         if loc not in urls:
             urls.append(loc)

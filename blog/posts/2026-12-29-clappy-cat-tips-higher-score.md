@@ -7,8 +7,8 @@ description: "Clappy Cat tips for a higher iPhone score: time each clap, recover
 tldr: "Get a higher Clappy Cat score by keeping the run alive long enough to clap more bugs: time the clap at the top of the jump, tap again on the way down if you miss, and jump ground hazards so the cat does not trip. Hearts keep the run going, and stars come from the level goal, such as 50, 100 and 150 in one Home Turf run. Pick a cat whose power helps that run, then take the same timing into Classic mode."
 games:
   - clappy-cat
-image: /assets/apps/clappy-cat/15-results.webp
-image_alt: "A Clappy Cat results screen showing a run score of 27 and a best of 116"
+image: /assets/apps/clappy-cat/20-garden-sunny.webp
+image_alt: "Clappy Cat gameplay in a sunny garden"
 cat_picks: yes
 faq:
   - q: "How do I get a higher score in Clappy Cat?"
@@ -94,7 +94,7 @@ Keep one eye on the ground line. If something is sitting in the cat's path, the 
 
 The App Store listing says there are 177 bugs, each with its own habit, and almost every level brings a new one. The [game page](/apps/clappy-cat/) names three of those habits: bees hover, fireflies go dark between blinks, and the grasshopper waits, then leaps.
 
-The level card is the free briefing. Version 1.2.1 of the listing says each level now shows its goal as it starts. Read the new bug, read the goal, then tap Play.
+The level card is the free briefing. Each level shows its goal as it starts. Read the new bug, read the goal, then tap Play.
 
 A few cards already on the game page show how different those habits are:
 
@@ -110,7 +110,7 @@ Classic mode stretches that lesson. The listing says a new bug joins at every st
 
 The how-to-play screen is clear about lives: a bug that gets past costs a heart. No hearts: game over. The [game page](/apps/clappy-cat/) says every bug that gets past costs one of three lives. Some cats change that count. Calico has 4 lives. Lucky Cat has 9.
 
-Hearts are what keep a run going. The results screenshot on the game page shows a run score of 27 and Best 116 under it. Beat Best by staying alive long enough for the run score to climb past that number.
+Hearts are what keep a run going. Beat your best by staying alive long enough for the run score to climb.
 
 Protect hearts in this order:
 
@@ -119,7 +119,7 @@ Protect hearts in this order:
 3. Jump ground hazards so a trip does not gift the next bug a free pass.
 4. If a cat with extra lives is available, use those extra hearts on a level whose bugs keep slipping by.
 
-The results screenshot also shows a Shield next run button. Russian Blue's cats-screen power is a 6-second shield. The run score is still the number on the results card.
+Russian Blue's cats-screen power is a 6-second shield. The run score is still the number on the results card.
 
 ## Chase the star goal, then the next level
 
@@ -127,7 +127,7 @@ Stars are how Story mode opens. The how-to-play screen says stars open new level
 
 That is a score target you can see. On Home Turf, stay alive past 50 for the first star, then 100, then 150.
 
-Later screenshots on the game page show a different goal line, such as 27 / 250, 15 / 250 and 11 / 250. Do not assume every level uses the Home Turf 50 / 100 / 150 numbers. Read the goal the level shows as it starts, and read the map board for how many stars the next area needs. The listing's 1.2.1 notes say those map boards show exactly how many stars you need to unlock each area.
+Do not assume every level uses the Home Turf 50 / 100 / 150 numbers. Read the goal the level shows as it starts, and read the map board for how many stars the next area needs.
 
 Story mode also has five difficulties from Easy to IMPOSSIBLE. Use Easy while a new bug habit is still unread. Move up when the clap timing feels calm. A harder board is a worse place to learn a rising crab.
 

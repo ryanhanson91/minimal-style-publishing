@@ -102,4 +102,4 @@ Minimal Style Publishing does not collect personal data from Phi Bloom. Details 
 
 ## Where to get Phi Bloom
 
-Phi Bloom is live on the App Store for iPhone: [download Phi Bloom](https://apps.apple.com/app/id6847935787). An Android version is coming soon. The other live game from the studio is [Nappy Cat](/apps/nappy-cat/). For a catalog view, see [cozy and minimalist iPhone games from Minimal Style Publishing](/blog/cozy-minimalist-iphone-games/).
+Phi Bloom is live on the App Store for iPhone: [download Phi Bloom](https://apps.apple.com/app/id6847935787). An Android version is coming soon. For a catalog view, see [cozy and minimalist iPhone games from Minimal Style Publishing](/blog/cozy-minimalist-iphone-games/).

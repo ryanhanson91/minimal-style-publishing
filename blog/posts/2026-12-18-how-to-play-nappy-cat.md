@@ -2,13 +2,13 @@
 title: "How to play Nappy Cat, the cozy cat sudoku puzzle for iPhone"
 slug: how-to-play-nappy-cat
 date: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-31
 description: "Nappy Cat is a cozy cat sudoku puzzle for iPhone from Minimal Style Publishing: one sleepy cat in every row, column and cushion, and no two cats touching."
 tldr: "Nappy Cat is a cozy cat sudoku puzzle for iPhone from Minimal Style Publishing. Put one sleepy cat in every row, column and colored cushion, and keep cats from touching, even at the corners. Every puzzle has exactly one answer. It is live on the App Store."
 games:
   - nappy-cat
 image: /assets/apps/nappy-cat/01-home.webp
-image_alt: "The Nappy Cat home screen, with a cat asleep on a pink cushion"
+image_alt: "The Nappy Cat home screen"
 cat_picks: yes
 faq:
   - q: "What is Nappy Cat?"
@@ -23,7 +23,7 @@ faq:
     a: "Read the [privacy policy](/apps/nappy-cat/privacy/), [terms of use](/apps/nappy-cat/terms/) and [support page](/apps/nappy-cat/support/). Questions can go to [support@minimalstylepublishing.com](mailto:support@minimalstylepublishing.com)."
 ---
 
-Nappy Cat is one of the two Minimal Style Publishing games live on the App Store. This guide uses only the [Nappy Cat page](/apps/nappy-cat/), its [support page](/apps/nappy-cat/support/) and its [privacy policy](/apps/nappy-cat/privacy/).
+Nappy Cat is live on the App Store. This guide uses only the [Nappy Cat page](/apps/nappy-cat/), its [support page](/apps/nappy-cat/support/) and its [privacy policy](/apps/nappy-cat/privacy/).
 
 ## Direct answer
 
@@ -73,4 +73,4 @@ Progress, treats, cats and outfits are saved only on the iPhone. The studio does
 
 ## Where to play, and where to get help
 
-Nappy Cat is live on the App Store: [download Nappy Cat](https://apps.apple.com/app/id6847937350). Read the [game page](/apps/nappy-cat/), [support](/apps/nappy-cat/support/), [privacy](/apps/nappy-cat/privacy/) and [terms](/apps/nappy-cat/terms/). The other live game from the studio is [Phi Bloom](/apps/phi-bloom/). For the full catalog, see [cozy and minimalist iPhone games from Minimal Style Publishing](/blog/cozy-minimalist-iphone-games/).
+Nappy Cat is live on the App Store: [download Nappy Cat](https://apps.apple.com/app/id6847937350). Read the [game page](/apps/nappy-cat/), [support](/apps/nappy-cat/support/), [privacy](/apps/nappy-cat/privacy/) and [terms](/apps/nappy-cat/terms/). For the full catalog, see [cozy and minimalist iPhone games from Minimal Style Publishing](/blog/cozy-minimalist-iphone-games/).
