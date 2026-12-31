@@ -51,7 +51,7 @@ def html_pages():
         if rel_dir == os.path.join("books", "sewing-haven", "catalog"):
             continue
         for name in filenames:
-            if name.endswith(".html") and name != "date.html":
+            if name.endswith(".html") and name != "date.html" and os.path.join(rel_dir, name) != os.path.join("quilts", "index.html"):
                 pages.append(os.path.join(dirpath, name))
     return pages
 
@@ -204,7 +204,7 @@ def sitemap(posts):
     if os.path.exists(current):
         text = open(current, encoding="utf-8").read()
         urls = re.findall(r"<loc>(.*?)</loc>", text)
-    for extra in ["/advertise/", "/cozy-cat-picks/", "/date", "/blog/"] + [p["path"] for p in posts]:
+    for extra in ["/advertise/", "/cozy-cat-picks/", "/date", "/quilts/", "/blog/"] + [p["path"] for p in posts]:
         loc = SITE + extra
         if loc not in urls:
             urls.append(loc)

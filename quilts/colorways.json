@@ -1,0 +1,3170 @@
+[
+ {
+  "quilt": 1,
+  "name": "North Star",
+  "study": "A",
+  "palette": "Festival light",
+  "swatches": [
+   {
+    "name": "Cream",
+    "hex": "#FFF0D2"
+   },
+   {
+    "name": "Peach",
+    "hex": "#F9AB87"
+   },
+   {
+    "name": "Gold",
+    "hex": "#E6A321"
+   },
+   {
+    "name": "Red",
+    "hex": "#B8243D"
+   },
+   {
+    "name": "Teal",
+    "hex": "#126463"
+   },
+   {
+    "name": "Navy",
+    "hex": "#11283F"
+   }
+  ],
+  "file": "img/quilt-01-A-festival-light.svg"
+ },
+ {
+  "quilt": 1,
+  "name": "North Star",
+  "study": "B",
+  "palette": "Sea glass night",
+  "swatches": [
+   {
+    "name": "Ink",
+    "hex": "#123F4D"
+   },
+   {
+    "name": "Berry",
+    "hex": "#BD4051"
+   },
+   {
+    "name": "Mint",
+    "hex": "#CBE4DD"
+   },
+   {
+    "name": "Seafoam",
+    "hex": "#79C5B5"
+   },
+   {
+    "name": "Coral",
+    "hex": "#E67958"
+   },
+   {
+    "name": "Ivory",
+    "hex": "#FFF6EB"
+   }
+  ],
+  "file": "img/quilt-01-B-sea-glass-night.svg"
+ },
+ {
+  "quilt": 2,
+  "name": "Winterberry",
+  "study": "A",
+  "palette": "Clay light",
+  "swatches": [
+   {
+    "name": "Cream",
+    "hex": "#FFF3DA"
+   },
+   {
+    "name": "Sand",
+    "hex": "#EBC188"
+   },
+   {
+    "name": "Amber",
+    "hex": "#CC8042"
+   },
+   {
+    "name": "Rust",
+    "hex": "#9E3F29"
+   },
+   {
+    "name": "Cocoa",
+    "hex": "#6B4136"
+   },
+   {
+    "name": "Coffee",
+    "hex": "#342728"
+   }
+  ],
+  "file": "img/quilt-02-A-clay-light.svg"
+ },
+ {
+  "quilt": 2,
+  "name": "Winterberry",
+  "study": "B",
+  "palette": "Glacier night",
+  "swatches": [
+   {
+    "name": "Ink",
+    "hex": "#19263E"
+   },
+   {
+    "name": "Slate",
+    "hex": "#305262"
+   },
+   {
+    "name": "Ice",
+    "hex": "#B6E2EC"
+   },
+   {
+    "name": "Sky",
+    "hex": "#8DBAD2"
+   },
+   {
+    "name": "Ocean",
+    "hex": "#497C93"
+   },
+   {
+    "name": "Snow",
+    "hex": "#EFF7F6"
+   }
+  ],
+  "file": "img/quilt-02-B-glacier-night.svg"
+ },
+ {
+  "quilt": 3,
+  "name": "Eight Bells",
+  "study": "A",
+  "palette": "Olive light",
+  "swatches": [
+   {
+    "name": "Cream",
+    "hex": "#F8EAD6"
+   },
+   {
+    "name": "Sand",
+    "hex": "#ECC691"
+   },
+   {
+    "name": "Sage",
+    "hex": "#ABBA6E"
+   },
+   {
+    "name": "Olive",
+    "hex": "#7E8B45"
+   },
+   {
+    "name": "Moss",
+    "hex": "#446258"
+   },
+   {
+    "name": "Pine",
+    "hex": "#263638"
+   }
+  ],
+  "file": "img/quilt-03-A-olive-light.svg"
+ },
+ {
+  "quilt": 3,
+  "name": "Eight Bells",
+  "study": "B",
+  "palette": "Estuary night",
+  "swatches": [
+   {
+    "name": "Ink",
+    "hex": "#1D3447"
+   },
+   {
+    "name": "Teal",
+    "hex": "#276263"
+   },
+   {
+    "name": "Sand",
+    "hex": "#E4D2A2"
+   },
+   {
+    "name": "Mist",
+    "hex": "#95BEC0"
+   },
+   {
+    "name": "Slate",
+    "hex": "#558691"
+   },
+   {
+    "name": "Cream",
+    "hex": "#FFF6D7"
+   }
+  ],
+  "file": "img/quilt-03-B-estuary-night.svg"
+ },
+ {
+  "quilt": 4,
+  "name": "Prairie Sky",
+  "study": "A",
+  "palette": "Paprika light",
+  "swatches": [
+   {
+    "name": "Cream",
+    "hex": "#FEF1D8"
+   },
+   {
+    "name": "Blush",
+    "hex": "#F8C2C3"
+   },
+   {
+    "name": "Salmon",
+    "hex": "#E88F80"
+   },
+   {
+    "name": "Brick",
+    "hex": "#B54E3D"
+   },
+   {
+    "name": "Plum",
+    "hex": "#6D3449"
+   },
+   {
+    "name": "Ink",
+    "hex": "#33243C"
+   }
+  ],
+  "file": "img/quilt-04-A-paprika-light.svg"
+ },
+ {
+  "quilt": 4,
+  "name": "Prairie Sky",
+  "study": "B",
+  "palette": "Meadow night",
+  "swatches": [
+   {
+    "name": "Pine",
+    "hex": "#173F38"
+   },
+   {
+    "name": "Amber",
+    "hex": "#D68542"
+   },
+   {
+    "name": "Lime",
+    "hex": "#CEDB87"
+   },
+   {
+    "name": "Mint",
+    "hex": "#78B496"
+   },
+   {
+    "name": "Teal",
+    "hex": "#41726B"
+   },
+   {
+    "name": "Ivory",
+    "hex": "#F9F5DA"
+   }
+  ],
+  "file": "img/quilt-04-B-meadow-night.svg"
+ },
+ {
+  "quilt": 5,
+  "name": "Harvest Moon",
+  "study": "A",
+  "palette": "Iris light",
+  "swatches": [
+   {
+    "name": "Blush",
+    "hex": "#FFF4FA"
+   },
+   {
+    "name": "Lilac",
+    "hex": "#E6B7E3"
+   },
+   {
+    "name": "Orchid",
+    "hex": "#BA81B8"
+   },
+   {
+    "name": "Grape",
+    "hex": "#905695"
+   },
+   {
+    "name": "Plum",
+    "hex": "#613C71"
+   },
+   {
+    "name": "Ink",
+    "hex": "#30253F"
+   }
+  ],
+  "file": "img/quilt-05-A-iris-light.svg"
+ },
+ {
+  "quilt": 5,
+  "name": "Harvest Moon",
+  "study": "B",
+  "palette": "Citrus night",
+  "swatches": [
+   {
+    "name": "Wine",
+    "hex": "#702749"
+   },
+   {
+    "name": "Red",
+    "hex": "#C73F39"
+   },
+   {
+    "name": "Gold",
+    "hex": "#F6D25D"
+   },
+   {
+    "name": "Amber",
+    "hex": "#F39C31"
+   },
+   {
+    "name": "Orange",
+    "hex": "#E56F37"
+   },
+   {
+    "name": "Lemon",
+    "hex": "#FFF9C8"
+   }
+  ],
+  "file": "img/quilt-05-B-citrus-night.svg"
+ },
+ {
+  "quilt": 6,
+  "name": "Starry Harbor",
+  "study": "A",
+  "palette": "Heather light",
+  "swatches": [
+   {
+    "name": "Ivory",
+    "hex": "#FBF1E4"
+   },
+   {
+    "name": "Lilac",
+    "hex": "#D8C6D9"
+   },
+   {
+    "name": "Iris",
+    "hex": "#9C9AC8"
+   },
+   {
+    "name": "Blue",
+    "hex": "#57669C"
+   },
+   {
+    "name": "Plum",
+    "hex": "#85496C"
+   },
+   {
+    "name": "Ink",
+    "hex": "#282341"
+   }
+  ],
+  "file": "img/quilt-06-A-heather-light.svg"
+ },
+ {
+  "quilt": 6,
+  "name": "Starry Harbor",
+  "study": "B",
+  "palette": "Honey night",
+  "swatches": [
+   {
+    "name": "Ink",
+    "hex": "#402F41"
+   },
+   {
+    "name": "Plum",
+    "hex": "#774450"
+   },
+   {
+    "name": "Gold",
+    "hex": "#E9C962"
+   },
+   {
+    "name": "Ochre",
+    "hex": "#D19C2B"
+   },
+   {
+    "name": "Bronze",
+    "hex": "#9C6738"
+   },
+   {
+    "name": "Cream",
+    "hex": "#FAF1C7"
+   }
+  ],
+  "file": "img/quilt-06-B-honey-night.svg"
+ },
+ {
+  "quilt": 7,
+  "name": "Pinwheel Parade",
+  "study": "A",
+  "palette": "Graphite light",
+  "swatches": [
+   {
+    "name": "Ivory",
+    "hex": "#FFF9EF"
+   },
+   {
+    "name": "Linen",
+    "hex": "#E4DECF"
+   },
+   {
+    "name": "Gray",
+    "hex": "#BAB4AA"
+   },
+   {
+    "name": "Taupe",
+    "hex": "#94897D"
+   },
+   {
+    "name": "Bark",
+    "hex": "#614C4B"
+   },
+   {
+    "name": "Ink",
+    "hex": "#282832"
+   }
+  ],
+  "file": "img/quilt-07-A-graphite-light.svg"
+ },
+ {
+  "quilt": 7,
+  "name": "Pinwheel Parade",
+  "study": "B",
+  "palette": "Cinnamon night",
+  "swatches": [
+   {
+    "name": "Bark",
+    "hex": "#39252A"
+   },
+   {
+    "name": "Cocoa",
+    "hex": "#765440"
+   },
+   {
+    "name": "Sand",
+    "hex": "#E6C9AE"
+   },
+   {
+    "name": "Apricot",
+    "hex": "#E19D66"
+   },
+   {
+    "name": "Russet",
+    "hex": "#BC704A"
+   },
+   {
+    "name": "Ivory",
+    "hex": "#FFF3E9"
+   }
+  ],
+  "file": "img/quilt-07-B-cinnamon-night.svg"
+ },
+ {
+  "quilt": 8,
+  "name": "Windmill Hill",
+  "study": "A",
+  "palette": "Sea glass light",
+  "swatches": [
+   {
+    "name": "Ivory",
+    "hex": "#FFF6EB"
+   },
+   {
+    "name": "Mint",
+    "hex": "#CBE4DD"
+   },
+   {
+    "name": "Seafoam",
+    "hex": "#79C5B5"
+   },
+   {
+    "name": "Coral",
+    "hex": "#E67958"
+   },
+   {
+    "name": "Berry",
+    "hex": "#BD4051"
+   },
+   {
+    "name": "Ink",
+    "hex": "#123F4D"
+   }
+  ],
+  "file": "img/quilt-08-A-sea-glass-light.svg"
+ },
+ {
+  "quilt": 8,
+  "name": "Windmill Hill",
+  "study": "B",
+  "palette": "Cranberry night",
+  "swatches": [
+   {
+    "name": "Bark",
+    "hex": "#35282D"
+   },
+   {
+    "name": "Wine",
+    "hex": "#702831"
+   },
+   {
+    "name": "Peach",
+    "hex": "#EEB08C"
+   },
+   {
+    "name": "Rust",
+    "hex": "#B55B41"
+   },
+   {
+    "name": "Red",
+    "hex": "#A53242"
+   },
+   {
+    "name": "Cream",
+    "hex": "#F8F1DF"
+   }
+  ],
+  "file": "img/quilt-08-B-cranberry-night.svg"
+ },
+ {
+  "quilt": 9,
+  "name": "Kite Strings",
+  "study": "A",
+  "palette": "Glacier light",
+  "swatches": [
+   {
+    "name": "Snow",
+    "hex": "#EFF7F6"
+   },
+   {
+    "name": "Ice",
+    "hex": "#B6E2EC"
+   },
+   {
+    "name": "Sky",
+    "hex": "#8DBAD2"
+   },
+   {
+    "name": "Ocean",
+    "hex": "#497C93"
+   },
+   {
+    "name": "Slate",
+    "hex": "#305262"
+   },
+   {
+    "name": "Ink",
+    "hex": "#19263E"
+   }
+  ],
+  "file": "img/quilt-09-A-glacier-light.svg"
+ },
+ {
+  "quilt": 9,
+  "name": "Kite Strings",
+  "study": "B",
+  "palette": "Rose jam night",
+  "swatches": [
+   {
+    "name": "Wine",
+    "hex": "#432440"
+   },
+   {
+    "name": "Berry",
+    "hex": "#7A3155"
+   },
+   {
+    "name": "Pink",
+    "hex": "#F9B2BE"
+   },
+   {
+    "name": "Coral",
+    "hex": "#E46878"
+   },
+   {
+    "name": "Rose",
+    "hex": "#BB3162"
+   },
+   {
+    "name": "Blush",
+    "hex": "#FFF0EB"
+   }
+  ],
+  "file": "img/quilt-09-B-rose-jam-night.svg"
+ },
+ {
+  "quilt": 10,
+  "name": "Crosswinds",
+  "study": "A",
+  "palette": "Estuary light",
+  "swatches": [
+   {
+    "name": "Cream",
+    "hex": "#FFF6D7"
+   },
+   {
+    "name": "Sand",
+    "hex": "#E4D2A2"
+   },
+   {
+    "name": "Mist",
+    "hex": "#95BEC0"
+   },
+   {
+    "name": "Slate",
+    "hex": "#558691"
+   },
+   {
+    "name": "Teal",
+    "hex": "#276263"
+   },
+   {
+    "name": "Ink",
+    "hex": "#1D3447"
+   }
+  ],
+  "file": "img/quilt-10-A-estuary-light.svg"
+ },
+ {
+  "quilt": 10,
+  "name": "Crosswinds",
+  "study": "B",
+  "palette": "Indigo night",
+  "swatches": [
+   {
+    "name": "Navy",
+    "hex": "#112F4C"
+   },
+   {
+    "name": "Denim",
+    "hex": "#394C79"
+   },
+   {
+    "name": "Mist",
+    "hex": "#C9D7E6"
+   },
+   {
+    "name": "Sky",
+    "hex": "#82A7D2"
+   },
+   {
+    "name": "Indigo",
+    "hex": "#5365A0"
+   },
+   {
+    "name": "Ivory",
+    "hex": "#F4EFE5"
+   }
+  ],
+  "file": "img/quilt-10-B-indigo-night.svg"
+ },
+ {
+  "quilt": 11,
+  "name": "Paper Boats",
+  "study": "A",
+  "palette": "Meadow light",
+  "swatches": [
+   {
+    "name": "Ivory",
+    "hex": "#F9F5DA"
+   },
+   {
+    "name": "Lime",
+    "hex": "#CEDB87"
+   },
+   {
+    "name": "Mint",
+    "hex": "#78B496"
+   },
+   {
+    "name": "Teal",
+    "hex": "#41726B"
+   },
+   {
+    "name": "Amber",
+    "hex": "#D68542"
+   },
+   {
+    "name": "Pine",
+    "hex": "#173F38"
+   }
+  ],
+  "file": "img/quilt-11-A-meadow-light.svg"
+ },
+ {
+  "quilt": 11,
+  "name": "Paper Boats",
+  "study": "B",
+  "palette": "Carnival night",
+  "swatches": [
+   {
+    "name": "Navy",
+    "hex": "#233959"
+   },
+   {
+    "name": "Rose",
+    "hex": "#C54863"
+   },
+   {
+    "name": "Lime",
+    "hex": "#C3DC94"
+   },
+   {
+    "name": "Aqua",
+    "hex": "#5FC1C1"
+   },
+   {
+    "name": "Blue",
+    "hex": "#37759C"
+   },
+   {
+    "name": "Cream",
+    "hex": "#FFF5DE"
+   }
+  ],
+  "file": "img/quilt-11-B-carnival-night.svg"
+ },
+ {
+  "quilt": 12,
+  "name": "Turning Tide",
+  "study": "A",
+  "palette": "Citrus light",
+  "swatches": [
+   {
+    "name": "Lemon",
+    "hex": "#FFF9C8"
+   },
+   {
+    "name": "Gold",
+    "hex": "#F6D25D"
+   },
+   {
+    "name": "Amber",
+    "hex": "#F39C31"
+   },
+   {
+    "name": "Orange",
+    "hex": "#E56F37"
+   },
+   {
+    "name": "Red",
+    "hex": "#C73F39"
+   },
+   {
+    "name": "Wine",
+    "hex": "#702749"
+   }
+  ],
+  "file": "img/quilt-12-A-citrus-light.svg"
+ },
+ {
+  "quilt": 12,
+  "name": "Turning Tide",
+  "study": "B",
+  "palette": "Fern night",
+  "swatches": [
+   {
+    "name": "Pine",
+    "hex": "#21363A"
+   },
+   {
+    "name": "Moss",
+    "hex": "#365A53"
+   },
+   {
+    "name": "Sage",
+    "hex": "#D9DFB5"
+   },
+   {
+    "name": "Olive",
+    "hex": "#AEBC87"
+   },
+   {
+    "name": "Mint",
+    "hex": "#699279"
+   },
+   {
+    "name": "Ivory",
+    "hex": "#F8F3DA"
+   }
+  ],
+  "file": "img/quilt-12-B-fern-night.svg"
+ },
+ {
+  "quilt": 13,
+  "name": "Timber Frame",
+  "study": "A",
+  "palette": "Honey light",
+  "swatches": [
+   {
+    "name": "Cream",
+    "hex": "#FAF1C7"
+   },
+   {
+    "name": "Gold",
+    "hex": "#E9C962"
+   },
+   {
+    "name": "Ochre",
+    "hex": "#D19C2B"
+   },
+   {
+    "name": "Bronze",
+    "hex": "#9C6738"
+   },
+   {
+    "name": "Plum",
+    "hex": "#774450"
+   },
+   {
+    "name": "Ink",
+    "hex": "#402F41"
+   }
+  ],
+  "file": "img/quilt-13-A-honey-light.svg"
+ },
+ {
+  "quilt": 13,
+  "name": "Timber Frame",
+  "study": "B",
+  "palette": "Rain night",
+  "swatches": [
+   {
+    "name": "Navy",
+    "hex": "#1B2C45"
+   },
+   {
+    "name": "Slate",
+    "hex": "#425370"
+   },
+   {
+    "name": "Mist",
+    "hex": "#D3DED4"
+   },
+   {
+    "name": "Mint",
+    "hex": "#83B1A7"
+   },
+   {
+    "name": "Teal",
+    "hex": "#537B7B"
+   },
+   {
+    "name": "Ivory",
+    "hex": "#FFFAF0"
+   }
+  ],
+  "file": "img/quilt-13-B-rain-night.svg"
+ },
+ {
+  "quilt": 14,
+  "name": "Courthouse Steps",
+  "study": "A",
+  "palette": "Cinnamon light",
+  "swatches": [
+   {
+    "name": "Ivory",
+    "hex": "#FFF3E9"
+   },
+   {
+    "name": "Sand",
+    "hex": "#E6C9AE"
+   },
+   {
+    "name": "Apricot",
+    "hex": "#E19D66"
+   },
+   {
+    "name": "Russet",
+    "hex": "#BC704A"
+   },
+   {
+    "name": "Cocoa",
+    "hex": "#765440"
+   },
+   {
+    "name": "Bark",
+    "hex": "#39252A"
+   }
+  ],
+  "file": "img/quilt-14-A-cinnamon-light.svg"
+ },
+ {
+  "quilt": 14,
+  "name": "Courthouse Steps",
+  "study": "B",
+  "palette": "Lagoon night",
+  "swatches": [
+   {
+    "name": "Navy",
+    "hex": "#15294B"
+   },
+   {
+    "name": "Blue",
+    "hex": "#1B4B83"
+   },
+   {
+    "name": "Aqua",
+    "hex": "#9CDCD9"
+   },
+   {
+    "name": "Sky",
+    "hex": "#47A8BF"
+   },
+   {
+    "name": "Teal",
+    "hex": "#137688"
+   },
+   {
+    "name": "Ivory",
+    "hex": "#F6F5EE"
+   }
+  ],
+  "file": "img/quilt-14-B-lagoon-night.svg"
+ },
+ {
+  "quilt": 15,
+  "name": "Front Porch",
+  "study": "A",
+  "palette": "Cranberry light",
+  "swatches": [
+   {
+    "name": "Cream",
+    "hex": "#F8F1DF"
+   },
+   {
+    "name": "Peach",
+    "hex": "#EEB08C"
+   },
+   {
+    "name": "Rust",
+    "hex": "#B55B41"
+   },
+   {
+    "name": "Red",
+    "hex": "#A53242"
+   },
+   {
+    "name": "Wine",
+    "hex": "#702831"
+   },
+   {
+    "name": "Bark",
+    "hex": "#35282D"
+   }
+  ],
+  "file": "img/quilt-15-A-cranberry-light.svg"
+ },
+ {
+  "quilt": 15,
+  "name": "Front Porch",
+  "study": "B",
+  "palette": "Peony night",
+  "swatches": [
+   {
+    "name": "Violet",
+    "hex": "#352B57"
+   },
+   {
+    "name": "Plum",
+    "hex": "#775389"
+   },
+   {
+    "name": "Peach",
+    "hex": "#FAD5A7"
+   },
+   {
+    "name": "Pink",
+    "hex": "#EF9492"
+   },
+   {
+    "name": "Rose",
+    "hex": "#B25F86"
+   },
+   {
+    "name": "Cream",
+    "hex": "#FFFFEC"
+   }
+  ],
+  "file": "img/quilt-15-B-peony-night.svg"
+ },
+ {
+  "quilt": 16,
+  "name": "Hearthstone",
+  "study": "A",
+  "palette": "Rose jam light",
+  "swatches": [
+   {
+    "name": "Blush",
+    "hex": "#FFF0EB"
+   },
+   {
+    "name": "Pink",
+    "hex": "#F9B2BE"
+   },
+   {
+    "name": "Coral",
+    "hex": "#E46878"
+   },
+   {
+    "name": "Rose",
+    "hex": "#BB3162"
+   },
+   {
+    "name": "Berry",
+    "hex": "#7A3155"
+   },
+   {
+    "name": "Wine",
+    "hex": "#432440"
+   }
+  ],
+  "file": "img/quilt-16-A-rose-jam-light.svg"
+ },
+ {
+  "quilt": 16,
+  "name": "Hearthstone",
+  "study": "B",
+  "palette": "Lichen night",
+  "swatches": [
+   {
+    "name": "Pine",
+    "hex": "#28382C"
+   },
+   {
+    "name": "Olive",
+    "hex": "#4F5C43"
+   },
+   {
+    "name": "Stone",
+    "hex": "#C4B9AB"
+   },
+   {
+    "name": "Taupe",
+    "hex": "#A19983"
+   },
+   {
+    "name": "Moss",
+    "hex": "#797462"
+   },
+   {
+    "name": "Ivory",
+    "hex": "#F4F1ED"
+   }
+  ],
+  "file": "img/quilt-16-B-lichen-night.svg"
+ },
+ {
+  "quilt": 17,
+  "name": "Window Seat",
+  "study": "A",
+  "palette": "Indigo light",
+  "swatches": [
+   {
+    "name": "Ivory",
+    "hex": "#F4EFE5"
+   },
+   {
+    "name": "Mist",
+    "hex": "#C9D7E6"
+   },
+   {
+    "name": "Sky",
+    "hex": "#82A7D2"
+   },
+   {
+    "name": "Indigo",
+    "hex": "#5365A0"
+   },
+   {
+    "name": "Denim",
+    "hex": "#394C79"
+   },
+   {
+    "name": "Navy",
+    "hex": "#112F4C"
+   }
+  ],
+  "file": "img/quilt-17-A-indigo-light.svg"
+ },
+ {
+  "quilt": 17,
+  "name": "Window Seat",
+  "study": "B",
+  "palette": "Canyon night",
+  "swatches": [
+   {
+    "name": "Navy",
+    "hex": "#212943"
+   },
+   {
+    "name": "Denim",
+    "hex": "#32546B"
+   },
+   {
+    "name": "Apricot",
+    "hex": "#F2B970"
+   },
+   {
+    "name": "Rust",
+    "hex": "#B97141"
+   },
+   {
+    "name": "Teal",
+    "hex": "#338486"
+   },
+   {
+    "name": "Cream",
+    "hex": "#FFF2D8"
+   }
+  ],
+  "file": "img/quilt-17-B-canyon-night.svg"
+ },
+ {
+  "quilt": 18,
+  "name": "Summer Cottage",
+  "study": "A",
+  "palette": "Carnival light",
+  "swatches": [
+   {
+    "name": "Cream",
+    "hex": "#FFF5DE"
+   },
+   {
+    "name": "Lime",
+    "hex": "#C3DC94"
+   },
+   {
+    "name": "Aqua",
+    "hex": "#5FC1C1"
+   },
+   {
+    "name": "Blue",
+    "hex": "#37759C"
+   },
+   {
+    "name": "Rose",
+    "hex": "#C54863"
+   },
+   {
+    "name": "Navy",
+    "hex": "#233959"
+   }
+  ],
+  "file": "img/quilt-18-A-carnival-light.svg"
+ },
+ {
+  "quilt": 18,
+  "name": "Summer Cottage",
+  "study": "B",
+  "palette": "Festival night",
+  "swatches": [
+   {
+    "name": "Navy",
+    "hex": "#11283F"
+   },
+   {
+    "name": "Teal",
+    "hex": "#126463"
+   },
+   {
+    "name": "Peach",
+    "hex": "#F9AB87"
+   },
+   {
+    "name": "Gold",
+    "hex": "#E6A321"
+   },
+   {
+    "name": "Red",
+    "hex": "#B8243D"
+   },
+   {
+    "name": "Cream",
+    "hex": "#FFF0D2"
+   }
+  ],
+  "file": "img/quilt-18-B-festival-night.svg"
+ },
+ {
+  "quilt": 19,
+  "name": "Cut Glass",
+  "study": "A",
+  "palette": "Fern light",
+  "swatches": [
+   {
+    "name": "Ivory",
+    "hex": "#F8F3DA"
+   },
+   {
+    "name": "Sage",
+    "hex": "#D9DFB5"
+   },
+   {
+    "name": "Olive",
+    "hex": "#AEBC87"
+   },
+   {
+    "name": "Mint",
+    "hex": "#699279"
+   },
+   {
+    "name": "Moss",
+    "hex": "#365A53"
+   },
+   {
+    "name": "Pine",
+    "hex": "#21363A"
+   }
+  ],
+  "file": "img/quilt-19-A-fern-light.svg"
+ },
+ {
+  "quilt": 19,
+  "name": "Cut Glass",
+  "study": "B",
+  "palette": "Clay night",
+  "swatches": [
+   {
+    "name": "Coffee",
+    "hex": "#342728"
+   },
+   {
+    "name": "Cocoa",
+    "hex": "#6B4136"
+   },
+   {
+    "name": "Sand",
+    "hex": "#EBC188"
+   },
+   {
+    "name": "Amber",
+    "hex": "#CC8042"
+   },
+   {
+    "name": "Rust",
+    "hex": "#9E3F29"
+   },
+   {
+    "name": "Cream",
+    "hex": "#FFF3DA"
+   }
+  ],
+  "file": "img/quilt-19-B-clay-night.svg"
+ },
+ {
+  "quilt": 20,
+  "name": "River Stones",
+  "study": "A",
+  "palette": "Rain light",
+  "swatches": [
+   {
+    "name": "Ivory",
+    "hex": "#FFFAF0"
+   },
+   {
+    "name": "Mist",
+    "hex": "#D3DED4"
+   },
+   {
+    "name": "Mint",
+    "hex": "#83B1A7"
+   },
+   {
+    "name": "Teal",
+    "hex": "#537B7B"
+   },
+   {
+    "name": "Slate",
+    "hex": "#425370"
+   },
+   {
+    "name": "Navy",
+    "hex": "#1B2C45"
+   }
+  ],
+  "file": "img/quilt-20-A-rain-light.svg"
+ },
+ {
+  "quilt": 20,
+  "name": "River Stones",
+  "study": "B",
+  "palette": "Olive night",
+  "swatches": [
+   {
+    "name": "Pine",
+    "hex": "#263638"
+   },
+   {
+    "name": "Moss",
+    "hex": "#446258"
+   },
+   {
+    "name": "Sand",
+    "hex": "#ECC691"
+   },
+   {
+    "name": "Sage",
+    "hex": "#ABBA6E"
+   },
+   {
+    "name": "Olive",
+    "hex": "#7E8B45"
+   },
+   {
+    "name": "Cream",
+    "hex": "#F8EAD6"
+   }
+  ],
+  "file": "img/quilt-20-B-olive-night.svg"
+ },
+ {
+  "quilt": 21,
+  "name": "Crown Jewels",
+  "study": "A",
+  "palette": "Lagoon light",
+  "swatches": [
+   {
+    "name": "Ivory",
+    "hex": "#F6F5EE"
+   },
+   {
+    "name": "Aqua",
+    "hex": "#9CDCD9"
+   },
+   {
+    "name": "Sky",
+    "hex": "#47A8BF"
+   },
+   {
+    "name": "Teal",
+    "hex": "#137688"
+   },
+   {
+    "name": "Blue",
+    "hex": "#1B4B83"
+   },
+   {
+    "name": "Navy",
+    "hex": "#15294B"
+   }
+  ],
+  "file": "img/quilt-21-A-lagoon-light.svg"
+ },
+ {
+  "quilt": 21,
+  "name": "Crown Jewels",
+  "study": "B",
+  "palette": "Paprika night",
+  "swatches": [
+   {
+    "name": "Ink",
+    "hex": "#33243C"
+   },
+   {
+    "name": "Plum",
+    "hex": "#6D3449"
+   },
+   {
+    "name": "Blush",
+    "hex": "#F8C2C3"
+   },
+   {
+    "name": "Salmon",
+    "hex": "#E88F80"
+   },
+   {
+    "name": "Brick",
+    "hex": "#B54E3D"
+   },
+   {
+    "name": "Cream",
+    "hex": "#FEF1D8"
+   }
+  ],
+  "file": "img/quilt-21-B-paprika-night.svg"
+ },
+ {
+  "quilt": 22,
+  "name": "Kaleidoscope",
+  "study": "A",
+  "palette": "Peony light",
+  "swatches": [
+   {
+    "name": "Cream",
+    "hex": "#FFFFEC"
+   },
+   {
+    "name": "Peach",
+    "hex": "#FAD5A7"
+   },
+   {
+    "name": "Pink",
+    "hex": "#EF9492"
+   },
+   {
+    "name": "Rose",
+    "hex": "#B25F86"
+   },
+   {
+    "name": "Plum",
+    "hex": "#775389"
+   },
+   {
+    "name": "Violet",
+    "hex": "#352B57"
+   }
+  ],
+  "file": "img/quilt-22-A-peony-light.svg"
+ },
+ {
+  "quilt": 22,
+  "name": "Kaleidoscope",
+  "study": "B",
+  "palette": "Iris night",
+  "swatches": [
+   {
+    "name": "Ink",
+    "hex": "#30253F"
+   },
+   {
+    "name": "Plum",
+    "hex": "#613C71"
+   },
+   {
+    "name": "Lilac",
+    "hex": "#E6B7E3"
+   },
+   {
+    "name": "Orchid",
+    "hex": "#BA81B8"
+   },
+   {
+    "name": "Grape",
+    "hex": "#905695"
+   },
+   {
+    "name": "Blush",
+    "hex": "#FFF4FA"
+   }
+  ],
+  "file": "img/quilt-22-B-iris-night.svg"
+ },
+ {
+  "quilt": 23,
+  "name": "Sunlit Ice",
+  "study": "A",
+  "palette": "Lichen light",
+  "swatches": [
+   {
+    "name": "Ivory",
+    "hex": "#F4F1ED"
+   },
+   {
+    "name": "Stone",
+    "hex": "#C4B9AB"
+   },
+   {
+    "name": "Taupe",
+    "hex": "#A19983"
+   },
+   {
+    "name": "Moss",
+    "hex": "#797462"
+   },
+   {
+    "name": "Olive",
+    "hex": "#4F5C43"
+   },
+   {
+    "name": "Pine",
+    "hex": "#28382C"
+   }
+  ],
+  "file": "img/quilt-23-A-lichen-light.svg"
+ },
+ {
+  "quilt": 23,
+  "name": "Sunlit Ice",
+  "study": "B",
+  "palette": "Heather night",
+  "swatches": [
+   {
+    "name": "Ink",
+    "hex": "#282341"
+   },
+   {
+    "name": "Plum",
+    "hex": "#85496C"
+   },
+   {
+    "name": "Lilac",
+    "hex": "#D8C6D9"
+   },
+   {
+    "name": "Iris",
+    "hex": "#9C9AC8"
+   },
+   {
+    "name": "Blue",
+    "hex": "#57669C"
+   },
+   {
+    "name": "Ivory",
+    "hex": "#FBF1E4"
+   }
+  ],
+  "file": "img/quilt-23-B-heather-night.svg"
+ },
+ {
+  "quilt": 24,
+  "name": "Facets",
+  "study": "A",
+  "palette": "Canyon light",
+  "swatches": [
+   {
+    "name": "Cream",
+    "hex": "#FFF2D8"
+   },
+   {
+    "name": "Apricot",
+    "hex": "#F2B970"
+   },
+   {
+    "name": "Rust",
+    "hex": "#B97141"
+   },
+   {
+    "name": "Teal",
+    "hex": "#338486"
+   },
+   {
+    "name": "Denim",
+    "hex": "#32546B"
+   },
+   {
+    "name": "Navy",
+    "hex": "#212943"
+   }
+  ],
+  "file": "img/quilt-24-A-canyon-light.svg"
+ },
+ {
+  "quilt": 24,
+  "name": "Facets",
+  "study": "B",
+  "palette": "Graphite night",
+  "swatches": [
+   {
+    "name": "Ink",
+    "hex": "#282832"
+   },
+   {
+    "name": "Bark",
+    "hex": "#614C4B"
+   },
+   {
+    "name": "Linen",
+    "hex": "#E4DECF"
+   },
+   {
+    "name": "Gray",
+    "hex": "#BAB4AA"
+   },
+   {
+    "name": "Taupe",
+    "hex": "#94897D"
+   },
+   {
+    "name": "Ivory",
+    "hex": "#FFF9EF"
+   }
+  ],
+  "file": "img/quilt-24-B-graphite-night.svg"
+ },
+ {
+  "quilt": 25,
+  "name": "Wild Geese",
+  "study": "A",
+  "palette": "Festival bold",
+  "swatches": [
+   {
+    "name": "Cream",
+    "hex": "#FFF0D2"
+   },
+   {
+    "name": "Red",
+    "hex": "#B8243D"
+   },
+   {
+    "name": "Navy",
+    "hex": "#11283F"
+   },
+   {
+    "name": "Peach",
+    "hex": "#F9AB87"
+   },
+   {
+    "name": "Gold",
+    "hex": "#E6A321"
+   },
+   {
+    "name": "Teal",
+    "hex": "#126463"
+   }
+  ],
+  "file": "img/quilt-25-A-festival-bold.svg"
+ },
+ {
+  "quilt": 25,
+  "name": "Wild Geese",
+  "study": "B",
+  "palette": "Sea glass mix",
+  "swatches": [
+   {
+    "name": "Berry",
+    "hex": "#BD4051"
+   },
+   {
+    "name": "Ivory",
+    "hex": "#FFF6EB"
+   },
+   {
+    "name": "Coral",
+    "hex": "#E67958"
+   },
+   {
+    "name": "Ink",
+    "hex": "#123F4D"
+   },
+   {
+    "name": "Mint",
+    "hex": "#CBE4DD"
+   },
+   {
+    "name": "Seafoam",
+    "hex": "#79C5B5"
+   }
+  ],
+  "file": "img/quilt-25-B-sea-glass-mix.svg"
+ },
+ {
+  "quilt": 26,
+  "name": "Southbound",
+  "study": "A",
+  "palette": "Clay bold",
+  "swatches": [
+   {
+    "name": "Cream",
+    "hex": "#FFF3DA"
+   },
+   {
+    "name": "Rust",
+    "hex": "#9E3F29"
+   },
+   {
+    "name": "Coffee",
+    "hex": "#342728"
+   },
+   {
+    "name": "Sand",
+    "hex": "#EBC188"
+   },
+   {
+    "name": "Amber",
+    "hex": "#CC8042"
+   },
+   {
+    "name": "Cocoa",
+    "hex": "#6B4136"
+   }
+  ],
+  "file": "img/quilt-26-A-clay-bold.svg"
+ },
+ {
+  "quilt": 26,
+  "name": "Southbound",
+  "study": "B",
+  "palette": "Glacier mix",
+  "swatches": [
+   {
+    "name": "Slate",
+    "hex": "#305262"
+   },
+   {
+    "name": "Snow",
+    "hex": "#EFF7F6"
+   },
+   {
+    "name": "Ocean",
+    "hex": "#497C93"
+   },
+   {
+    "name": "Ink",
+    "hex": "#19263E"
+   },
+   {
+    "name": "Ice",
+    "hex": "#B6E2EC"
+   },
+   {
+    "name": "Sky",
+    "hex": "#8DBAD2"
+   }
+  ],
+  "file": "img/quilt-26-B-glacier-mix.svg"
+ },
+ {
+  "quilt": 27,
+  "name": "Arrow Lake",
+  "study": "A",
+  "palette": "Olive bold",
+  "swatches": [
+   {
+    "name": "Cream",
+    "hex": "#F8EAD6"
+   },
+   {
+    "name": "Olive",
+    "hex": "#7E8B45"
+   },
+   {
+    "name": "Pine",
+    "hex": "#263638"
+   },
+   {
+    "name": "Sand",
+    "hex": "#ECC691"
+   },
+   {
+    "name": "Sage",
+    "hex": "#ABBA6E"
+   },
+   {
+    "name": "Moss",
+    "hex": "#446258"
+   }
+  ],
+  "file": "img/quilt-27-A-olive-bold.svg"
+ },
+ {
+  "quilt": 27,
+  "name": "Arrow Lake",
+  "study": "B",
+  "palette": "Estuary mix",
+  "swatches": [
+   {
+    "name": "Teal",
+    "hex": "#276263"
+   },
+   {
+    "name": "Cream",
+    "hex": "#FFF6D7"
+   },
+   {
+    "name": "Slate",
+    "hex": "#558691"
+   },
+   {
+    "name": "Ink",
+    "hex": "#1D3447"
+   },
+   {
+    "name": "Sand",
+    "hex": "#E4D2A2"
+   },
+   {
+    "name": "Mist",
+    "hex": "#95BEC0"
+   }
+  ],
+  "file": "img/quilt-27-B-estuary-mix.svg"
+ },
+ {
+  "quilt": 28,
+  "name": "Updraft",
+  "study": "A",
+  "palette": "Paprika bold",
+  "swatches": [
+   {
+    "name": "Cream",
+    "hex": "#FEF1D8"
+   },
+   {
+    "name": "Brick",
+    "hex": "#B54E3D"
+   },
+   {
+    "name": "Ink",
+    "hex": "#33243C"
+   },
+   {
+    "name": "Blush",
+    "hex": "#F8C2C3"
+   },
+   {
+    "name": "Salmon",
+    "hex": "#E88F80"
+   },
+   {
+    "name": "Plum",
+    "hex": "#6D3449"
+   }
+  ],
+  "file": "img/quilt-28-A-paprika-bold.svg"
+ },
+ {
+  "quilt": 28,
+  "name": "Updraft",
+  "study": "B",
+  "palette": "Meadow mix",
+  "swatches": [
+   {
+    "name": "Amber",
+    "hex": "#D68542"
+   },
+   {
+    "name": "Ivory",
+    "hex": "#F9F5DA"
+   },
+   {
+    "name": "Teal",
+    "hex": "#41726B"
+   },
+   {
+    "name": "Pine",
+    "hex": "#173F38"
+   },
+   {
+    "name": "Lime",
+    "hex": "#CEDB87"
+   },
+   {
+    "name": "Mint",
+    "hex": "#78B496"
+   }
+  ],
+  "file": "img/quilt-28-B-meadow-mix.svg"
+ },
+ {
+  "quilt": 29,
+  "name": "Feather Trail",
+  "study": "A",
+  "palette": "Iris bold",
+  "swatches": [
+   {
+    "name": "Blush",
+    "hex": "#FFF4FA"
+   },
+   {
+    "name": "Grape",
+    "hex": "#905695"
+   },
+   {
+    "name": "Ink",
+    "hex": "#30253F"
+   },
+   {
+    "name": "Lilac",
+    "hex": "#E6B7E3"
+   },
+   {
+    "name": "Orchid",
+    "hex": "#BA81B8"
+   },
+   {
+    "name": "Plum",
+    "hex": "#613C71"
+   }
+  ],
+  "file": "img/quilt-29-A-iris-bold.svg"
+ },
+ {
+  "quilt": 29,
+  "name": "Feather Trail",
+  "study": "B",
+  "palette": "Citrus mix",
+  "swatches": [
+   {
+    "name": "Red",
+    "hex": "#C73F39"
+   },
+   {
+    "name": "Lemon",
+    "hex": "#FFF9C8"
+   },
+   {
+    "name": "Orange",
+    "hex": "#E56F37"
+   },
+   {
+    "name": "Wine",
+    "hex": "#702749"
+   },
+   {
+    "name": "Gold",
+    "hex": "#F6D25D"
+   },
+   {
+    "name": "Amber",
+    "hex": "#F39C31"
+   }
+  ],
+  "file": "img/quilt-29-B-citrus-mix.svg"
+ },
+ {
+  "quilt": 30,
+  "name": "Homeward",
+  "study": "A",
+  "palette": "Heather bold",
+  "swatches": [
+   {
+    "name": "Ivory",
+    "hex": "#FBF1E4"
+   },
+   {
+    "name": "Blue",
+    "hex": "#57669C"
+   },
+   {
+    "name": "Ink",
+    "hex": "#282341"
+   },
+   {
+    "name": "Lilac",
+    "hex": "#D8C6D9"
+   },
+   {
+    "name": "Iris",
+    "hex": "#9C9AC8"
+   },
+   {
+    "name": "Plum",
+    "hex": "#85496C"
+   }
+  ],
+  "file": "img/quilt-30-A-heather-bold.svg"
+ },
+ {
+  "quilt": 30,
+  "name": "Homeward",
+  "study": "B",
+  "palette": "Honey mix",
+  "swatches": [
+   {
+    "name": "Plum",
+    "hex": "#774450"
+   },
+   {
+    "name": "Cream",
+    "hex": "#FAF1C7"
+   },
+   {
+    "name": "Bronze",
+    "hex": "#9C6738"
+   },
+   {
+    "name": "Ink",
+    "hex": "#402F41"
+   },
+   {
+    "name": "Gold",
+    "hex": "#E9C962"
+   },
+   {
+    "name": "Ochre",
+    "hex": "#D19C2B"
+   }
+  ],
+  "file": "img/quilt-30-B-honey-mix.svg"
+ },
+ {
+  "quilt": 31,
+  "name": "Linen Closet",
+  "study": "A",
+  "palette": "Graphite bold",
+  "swatches": [
+   {
+    "name": "Ivory",
+    "hex": "#FFF9EF"
+   },
+   {
+    "name": "Taupe",
+    "hex": "#94897D"
+   },
+   {
+    "name": "Ink",
+    "hex": "#282832"
+   },
+   {
+    "name": "Linen",
+    "hex": "#E4DECF"
+   },
+   {
+    "name": "Gray",
+    "hex": "#BAB4AA"
+   },
+   {
+    "name": "Bark",
+    "hex": "#614C4B"
+   }
+  ],
+  "file": "img/quilt-31-A-graphite-bold.svg"
+ },
+ {
+  "quilt": 31,
+  "name": "Linen Closet",
+  "study": "B",
+  "palette": "Cinnamon mix",
+  "swatches": [
+   {
+    "name": "Cocoa",
+    "hex": "#765440"
+   },
+   {
+    "name": "Ivory",
+    "hex": "#FFF3E9"
+   },
+   {
+    "name": "Russet",
+    "hex": "#BC704A"
+   },
+   {
+    "name": "Bark",
+    "hex": "#39252A"
+   },
+   {
+    "name": "Sand",
+    "hex": "#E6C9AE"
+   },
+   {
+    "name": "Apricot",
+    "hex": "#E19D66"
+   }
+  ],
+  "file": "img/quilt-31-B-cinnamon-mix.svg"
+ },
+ {
+  "quilt": 32,
+  "name": "Basketry",
+  "study": "A",
+  "palette": "Sea glass bold",
+  "swatches": [
+   {
+    "name": "Ivory",
+    "hex": "#FFF6EB"
+   },
+   {
+    "name": "Coral",
+    "hex": "#E67958"
+   },
+   {
+    "name": "Ink",
+    "hex": "#123F4D"
+   },
+   {
+    "name": "Mint",
+    "hex": "#CBE4DD"
+   },
+   {
+    "name": "Seafoam",
+    "hex": "#79C5B5"
+   },
+   {
+    "name": "Berry",
+    "hex": "#BD4051"
+   }
+  ],
+  "file": "img/quilt-32-A-sea-glass-bold.svg"
+ },
+ {
+  "quilt": 32,
+  "name": "Basketry",
+  "study": "B",
+  "palette": "Cranberry mix",
+  "swatches": [
+   {
+    "name": "Wine",
+    "hex": "#702831"
+   },
+   {
+    "name": "Cream",
+    "hex": "#F8F1DF"
+   },
+   {
+    "name": "Red",
+    "hex": "#A53242"
+   },
+   {
+    "name": "Bark",
+    "hex": "#35282D"
+   },
+   {
+    "name": "Peach",
+    "hex": "#EEB08C"
+   },
+   {
+    "name": "Rust",
+    "hex": "#B55B41"
+   }
+  ],
+  "file": "img/quilt-32-B-cranberry-mix.svg"
+ },
+ {
+  "quilt": 33,
+  "name": "Tartan Walk",
+  "study": "A",
+  "palette": "Glacier bold",
+  "swatches": [
+   {
+    "name": "Snow",
+    "hex": "#EFF7F6"
+   },
+   {
+    "name": "Ocean",
+    "hex": "#497C93"
+   },
+   {
+    "name": "Ink",
+    "hex": "#19263E"
+   },
+   {
+    "name": "Ice",
+    "hex": "#B6E2EC"
+   },
+   {
+    "name": "Sky",
+    "hex": "#8DBAD2"
+   },
+   {
+    "name": "Slate",
+    "hex": "#305262"
+   }
+  ],
+  "file": "img/quilt-33-A-glacier-bold.svg"
+ },
+ {
+  "quilt": 33,
+  "name": "Tartan Walk",
+  "study": "B",
+  "palette": "Rose jam mix",
+  "swatches": [
+   {
+    "name": "Berry",
+    "hex": "#7A3155"
+   },
+   {
+    "name": "Blush",
+    "hex": "#FFF0EB"
+   },
+   {
+    "name": "Rose",
+    "hex": "#BB3162"
+   },
+   {
+    "name": "Wine",
+    "hex": "#432440"
+   },
+   {
+    "name": "Pink",
+    "hex": "#F9B2BE"
+   },
+   {
+    "name": "Coral",
+    "hex": "#E46878"
+   }
+  ],
+  "file": "img/quilt-33-B-rose-jam-mix.svg"
+ },
+ {
+  "quilt": 34,
+  "name": "Rail Fence",
+  "study": "A",
+  "palette": "Estuary bold",
+  "swatches": [
+   {
+    "name": "Cream",
+    "hex": "#FFF6D7"
+   },
+   {
+    "name": "Slate",
+    "hex": "#558691"
+   },
+   {
+    "name": "Ink",
+    "hex": "#1D3447"
+   },
+   {
+    "name": "Sand",
+    "hex": "#E4D2A2"
+   },
+   {
+    "name": "Mist",
+    "hex": "#95BEC0"
+   },
+   {
+    "name": "Teal",
+    "hex": "#276263"
+   }
+  ],
+  "file": "img/quilt-34-A-estuary-bold.svg"
+ },
+ {
+  "quilt": 34,
+  "name": "Rail Fence",
+  "study": "B",
+  "palette": "Indigo mix",
+  "swatches": [
+   {
+    "name": "Denim",
+    "hex": "#394C79"
+   },
+   {
+    "name": "Ivory",
+    "hex": "#F4EFE5"
+   },
+   {
+    "name": "Indigo",
+    "hex": "#5365A0"
+   },
+   {
+    "name": "Navy",
+    "hex": "#112F4C"
+   },
+   {
+    "name": "Mist",
+    "hex": "#C9D7E6"
+   },
+   {
+    "name": "Sky",
+    "hex": "#82A7D2"
+   }
+  ],
+  "file": "img/quilt-34-B-indigo-mix.svg"
+ },
+ {
+  "quilt": 35,
+  "name": "Ribbon Dance",
+  "study": "A",
+  "palette": "Meadow bold",
+  "swatches": [
+   {
+    "name": "Ivory",
+    "hex": "#F9F5DA"
+   },
+   {
+    "name": "Teal",
+    "hex": "#41726B"
+   },
+   {
+    "name": "Pine",
+    "hex": "#173F38"
+   },
+   {
+    "name": "Lime",
+    "hex": "#CEDB87"
+   },
+   {
+    "name": "Mint",
+    "hex": "#78B496"
+   },
+   {
+    "name": "Amber",
+    "hex": "#D68542"
+   }
+  ],
+  "file": "img/quilt-35-A-meadow-bold.svg"
+ },
+ {
+  "quilt": 35,
+  "name": "Ribbon Dance",
+  "study": "B",
+  "palette": "Carnival mix",
+  "swatches": [
+   {
+    "name": "Rose",
+    "hex": "#C54863"
+   },
+   {
+    "name": "Cream",
+    "hex": "#FFF5DE"
+   },
+   {
+    "name": "Blue",
+    "hex": "#37759C"
+   },
+   {
+    "name": "Navy",
+    "hex": "#233959"
+   },
+   {
+    "name": "Lime",
+    "hex": "#C3DC94"
+   },
+   {
+    "name": "Aqua",
+    "hex": "#5FC1C1"
+   }
+  ],
+  "file": "img/quilt-35-B-carnival-mix.svg"
+ },
+ {
+  "quilt": 36,
+  "name": "Winding Road",
+  "study": "A",
+  "palette": "Citrus bold",
+  "swatches": [
+   {
+    "name": "Lemon",
+    "hex": "#FFF9C8"
+   },
+   {
+    "name": "Orange",
+    "hex": "#E56F37"
+   },
+   {
+    "name": "Wine",
+    "hex": "#702749"
+   },
+   {
+    "name": "Gold",
+    "hex": "#F6D25D"
+   },
+   {
+    "name": "Amber",
+    "hex": "#F39C31"
+   },
+   {
+    "name": "Red",
+    "hex": "#C73F39"
+   }
+  ],
+  "file": "img/quilt-36-A-citrus-bold.svg"
+ },
+ {
+  "quilt": 36,
+  "name": "Winding Road",
+  "study": "B",
+  "palette": "Fern mix",
+  "swatches": [
+   {
+    "name": "Moss",
+    "hex": "#365A53"
+   },
+   {
+    "name": "Ivory",
+    "hex": "#F8F3DA"
+   },
+   {
+    "name": "Mint",
+    "hex": "#699279"
+   },
+   {
+    "name": "Pine",
+    "hex": "#21363A"
+   },
+   {
+    "name": "Sage",
+    "hex": "#D9DFB5"
+   },
+   {
+    "name": "Olive",
+    "hex": "#AEBC87"
+   }
+  ],
+  "file": "img/quilt-36-B-fern-mix.svg"
+ },
+ {
+  "quilt": 37,
+  "name": "Orchard Gate",
+  "study": "A",
+  "palette": "Honey bold",
+  "swatches": [
+   {
+    "name": "Cream",
+    "hex": "#FAF1C7"
+   },
+   {
+    "name": "Bronze",
+    "hex": "#9C6738"
+   },
+   {
+    "name": "Ink",
+    "hex": "#402F41"
+   },
+   {
+    "name": "Gold",
+    "hex": "#E9C962"
+   },
+   {
+    "name": "Ochre",
+    "hex": "#D19C2B"
+   },
+   {
+    "name": "Plum",
+    "hex": "#774450"
+   }
+  ],
+  "file": "img/quilt-37-A-honey-bold.svg"
+ },
+ {
+  "quilt": 37,
+  "name": "Orchard Gate",
+  "study": "B",
+  "palette": "Rain mix",
+  "swatches": [
+   {
+    "name": "Slate",
+    "hex": "#425370"
+   },
+   {
+    "name": "Ivory",
+    "hex": "#FFFAF0"
+   },
+   {
+    "name": "Teal",
+    "hex": "#537B7B"
+   },
+   {
+    "name": "Navy",
+    "hex": "#1B2C45"
+   },
+   {
+    "name": "Mist",
+    "hex": "#D3DED4"
+   },
+   {
+    "name": "Mint",
+    "hex": "#83B1A7"
+   }
+  ],
+  "file": "img/quilt-37-B-rain-mix.svg"
+ },
+ {
+  "quilt": 38,
+  "name": "Clover Patch",
+  "study": "A",
+  "palette": "Cinnamon bold",
+  "swatches": [
+   {
+    "name": "Ivory",
+    "hex": "#FFF3E9"
+   },
+   {
+    "name": "Russet",
+    "hex": "#BC704A"
+   },
+   {
+    "name": "Bark",
+    "hex": "#39252A"
+   },
+   {
+    "name": "Sand",
+    "hex": "#E6C9AE"
+   },
+   {
+    "name": "Apricot",
+    "hex": "#E19D66"
+   },
+   {
+    "name": "Cocoa",
+    "hex": "#765440"
+   }
+  ],
+  "file": "img/quilt-38-A-cinnamon-bold.svg"
+ },
+ {
+  "quilt": 38,
+  "name": "Clover Patch",
+  "study": "B",
+  "palette": "Lagoon mix",
+  "swatches": [
+   {
+    "name": "Blue",
+    "hex": "#1B4B83"
+   },
+   {
+    "name": "Ivory",
+    "hex": "#F6F5EE"
+   },
+   {
+    "name": "Teal",
+    "hex": "#137688"
+   },
+   {
+    "name": "Navy",
+    "hex": "#15294B"
+   },
+   {
+    "name": "Aqua",
+    "hex": "#9CDCD9"
+   },
+   {
+    "name": "Sky",
+    "hex": "#47A8BF"
+   }
+  ],
+  "file": "img/quilt-38-B-lagoon-mix.svg"
+ },
+ {
+  "quilt": 39,
+  "name": "Tulip Time",
+  "study": "A",
+  "palette": "Cranberry bold",
+  "swatches": [
+   {
+    "name": "Cream",
+    "hex": "#F8F1DF"
+   },
+   {
+    "name": "Red",
+    "hex": "#A53242"
+   },
+   {
+    "name": "Bark",
+    "hex": "#35282D"
+   },
+   {
+    "name": "Peach",
+    "hex": "#EEB08C"
+   },
+   {
+    "name": "Rust",
+    "hex": "#B55B41"
+   },
+   {
+    "name": "Wine",
+    "hex": "#702831"
+   }
+  ],
+  "file": "img/quilt-39-A-cranberry-bold.svg"
+ },
+ {
+  "quilt": 39,
+  "name": "Tulip Time",
+  "study": "B",
+  "palette": "Peony mix",
+  "swatches": [
+   {
+    "name": "Plum",
+    "hex": "#775389"
+   },
+   {
+    "name": "Cream",
+    "hex": "#FFFFEC"
+   },
+   {
+    "name": "Rose",
+    "hex": "#B25F86"
+   },
+   {
+    "name": "Violet",
+    "hex": "#352B57"
+   },
+   {
+    "name": "Peach",
+    "hex": "#FAD5A7"
+   },
+   {
+    "name": "Pink",
+    "hex": "#EF9492"
+   }
+  ],
+  "file": "img/quilt-39-B-peony-mix.svg"
+ },
+ {
+  "quilt": 40,
+  "name": "Petal Press",
+  "study": "A",
+  "palette": "Rose jam bold",
+  "swatches": [
+   {
+    "name": "Blush",
+    "hex": "#FFF0EB"
+   },
+   {
+    "name": "Rose",
+    "hex": "#BB3162"
+   },
+   {
+    "name": "Wine",
+    "hex": "#432440"
+   },
+   {
+    "name": "Pink",
+    "hex": "#F9B2BE"
+   },
+   {
+    "name": "Coral",
+    "hex": "#E46878"
+   },
+   {
+    "name": "Berry",
+    "hex": "#7A3155"
+   }
+  ],
+  "file": "img/quilt-40-A-rose-jam-bold.svg"
+ },
+ {
+  "quilt": 40,
+  "name": "Petal Press",
+  "study": "B",
+  "palette": "Lichen mix",
+  "swatches": [
+   {
+    "name": "Olive",
+    "hex": "#4F5C43"
+   },
+   {
+    "name": "Ivory",
+    "hex": "#F4F1ED"
+   },
+   {
+    "name": "Moss",
+    "hex": "#797462"
+   },
+   {
+    "name": "Pine",
+    "hex": "#28382C"
+   },
+   {
+    "name": "Stone",
+    "hex": "#C4B9AB"
+   },
+   {
+    "name": "Taupe",
+    "hex": "#A19983"
+   }
+  ],
+  "file": "img/quilt-40-B-lichen-mix.svg"
+ },
+ {
+  "quilt": 41,
+  "name": "Garden Party",
+  "study": "A",
+  "palette": "Indigo bold",
+  "swatches": [
+   {
+    "name": "Ivory",
+    "hex": "#F4EFE5"
+   },
+   {
+    "name": "Indigo",
+    "hex": "#5365A0"
+   },
+   {
+    "name": "Navy",
+    "hex": "#112F4C"
+   },
+   {
+    "name": "Mist",
+    "hex": "#C9D7E6"
+   },
+   {
+    "name": "Sky",
+    "hex": "#82A7D2"
+   },
+   {
+    "name": "Denim",
+    "hex": "#394C79"
+   }
+  ],
+  "file": "img/quilt-41-A-indigo-bold.svg"
+ },
+ {
+  "quilt": 41,
+  "name": "Garden Party",
+  "study": "B",
+  "palette": "Canyon mix",
+  "swatches": [
+   {
+    "name": "Denim",
+    "hex": "#32546B"
+   },
+   {
+    "name": "Cream",
+    "hex": "#FFF2D8"
+   },
+   {
+    "name": "Teal",
+    "hex": "#338486"
+   },
+   {
+    "name": "Navy",
+    "hex": "#212943"
+   },
+   {
+    "name": "Apricot",
+    "hex": "#F2B970"
+   },
+   {
+    "name": "Rust",
+    "hex": "#B97141"
+   }
+  ],
+  "file": "img/quilt-41-B-canyon-mix.svg"
+ },
+ {
+  "quilt": 42,
+  "name": "Forget Me Knot",
+  "study": "A",
+  "palette": "Carnival bold",
+  "swatches": [
+   {
+    "name": "Cream",
+    "hex": "#FFF5DE"
+   },
+   {
+    "name": "Blue",
+    "hex": "#37759C"
+   },
+   {
+    "name": "Navy",
+    "hex": "#233959"
+   },
+   {
+    "name": "Lime",
+    "hex": "#C3DC94"
+   },
+   {
+    "name": "Aqua",
+    "hex": "#5FC1C1"
+   },
+   {
+    "name": "Rose",
+    "hex": "#C54863"
+   }
+  ],
+  "file": "img/quilt-42-A-carnival-bold.svg"
+ },
+ {
+  "quilt": 42,
+  "name": "Forget Me Knot",
+  "study": "B",
+  "palette": "Festival mix",
+  "swatches": [
+   {
+    "name": "Teal",
+    "hex": "#126463"
+   },
+   {
+    "name": "Cream",
+    "hex": "#FFF0D2"
+   },
+   {
+    "name": "Red",
+    "hex": "#B8243D"
+   },
+   {
+    "name": "Navy",
+    "hex": "#11283F"
+   },
+   {
+    "name": "Peach",
+    "hex": "#F9AB87"
+   },
+   {
+    "name": "Gold",
+    "hex": "#E6A321"
+   }
+  ],
+  "file": "img/quilt-42-B-festival-mix.svg"
+ },
+ {
+  "quilt": 43,
+  "name": "First Light",
+  "study": "A",
+  "palette": "Fern bold",
+  "swatches": [
+   {
+    "name": "Ivory",
+    "hex": "#F8F3DA"
+   },
+   {
+    "name": "Mint",
+    "hex": "#699279"
+   },
+   {
+    "name": "Pine",
+    "hex": "#21363A"
+   },
+   {
+    "name": "Sage",
+    "hex": "#D9DFB5"
+   },
+   {
+    "name": "Olive",
+    "hex": "#AEBC87"
+   },
+   {
+    "name": "Moss",
+    "hex": "#365A53"
+   }
+  ],
+  "file": "img/quilt-43-A-fern-bold.svg"
+ },
+ {
+  "quilt": 43,
+  "name": "First Light",
+  "study": "B",
+  "palette": "Clay mix",
+  "swatches": [
+   {
+    "name": "Cocoa",
+    "hex": "#6B4136"
+   },
+   {
+    "name": "Cream",
+    "hex": "#FFF3DA"
+   },
+   {
+    "name": "Rust",
+    "hex": "#9E3F29"
+   },
+   {
+    "name": "Coffee",
+    "hex": "#342728"
+   },
+   {
+    "name": "Sand",
+    "hex": "#EBC188"
+   },
+   {
+    "name": "Amber",
+    "hex": "#CC8042"
+   }
+  ],
+  "file": "img/quilt-43-B-clay-mix.svg"
+ },
+ {
+  "quilt": 44,
+  "name": "Astrolabe",
+  "study": "A",
+  "palette": "Rain bold",
+  "swatches": [
+   {
+    "name": "Ivory",
+    "hex": "#FFFAF0"
+   },
+   {
+    "name": "Teal",
+    "hex": "#537B7B"
+   },
+   {
+    "name": "Navy",
+    "hex": "#1B2C45"
+   },
+   {
+    "name": "Mist",
+    "hex": "#D3DED4"
+   },
+   {
+    "name": "Mint",
+    "hex": "#83B1A7"
+   },
+   {
+    "name": "Slate",
+    "hex": "#425370"
+   }
+  ],
+  "file": "img/quilt-44-A-rain-bold.svg"
+ },
+ {
+  "quilt": 44,
+  "name": "Astrolabe",
+  "study": "B",
+  "palette": "Olive mix",
+  "swatches": [
+   {
+    "name": "Moss",
+    "hex": "#446258"
+   },
+   {
+    "name": "Cream",
+    "hex": "#F8EAD6"
+   },
+   {
+    "name": "Olive",
+    "hex": "#7E8B45"
+   },
+   {
+    "name": "Pine",
+    "hex": "#263638"
+   },
+   {
+    "name": "Sand",
+    "hex": "#ECC691"
+   },
+   {
+    "name": "Sage",
+    "hex": "#ABBA6E"
+   }
+  ],
+  "file": "img/quilt-44-B-olive-mix.svg"
+ },
+ {
+  "quilt": 45,
+  "name": "Solstice",
+  "study": "A",
+  "palette": "Lagoon bold",
+  "swatches": [
+   {
+    "name": "Ivory",
+    "hex": "#F6F5EE"
+   },
+   {
+    "name": "Teal",
+    "hex": "#137688"
+   },
+   {
+    "name": "Navy",
+    "hex": "#15294B"
+   },
+   {
+    "name": "Aqua",
+    "hex": "#9CDCD9"
+   },
+   {
+    "name": "Sky",
+    "hex": "#47A8BF"
+   },
+   {
+    "name": "Blue",
+    "hex": "#1B4B83"
+   }
+  ],
+  "file": "img/quilt-45-A-lagoon-bold.svg"
+ },
+ {
+  "quilt": 45,
+  "name": "Solstice",
+  "study": "B",
+  "palette": "Paprika mix",
+  "swatches": [
+   {
+    "name": "Plum",
+    "hex": "#6D3449"
+   },
+   {
+    "name": "Cream",
+    "hex": "#FEF1D8"
+   },
+   {
+    "name": "Brick",
+    "hex": "#B54E3D"
+   },
+   {
+    "name": "Ink",
+    "hex": "#33243C"
+   },
+   {
+    "name": "Blush",
+    "hex": "#F8C2C3"
+   },
+   {
+    "name": "Salmon",
+    "hex": "#E88F80"
+   }
+  ],
+  "file": "img/quilt-45-B-paprika-mix.svg"
+ },
+ {
+  "quilt": 46,
+  "name": "Sundial",
+  "study": "A",
+  "palette": "Peony bold",
+  "swatches": [
+   {
+    "name": "Cream",
+    "hex": "#FFFFEC"
+   },
+   {
+    "name": "Rose",
+    "hex": "#B25F86"
+   },
+   {
+    "name": "Violet",
+    "hex": "#352B57"
+   },
+   {
+    "name": "Peach",
+    "hex": "#FAD5A7"
+   },
+   {
+    "name": "Pink",
+    "hex": "#EF9492"
+   },
+   {
+    "name": "Plum",
+    "hex": "#775389"
+   }
+  ],
+  "file": "img/quilt-46-A-peony-bold.svg"
+ },
+ {
+  "quilt": 46,
+  "name": "Sundial",
+  "study": "B",
+  "palette": "Iris mix",
+  "swatches": [
+   {
+    "name": "Plum",
+    "hex": "#613C71"
+   },
+   {
+    "name": "Blush",
+    "hex": "#FFF4FA"
+   },
+   {
+    "name": "Grape",
+    "hex": "#905695"
+   },
+   {
+    "name": "Ink",
+    "hex": "#30253F"
+   },
+   {
+    "name": "Lilac",
+    "hex": "#E6B7E3"
+   },
+   {
+    "name": "Orchid",
+    "hex": "#BA81B8"
+   }
+  ],
+  "file": "img/quilt-46-B-iris-mix.svg"
+ },
+ {
+  "quilt": 47,
+  "name": "Evening Song",
+  "study": "A",
+  "palette": "Lichen bold",
+  "swatches": [
+   {
+    "name": "Ivory",
+    "hex": "#F4F1ED"
+   },
+   {
+    "name": "Moss",
+    "hex": "#797462"
+   },
+   {
+    "name": "Pine",
+    "hex": "#28382C"
+   },
+   {
+    "name": "Stone",
+    "hex": "#C4B9AB"
+   },
+   {
+    "name": "Taupe",
+    "hex": "#A19983"
+   },
+   {
+    "name": "Olive",
+    "hex": "#4F5C43"
+   }
+  ],
+  "file": "img/quilt-47-A-lichen-bold.svg"
+ },
+ {
+  "quilt": 47,
+  "name": "Evening Song",
+  "study": "B",
+  "palette": "Heather mix",
+  "swatches": [
+   {
+    "name": "Plum",
+    "hex": "#85496C"
+   },
+   {
+    "name": "Ivory",
+    "hex": "#FBF1E4"
+   },
+   {
+    "name": "Blue",
+    "hex": "#57669C"
+   },
+   {
+    "name": "Ink",
+    "hex": "#282341"
+   },
+   {
+    "name": "Lilac",
+    "hex": "#D8C6D9"
+   },
+   {
+    "name": "Iris",
+    "hex": "#9C9AC8"
+   }
+  ],
+  "file": "img/quilt-47-B-heather-mix.svg"
+ },
+ {
+  "quilt": 48,
+  "name": "True North",
+  "study": "A",
+  "palette": "Canyon bold",
+  "swatches": [
+   {
+    "name": "Cream",
+    "hex": "#FFF2D8"
+   },
+   {
+    "name": "Teal",
+    "hex": "#338486"
+   },
+   {
+    "name": "Navy",
+    "hex": "#212943"
+   },
+   {
+    "name": "Apricot",
+    "hex": "#F2B970"
+   },
+   {
+    "name": "Rust",
+    "hex": "#B97141"
+   },
+   {
+    "name": "Denim",
+    "hex": "#32546B"
+   }
+  ],
+  "file": "img/quilt-48-A-canyon-bold.svg"
+ },
+ {
+  "quilt": 48,
+  "name": "True North",
+  "study": "B",
+  "palette": "Graphite mix",
+  "swatches": [
+   {
+    "name": "Bark",
+    "hex": "#614C4B"
+   },
+   {
+    "name": "Ivory",
+    "hex": "#FFF9EF"
+   },
+   {
+    "name": "Taupe",
+    "hex": "#94897D"
+   },
+   {
+    "name": "Ink",
+    "hex": "#282832"
+   },
+   {
+    "name": "Linen",
+    "hex": "#E4DECF"
+   },
+   {
+    "name": "Gray",
+    "hex": "#BAB4AA"
+   }
+  ],
+  "file": "img/quilt-48-B-graphite-mix.svg"
+ }
+]
