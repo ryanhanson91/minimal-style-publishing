@@ -91,6 +91,10 @@ The studio site lists each game and app, whether it is live on the App Store or 
 - [Cozy puzzle finder](https://minimalstylepublishing.com/tools/cozy-puzzle-finder/): 4-question quiz recommending Nappy Cat, Phi Bloom, Clappy Cat, or Winnow
 - [Single-task focus timer](https://minimalstylepublishing.com/tools/single-task-timer/): Pomodoro and custom timer with a sound toggle
 
+## Planners
+
+- [Payday: Paycheck Budget Planner](https://minimalstylepublishing.com/planners/paycheck-budget-planner/): offline desktop planner with a bill tracker and purchase calculator, for US dollars. Digital download for $9.99 on Etsy: https://www.etsy.com/listing/4652815080/paycheck-budget-planner-with-bill
+
 ## Blog
 
 - [Blog index](https://minimalstylepublishing.com/blog/)
