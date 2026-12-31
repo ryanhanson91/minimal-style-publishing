@@ -76,7 +76,7 @@ The studio site lists each game and app, whether it is live on the App Store or 
 - [By Hart: Bible Verse Puzzle](https://minimalstylepublishing.com/apps/by-hart/): A daily Bible word puzzle that teaches you the verse. Step on the words in order and the deer crosses the river. Status: Coming soon.
   - Privacy: https://minimalstylepublishing.com/apps/by-hart/privacy/
   - Support: https://minimalstylepublishing.com/apps/by-hart/support/
-- [Plead the Pic: Camera Roll Party Game](https://minimalstylepublishing.com/apps/plead-the-pic/): A pass-the-phone courtroom party game. Pick a harmless photo, then convince your friends it proves your innocence in 20 seconds. Status: Coming soon.
+- [Plead the Pic: Party Game](https://minimalstylepublishing.com/apps/plead-the-pic/): A pass-the-phone courtroom party game. Pick a harmless photo, then convince your friends it proves your innocence in 20 seconds. Status: Coming soon.
   - Privacy: https://minimalstylepublishing.com/apps/plead-the-pic/privacy/
   - Support: https://minimalstylepublishing.com/apps/plead-the-pic/support/
 - [Tidebound: Island Survival](https://minimalstylepublishing.com/apps/tidebound/): A 3D shipwreck survival story: craft, fish, solve the island's puzzles, and earn the trust of the Ora village. Status: Coming soon.
