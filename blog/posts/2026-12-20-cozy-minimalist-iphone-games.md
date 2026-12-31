@@ -3,8 +3,8 @@ title: "Cozy and minimalist iPhone games from Minimal Style Publishing"
 slug: cozy-minimalist-iphone-games
 date: 2026-12-20
 updated: 2026-12-31
-description: "A factual guide to Minimal Style Publishing's iPhone catalog: 18 titles, 9 live on the App Store, plus the coming-soon games and apps on the studio site."
-tldr: "Minimal Style Publishing is a small independent studio making simple, polished games and apps for iPhone. The home page lists 18 titles and 9 live on the App Store: Clappy Cat, Block Party Smash, Winnow: Word Duel, ChaosDecide, Lamplight Mine, Phi Bloom, Nappy Cat, Tidy Time Lane and OneThing. The other nine titles are coming soon, including Tally for Cal'ies and The Deep: Text Dungeon. This page lists only facts from the studio site."
+description: "A factual guide to Minimal Style Publishing's iPhone catalog: 29 titles, 9 live on the App Store, plus the coming-soon games and apps on the studio site."
+tldr: "Minimal Style Publishing is a small independent studio making simple, polished games and apps for iPhone. The home page lists 29 titles and 9 live on the App Store: Clappy Cat, Block Party Smash, Winnow: Word Duel, ChaosDecide, Lamplight Mine, Phi Bloom, Nappy Cat, Tidy Time Lane and OneThing. The other twenty titles are coming soon, including Tally for Cal'ies and The Deep: Text Dungeon. This page lists only facts from the studio site."
 games:
   - clappy-cat
   - block-party-smash
@@ -22,7 +22,7 @@ image_alt: "The Nappy Cat home screen"
 cat_picks: yes
 faq:
   - q: "What does Minimal Style Publishing make?"
-    a: "Minimal Style Publishing makes simple, polished games and useful apps for iPhone. The home page lists 18 titles. Nine are live on the App Store. The other nine are coming soon."
+    a: "Minimal Style Publishing makes simple, polished games and useful apps for iPhone. The home page lists 29 titles. Nine are live on the App Store. The other twenty are coming soon."
   - q: "Which Minimal Style Publishing games are out now?"
     a: "Clappy Cat, Block Party Smash, Winnow: Word Duel, ChaosDecide, Lamplight Mine, Phi Bloom, Nappy Cat, Tidy Time Lane and OneThing are live on the App Store."
   - q: "Is there a cozy puzzle game from this studio?"
@@ -37,7 +37,7 @@ People looking for a cozy, offline or minimalist iPhone puzzle or arcade game us
 
 ## Direct answer
 
-[Minimal Style Publishing](/) is a small independent studio. It makes simple, polished games and useful apps for iPhone, each built around one clear idea. The home page lists 18 titles and 9 live on the App Store.
+[Minimal Style Publishing](/) is a small independent studio. It makes simple, polished games and useful apps for iPhone, each built around one clear idea. The home page lists 29 titles and 9 live on the App Store.
 
 ## Catalog at a glance
 
@@ -61,6 +61,17 @@ People looking for a cozy, offline or minimalist iPhone puzzle or arcade game us
 | [Squeaky Hinge: Repair Jobs](/apps/squeaky-hinge/) | Coming soon |
 | [Stillroom: Home Apothecary](/apps/stillroom/) | Coming soon |
 | [Not The News](/apps/not-the-news/) | Coming soon |
+| [Whole Wide War](/apps/whole-wide-war/) | Coming soon |
+| [Ark Keeper](/apps/ark-keeper/) | Coming soon |
+| [Scrap Happy Quilting](/apps/scrap-happy-quilting/) | Coming soon |
+| [After Dessert: Date Night](/apps/after-dessert/) | Coming soon |
+| [Deepfall: Party Dungeon RPG](/apps/deepfall/) | Coming soon |
+| [By Hart: Bible Verse Puzzle](/apps/by-hart/) | Coming soon |
+| [Tidebound: Island Survival](/apps/tidebound/) | Coming soon |
+| [Crooked Town: Who's Lying?](/apps/crooked-town/) | Coming soon |
+| [Easy Budget: Safe to Spend](/apps/easy-budget/) | Coming soon |
+| [Skill Assessor](/apps/skill-assessor/) | Coming soon |
+| [Adbridge](/apps/adbridge/) | Coming soon |
 
 ## Live on the App Store
 
@@ -85,6 +96,17 @@ People looking for a cozy, offline or minimalist iPhone puzzle or arcade game us
 - [Squeaky Hinge: Repair Jobs](/apps/squeaky-hinge/): price a job, send the estimate, do the work, and bill it.
 - [Stillroom: Home Apothecary](/apps/stillroom/): an educational home remedies reference. Planned for the United States only. [Privacy](/apps/stillroom/privacy/) · [Support](/apps/stillroom/support/)
 - [Not The News](/apps/not-the-news/): strictly neutral, fact-checked news on U.S. and local government, for iPhone and the web. [Privacy](/apps/not-the-news/privacy/) · [Support](/apps/not-the-news/support/)
+- [Whole Wide War](/apps/whole-wide-war/): real-time world domination. Sweep your finger across the map and whole armies march. [Privacy](/apps/whole-wide-war/privacy/) · [Support](/apps/whole-wide-war/support/)
+- [Ark Keeper](/apps/ark-keeper/): build the ark, win over the animals, keep them alive for a year afloat, then build a village on the new earth. [Privacy](/apps/ark-keeper/privacy/) · [Support](/apps/ark-keeper/support/)
+- [Scrap Happy Quilting](/apps/scrap-happy-quilting/): drag a thread through patches of the same fabric to sew them, and finish a quilt ten levels at a time.
+- [After Dessert: Date Night](/apps/after-dessert/): date ideas and games for couples who are already together. [Privacy](/apps/after-dessert/privacy/) · [Support](/apps/after-dessert/support/)
+- [Deepfall: Party Dungeon RPG](/apps/deepfall/): a party dungeon crawler in the spirit of the original Exile games. [Privacy](/apps/deepfall/privacy/) · [Support](/apps/deepfall/support/)
+- [By Hart: Bible Verse Puzzle](/apps/by-hart/): a daily Bible word puzzle that teaches you the verse. [Privacy](/apps/by-hart/privacy/) · [Support](/apps/by-hart/support/)
+- [Tidebound: Island Survival](/apps/tidebound/): a 3D shipwreck survival story for iPhone and iPad.
+- [Crooked Town: Who's Lying?](/apps/crooked-town/): everyone in Crooked Town follows a secret rule. Work it out, and you can walk out rich. [Privacy](/apps/crooked-town/privacy/) · [Support](/apps/crooked-town/support/)
+- [Easy Budget: Safe to Spend](/apps/easy-budget/): a zero-based budgeting app built around one number, safe to spend.
+- [Skill Assessor](/apps/skill-assessor/): an assessment of your reasoning, skills, personality and interests, with a profile of your results.
+- [Adbridge](/apps/adbridge/): decide where to advertise, run free guerrilla marketing, and see what's working.
 
 ## How the studio describes itself
 

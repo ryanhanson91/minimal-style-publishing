@@ -58,6 +58,31 @@ The studio site lists each game and app, whether it is live on the App Store or 
 - [Not The News](https://minimalstylepublishing.com/apps/not-the-news/): Truth without slant. Strictly neutral, fact-checked news on U.S. and local government, for iPhone and the web. Status: Coming soon.
   - Privacy: https://minimalstylepublishing.com/apps/not-the-news/privacy/
   - Support: https://minimalstylepublishing.com/apps/not-the-news/support/
+- [Whole Wide War](https://minimalstylepublishing.com/apps/whole-wide-war/): Real-time world domination. Sweep your finger across the map and whole armies march. Status: Coming soon.
+  - Privacy: https://minimalstylepublishing.com/apps/whole-wide-war/privacy/
+  - Support: https://minimalstylepublishing.com/apps/whole-wide-war/support/
+- [Ark Keeper](https://minimalstylepublishing.com/apps/ark-keeper/): Build the ark, win over the animals, keep them alive for a year afloat, then build a village on the new earth. Status: Coming soon.
+  - Privacy: https://minimalstylepublishing.com/apps/ark-keeper/privacy/
+  - Support: https://minimalstylepublishing.com/apps/ark-keeper/support/
+- [Scrap Happy Quilting](https://minimalstylepublishing.com/apps/scrap-happy-quilting/): Drag a thread through patches of the same fabric to sew them, and finish a quilt ten levels at a time. Status: Coming soon.
+  - Privacy: https://minimalstylepublishing.com/apps/scrap-happy-quilting/privacy/
+  - Support: https://minimalstylepublishing.com/apps/scrap-happy-quilting/support/
+- [After Dessert: Date Night](https://minimalstylepublishing.com/apps/after-dessert/): Date ideas and games for couples who are already together. Tonight's dinner comes with secret orders. Status: Coming soon.
+  - Privacy: https://minimalstylepublishing.com/apps/after-dessert/privacy/
+  - Support: https://minimalstylepublishing.com/apps/after-dessert/support/
+- [Deepfall: Party Dungeon RPG](https://minimalstylepublishing.com/apps/deepfall/): A party dungeon crawler in the spirit of the original Exile games. Status: Coming soon.
+  - Privacy: https://minimalstylepublishing.com/apps/deepfall/privacy/
+  - Support: https://minimalstylepublishing.com/apps/deepfall/support/
+- [By Hart: Bible Verse Puzzle](https://minimalstylepublishing.com/apps/by-hart/): A daily Bible word puzzle that teaches you the verse. Step on the words in order and the deer crosses the river. Status: Coming soon.
+  - Privacy: https://minimalstylepublishing.com/apps/by-hart/privacy/
+  - Support: https://minimalstylepublishing.com/apps/by-hart/support/
+- [Tidebound: Island Survival](https://minimalstylepublishing.com/apps/tidebound/): A 3D shipwreck survival story: craft, fish, solve the island's puzzles, and earn the trust of the Ora village. Status: Coming soon.
+- [Crooked Town: Who's Lying?](https://minimalstylepublishing.com/apps/crooked-town/): Everyone in Crooked Town follows a secret rule. Work it out, and you can walk out rich. Status: Coming soon.
+  - Privacy: https://minimalstylepublishing.com/apps/crooked-town/privacy/
+  - Support: https://minimalstylepublishing.com/apps/crooked-town/support/
+- [Easy Budget: Safe to Spend](https://minimalstylepublishing.com/apps/easy-budget/): A zero-based budgeting app built around one number: safe to spend. Status: Coming soon.
+- [Skill Assessor](https://minimalstylepublishing.com/apps/skill-assessor/): Take an assessment of your reasoning, skills, personality and interests, and see your profile. Status: Coming soon.
+- [Adbridge](https://minimalstylepublishing.com/apps/adbridge/): Decide where to advertise, run free guerrilla marketing, and see what's working. Status: Coming soon.
 
 ## Free tools
 
@@ -80,7 +105,7 @@ The studio site lists each game and app, whether it is live on the App Store or 
 - [How to play The Deep: Text Dungeon, the offline iPhone text roguelike with no buttons or menus](https://minimalstylepublishing.com/blog/how-to-play-the-deep-text-dungeon/): The Deep: Text Dungeon is an offline iPhone text roguelike from Minimal Style Publishing. No buttons, no menus: type what you would do, and the dungeon answers. Coming Soon on the App Store.
 - [How to play Winnow: Word Duel, the iPhone game that shrinks the dictionary](https://minimalstylepublishing.com/blog/how-to-play-winnow-word-duel/): Winnow: Word Duel is a 1v1 iPhone word game from Minimal Style Publishing. Play a rule card, type a word that survives, and be the last one who can still name a word.
 - [How to play Clappy Cat, the one-tap iPhone game that claps bugs](https://minimalstylepublishing.com/blog/how-to-play-clappy-cat/): Clappy Cat is a one-tap timing game for iPhone from Minimal Style Publishing. Tap to jump, clap each bug, and play 262 levels. It is live on the App Store.
-- [Cozy and minimalist iPhone games from Minimal Style Publishing](https://minimalstylepublishing.com/blog/cozy-minimalist-iphone-games/): A factual guide to Minimal Style Publishing's iPhone catalog: 18 titles, 9 live on the App Store, plus the coming-soon games and apps on the studio site.
+- [Cozy and minimalist iPhone games from Minimal Style Publishing](https://minimalstylepublishing.com/blog/cozy-minimalist-iphone-games/): A factual guide to Minimal Style Publishing's iPhone catalog: 29 titles, 9 live on the App Store, plus the coming-soon games and apps on the studio site.
 - [Phi Bloom: tap on the golden angle and grow Fibonacci spirals](https://minimalstylepublishing.com/blog/phi-bloom-golden-angle/): Phi Bloom is an iPhone rhythm game from Minimal Style Publishing. Plant each seed 137.5 degrees from the last, grow Fibonacci spirals, and play Bloom free.
 - [How to play Nappy Cat, the cozy cat sudoku puzzle for iPhone](https://minimalstylepublishing.com/blog/how-to-play-nappy-cat/): Nappy Cat is a cozy cat sudoku puzzle for iPhone from Minimal Style Publishing: one sleepy cat in every row, column and cushion, and no two cats touching.
 
