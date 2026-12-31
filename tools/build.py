@@ -48,6 +48,8 @@ def html_pages():
         rel_dir = os.path.relpath(dirpath, ROOT)
         if rel_dir == "blog" or rel_dir.startswith("blog" + os.sep):
             continue
+        if rel_dir == os.path.join("books", "sewing-haven", "catalog"):
+            continue
         for name in filenames:
             if name.endswith(".html") and name != "date.html":
                 pages.append(os.path.join(dirpath, name))
