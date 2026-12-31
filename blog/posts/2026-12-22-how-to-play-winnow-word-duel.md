@@ -40,7 +40,7 @@ A big counter shows every word still alive, starting from the whole dictionary o
 
 The App Store listing says 56 rule cards keep changing the board: words with no E, words that start with S, words with double letters, words of exactly five letters, and more. You watch the dictionary shrink as the counter falls.
 
-Get stuck, run out the clock or give up and you lose the round. Play the last living word and it's checkmate.
+Get stuck or give up and you lose the round. Play the last living word and it's checkmate.
 
 ## Why this duel feels good
 
@@ -75,9 +75,9 @@ The support page keeps the word rules plain. A word must obey every rule played 
 
 The game page names three ways in:
 
-- **Play the bot.** Choose Easy, Medium or Hard, and a turn clock of 30 seconds, 45 seconds or none.
+- **Play the bot.** Choose Easy, Medium or Hard, and take as long as you like.
 - **Today's daily cut.** The same cards for everyone today, no clock. Three misses end the run. How low can you go?
-- **Play people with Game Center.** Find a rival for a live match with 30-second turns, or play a take-turns match at your own pace. You can invite a friend too.
+- **Play people with Game Center.** Find a rival for a live match with no timer, or play a take-turns match at your own pace. You can invite a friend too.
 
 The App Store listing adds that you can invite a friend by name or iMessage, and that the daily cut is a place to build a daily streak. The support page says your first run of the day is the one that counts, and later runs are for practice. You can stop the daily cut at any time from the ? menu.
 
