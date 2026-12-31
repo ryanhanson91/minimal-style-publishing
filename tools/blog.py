@@ -23,7 +23,7 @@ BLOG_DESC = (
     "Notes from Minimal Style Publishing on its iPhone games and apps: how they play, "
     "what is live on the App Store, and what is coming soon."
 )
-CSS_V = "8"
+CSS_V = "9"
 GA_ID_RE = re.compile(r"^G-[A-Za-z0-9]+$")
 _GA_WARNED = set()
 
@@ -34,6 +34,11 @@ adslyBadgeHtml = ""
 ADSLY_START = "<!-- adslyBadgeHtml:start -->"
 ADSLY_END = "<!-- adslyBadgeHtml:end -->"
 COZY_PICKS_HREF = "/cozy-cat-picks/"
+CLAPPY_SITE = "https://clappycat.com"
+TALLY_SITE = "https://tallyforcalies.com"
+ARCADE_SITE = "https://webgames.minimalstylepublishing.com"
+ECO_START = "<!-- ecosystemNav:start -->"
+ECO_END = "<!-- ecosystemNav:end -->"
 
 esc = html.escape
 
@@ -133,7 +138,8 @@ APPS = [
      "store_url": "https://apps.apple.com/app/id6788900569",
      "image": "/assets/apps/clappy-cat/20-garden-sunny.webp",
      "privacy": "https://clappycat.com/privacy/",
-     "support": "https://clappycat.com/support/"},
+     "support": "https://clappycat.com/support/",
+     "site": "https://clappycat.com"},
     {"slug": "phi-bloom", "name": "Phi Bloom", "kind": "Rhythm game", "status": "live",
      "tagline": "Tap on the golden angle. Plant each seed 137.5° from the last and grow real Fibonacci spirals, one tap at a time.",
      "store_url": "https://apps.apple.com/app/id6847935787",
@@ -171,7 +177,8 @@ APPS = [
      "image": "/assets/apps/the-deep/1-type-anything.webp"},
     {"slug": "tally", "name": "Tally for Cal'ies", "kind": "Calorie counter", "status": "soon",
      "tagline": "Snap a meal, scan a barcode or just type what you ate. Tally learns your usuals and keeps calorie counting quick.",
-     "image": "/assets/apps/tally/01-today.webp"},
+     "image": "/assets/apps/tally/01-today.webp",
+     "site": "https://tallyforcalies.com"},
     {"slug": "storyweave", "name": "StoryWeave: Writing Studio", "kind": "Creative writing studio", "status": "soon",
      "tagline": "Capture ideas freely, then weave them into storyboards, timelines, characters and lore."},
     {"slug": "the-apprentice", "name": "Pip: Learning through Teaching", "kind": "Logic and sorting game", "status": "soon",
@@ -356,12 +363,25 @@ def studio_footer_nav():
     ) % (COZY_PICKS_HREF, EMAIL, EMAIL)
 
 
+def ecosystem_nav_html():
+    return (
+        ECO_START
+        + '<nav class="foot-eco" aria-label="Studio sites">'
+        + '<a href="%s" rel="noopener">Clappy Cat</a>' % CLAPPY_SITE
+        + '<a href="%s" rel="noopener">Tally for Cal&rsquo;ies</a>' % TALLY_SITE
+        + '<a href="%s" rel="noopener">Web Arcade</a>' % ARCADE_SITE
+        + "</nav>"
+        + ECO_END
+    )
+
+
 def footer_html(nav_inner):
     return """<footer class="foot"><div class="wrap foot-in">
 <div class="foot-brand"><img src="/favicon.svg" alt="" width="32" height="32"><div><p class="foot-name">%s</p><p class="foot-copy">&copy; 2026 %s. All rights reserved.</p></div></div>
 <nav aria-label="Footer">%s</nav>
 %s
-</div></footer>""" % (NAME, NAME, nav_inner, adsly_slot_html())
+%s
+</div></footer>""" % (NAME, NAME, nav_inner, ecosystem_nav_html(), adsly_slot_html())
 
 
 def cat_lovers_callout():
@@ -534,6 +554,7 @@ def org_node():
         "url": SITE + "/",
         "email": EMAIL,
         "logo": SITE + "/apple-touch-icon.png",
+        "sameAs": [CLAPPY_SITE, TALLY_SITE, ARCADE_SITE],
     }
 
 
@@ -863,6 +884,8 @@ def llms_txt(posts):
         status = "Live on the App Store" if a["status"] == "live" else "Coming soon"
         extra = " App Store: %s" % a["store_url"] if a.get("store_url") else ""
         lines.append("- [%s](%s/apps/%s/): %s Status: %s.%s" % (a["name"], SITE, a["slug"], a["tagline"], status, extra))
+        if a.get("site"):
+            lines.append("  - Official site: %s" % a["site"])
         privacy = app_privacy_url(a)
         support = app_support_url(a)
         if privacy.startswith("http") or os.path.exists(os.path.join(_repo_root(), privacy.lstrip("/"), "index.html")):
@@ -896,6 +919,11 @@ def llms_txt(posts):
         "- [Copyright](%s/copyright/)" % SITE,
         "- [Contact](%s/contact/)" % SITE,
         "- [Cozy cat picks](%s/cozy-cat-picks/): a short list of cozy cat things. Some links on that page are affiliate links." % SITE,
+        "- [Books](%s/books/)" % SITE,
+        "- [After Dessert](%s/date): the page the squares in the After Dessert book open." % SITE,
+        "- [Clappy Cat](%s): official Clappy Cat site" % CLAPPY_SITE,
+        "- [Tally for Cal'ies](%s): dedicated Tally for Cal'ies site. Coming soon on the App Store." % TALLY_SITE,
+        "- [MSP Web Arcade](%s): browser games from Minimal Style Publishing" % ARCADE_SITE,
         "- Email: %s" % EMAIL,
         "- [Sitemap](%s/sitemap.xml)" % SITE,
         "",

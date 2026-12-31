@@ -8,7 +8,7 @@ tldr: "Every Nappy Cat puzzle has exactly one answer, so you never need to guess
 games:
   - nappy-cat
 image: /assets/apps/nappy-cat/02-gameplay.webp
-image_alt: "A 5 by 5 Nappy Cat puzzle in the Lantern Tea Room"
+image_alt: "A Nappy Cat puzzle in progress"
 cat_picks: yes
 faq:
   - q: "How do you solve Nappy Cat without guessing?"
