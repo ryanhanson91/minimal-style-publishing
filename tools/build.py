@@ -18,6 +18,8 @@ the current stylesheet version to the existing HTML pages, inserts the latest
 posts on the home page, keeps the optional Adsly badge slot in the footer, and
 adds the Google tag only when a GA4 measurement ID is set.
 
+The Etsy shop is generated from tools/shop_data.json; see tools/shop.py.
+
 ADDING A POST: add one Markdown file in blog/posts/ and rerun. See blog/README.md.
 """
 import os
@@ -57,6 +59,9 @@ def html_pages():
 
 
 def ensure_blog_chrome(html, posts):
+    import shop
+    if shop.is_shop_page(html) and 'http-equiv="refresh"' in html:
+        return html
     html = re.sub(r'/assets/style\.css\?v=\d+', "/assets/style.css?v=%s" % bloglib.CSS_V, html)
     if 'rel="alternate" type="application/rss+xml"' not in html:
         html = html.replace(
@@ -71,6 +76,7 @@ def ensure_blog_chrome(html, posts):
         count=1,
         flags=re.S,
     )
+    html = shop.add_shop_nav(html)
     html = apply_site_footer(html)
     if 'class="home-blog"' in html or "<section class=\"studio\">" in html:
         block = bloglib.home_blog_html(posts)
@@ -141,8 +147,9 @@ def apply_site_footer(html):
 
 
 def ensure_ecosystem_nav(html):
-    # The planner product page does not promote other apps in its footer.
-    if '<link rel="canonical" href="%s/planners/paycheck-budget-planner/">' % SITE in html:
+    # Shop pages do not promote apps in their navigation or footers.
+    import shop
+    if shop.is_shop_page(html):
         return html
     slot = bloglib.ecosystem_nav_html()
     pattern = re.compile(
@@ -215,10 +222,13 @@ def sitemap(posts):
     keep_blog = {SITE + "/blog/"} | {p["url"] for p in posts}
     urls = [u for u in urls if "/blog/" not in u or u in keep_blog]
     body = "".join("  <url><loc>%s</loc></url>\n" % u for u in urls)
-    return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n%s</urlset>\n' % body
+    import shop
+    return shop.update_sitemap('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n%s</urlset>\n' % body)
 
 
 def main():
+    import shop
+    shop.build()
     posts = bloglib.load_posts(os.path.join(ROOT, "blog", "posts"))
     write("blog/index.html", bloglib.page_shell(
         "Blog | " + bloglib.NAME, bloglib.BLOG_DESC, "/blog/", bloglib.index_body(posts),

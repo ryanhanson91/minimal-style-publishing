@@ -923,10 +923,6 @@ def llms_txt(posts):
         "- [Cozy puzzle finder](%s/tools/cozy-puzzle-finder/): 4-question quiz recommending Nappy Cat, Phi Bloom, Clappy Cat, or Winnow" % SITE,
         "- [Single-task focus timer](%s/tools/single-task-timer/): Pomodoro and custom timer with a sound toggle" % SITE,
         "",
-        "## Planners",
-        "",
-        "- [Payday: Paycheck Budget Planner](%s/planners/paycheck-budget-planner/): offline desktop planner with a bill tracker and purchase calculator, for US dollars. Digital download for $9.99 on Etsy: https://www.etsy.com/listing/4652815080/paycheck-budget-planner-with-bill" % SITE,
-        "",
         "## Blog",
         "",
         "- [Blog index](%s/blog/)" % SITE,
@@ -957,7 +953,8 @@ def llms_txt(posts):
         "- [Sitemap](%s/sitemap.xml)" % SITE,
         "",
     ]
-    return "\n".join(lines)
+    from shop import update_llms
+    return update_llms("\n".join(lines))
 
 
 def robots_txt():

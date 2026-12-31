@@ -1,0 +1,94 @@
+{
+  "categories": [
+    {
+      "slug": "planners",
+      "name": "Planners & Organizers",
+      "description": "Digital planners and organizers for budgets, records and everyday tasks."
+    },
+    {
+      "slug": "printables",
+      "name": "Printables & Activity Books",
+      "description": "Printable activity books, coloring pages and other printables."
+    },
+    {
+      "slug": "games",
+      "name": "Games",
+      "description": "Downloadable games for friends and family."
+    },
+    {
+      "slug": "templates",
+      "name": "Templates",
+      "description": "Digital templates and ready-to-use business tools."
+    }
+  ],
+  "products": [
+    {
+      "etsy_id": "4652815080",
+      "slug": "paycheck-budget-planner",
+      "category": "planners",
+      "active": true,
+      "title": "Paycheck Budget Planner with Bill Tracker and Purchase Calculator, Offline Desktop App in USD",
+      "name": "Paycheck Budget Planner",
+      "alternate_name": "Payday",
+      "url": "https://www.etsy.com/listing/4652815080/paycheck-budget-planner-with-bill",
+      "summary": "Payday is an offline desktop budget planner with a bill tracker and purchase calculator. Compare your balance with and without a purchase over 30, 60 or 90 days.",
+      "format": "Digital download",
+      "price": "9.99",
+      "currency": "USD",
+      "images": [
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/851722/9136239772/il_1080xN.9136239772_nd2w.jpg",
+          "alt": "Payday paycheck budget planner showing an example with $317.00 available above reserve. A $480.00 purchase is $163.00 over budget today and first fits on January 5 after deposits clear.",
+          "caption": "Example data from the Etsy listing."
+        }
+      ],
+      "description": [
+        "You have $2,140 in checking. Can you spend $480 before payday? In the included example, rent, groceries, fuel and a $300 reserve leave just $317 available. Payday shows the $163 gap and the first date the purchase fits after deposits clear.",
+        "Enter your own numbers to compare balances with and without a purchase over 30, 60 or 90 days. Add one-time, weekly, every-other-week or monthly entries. See where the balance dips, print your plan and export backups to keep different scenarios."
+      ],
+      "included": [
+        "One purchase includes both Mac and Windows downloads: Payday-Mac.zip and Payday-Windows.zip.",
+        "Each ZIP contains the same offline HTML planner and a quick-start guide for your computer.",
+        "Instant download: your files are available once payment is confirmed."
+      ],
+      "steps": [
+        "From Etsy in a web browser, choose Payday-Mac.zip or Payday-Windows.zip.",
+        "Extract the ZIP.",
+        "Open Payday.html in Google Chrome on your desktop or laptop. No separate installer is needed."
+      ],
+      "facts": [
+        {
+          "label": "Currency and entry",
+          "value": "US dollars only. You enter everything manually."
+        },
+        {
+          "label": "Offline use",
+          "value": "Runs offline without a bank connection, subscription or spreadsheet software."
+        },
+        {
+          "label": "Backups",
+          "value": "Keep backups, because browser storage can be cleared."
+        },
+        {
+          "label": "Not included",
+          "value": "No mobile app, cloud sync or physical shipment."
+        },
+        {
+          "label": "Estimates",
+          "value": "Estimates depend on your entries."
+        },
+        {
+          "label": "Use",
+          "value": "For personal household use. Created with AI assistance, including code and listing materials."
+        },
+        {
+          "label": "Downloads and returns",
+          "value": "Instant download items don't accept returns, exchanges or cancellations. If you have any problems with your order, contact the seller on Etsy."
+        }
+      ],
+      "redirects": [
+        "/planners/paycheck-budget-planner/"
+      ]
+    }
+  ]
+}
