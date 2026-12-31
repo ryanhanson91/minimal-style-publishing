@@ -30,7 +30,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import blog as bloglib
 
 SITE = bloglib.SITE
-SKIP_DIRS = {".git", "content", "assets", "books"}
+SKIP_DIRS = {".git", "content", "assets"}
 
 
 def write(rel, text):
@@ -47,6 +47,8 @@ def html_pages():
         dirnames[:] = [d for d in dirnames if d not in SKIP_DIRS and not d.startswith(".")]
         rel_dir = os.path.relpath(dirpath, ROOT)
         if rel_dir == "blog" or rel_dir.startswith("blog" + os.sep):
+            continue
+        if rel_dir == os.path.join("books", "sewing-haven", "catalog"):
             continue
         for name in filenames:
             if name.endswith(".html") and name != "date.html":

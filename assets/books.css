@@ -1,0 +1,139 @@
+/* Books: Sewing Machine SOS and The Sewing Haven. Uses the studio tokens in style.css. */
+
+.book-hero{padding:clamp(36px,6vw,80px) 0 clamp(28px,4vw,56px)}
+.book-hero-grid{display:grid;gap:36px;align-items:center}
+@media (min-width:900px){.book-hero-grid{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:56px}}
+.book-hero h1{font-size:clamp(2.2rem,5vw,3.8rem);margin:0 0 16px}
+.book-hero h1 span{display:block}
+.book-hero .lead{margin-bottom:.7em}
+.book-cover{justify-self:center;width:min(100%,340px);margin:0}
+.book-cover img{width:100%;border-radius:8px;border:1px solid var(--line);box-shadow:var(--shadow);background:var(--card)}
+.book-price{font-family:var(--serif);font-size:clamp(2rem,4vw,2.8rem);color:var(--ink);margin:8px 0 6px;line-height:1}
+.book-note{margin:14px 0 0;color:var(--muted);font-size:.95rem}
+
+.book-band{padding:clamp(36px,5vw,72px) 0}
+.book-band.alt{background:var(--paper-2);border-block:1px solid var(--line)}
+.book-band h2{margin-bottom:12px}
+
+.sos-fold{position:relative;margin:0;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#111;box-shadow:var(--shadow)}
+.sos-fold img{width:100%;height:auto}
+.sos-fold .tag{position:absolute;font:650 .78rem/1.2 var(--sans);padding:5px 9px;background:var(--card);border:1px solid var(--ink);border-radius:999px;color:var(--ink)}
+.sos-fold .t1{left:4%;top:12%}
+.sos-fold .t2{left:62%;top:22%}
+.sos-fold .t3{left:5%;top:58%;background:var(--ink);color:#fbf7f0}
+.sos-hero-shot{margin:0;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:var(--card);box-shadow:var(--shadow)}
+.sos-hero-shot img{width:100%;aspect-ratio:3/2;object-fit:cover}
+
+.sos-try{display:grid;gap:28px;margin-top:22px}
+@media (min-width:960px){.sos-try{grid-template-columns:minmax(0,1fr) minmax(0,.95fr);gap:48px;align-items:start}
+.sos-stay{position:sticky;top:92px}}
+.sos-picks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 10px}
+.sos-picks button{display:block;width:100%;padding:0 0 8px;border:0;border-bottom:3px solid transparent;background:none;color:var(--ink);font:650 .86rem/1.25 var(--sans);text-align:left;cursor:pointer}
+.sos-picks img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:12px;border:1px solid var(--line);margin-bottom:7px;background:var(--card)}
+.sos-picks button[aria-pressed="true"]{border-bottom-color:var(--clay)}
+@media (hover:hover){.sos-picks button:not([aria-pressed="true"]):hover{border-bottom-color:var(--line-2)}}
+.sos-care{margin:18px 0 0;max-width:46em}
+.sos-answers{scroll-margin-top:88px}
+.sos-where{margin:0 0 18px;display:grid;gap:10px}
+.sos-where div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.sos-where .starts{background:#f8f1e6;border-color:var(--line-2)}
+.sos-where dt{font:700 .72rem/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 6px}
+.sos-where dd{margin:0;font-family:var(--serif);font-size:clamp(1.25rem,2.4vw,1.6rem);color:var(--ink);line-height:1.2}
+.sos-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px 20px 18px;box-shadow:var(--shadow)}
+.sos-card h3{font-size:1.45rem;margin:0 0 8px}
+.sos-cause{margin:0 0 8px;font-weight:650;color:var(--ink)}
+.sos-do{margin:0 0 14px;font-size:1.12rem;color:var(--ink);font-weight:650}
+.sos-shots{display:grid;gap:10px;margin:0 0 12px}
+.sos-shots.of2{grid-template-columns:1fr 1fr}
+.sos-shots figure{margin:0}
+.sos-shots img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:12px;border:1px solid var(--line)}
+.sos-shots figcaption{font-size:.82rem;color:var(--muted);margin-top:6px}
+.sos-how{margin:0 0 14px;color:#4a423a}
+.sos-two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.sos-two button{min-height:48px;padding:10px 12px;border-radius:999px;border:1px solid var(--ink);background:var(--card);color:var(--ink);font:650 .95rem/1.2 var(--sans);cursor:pointer}
+.sos-two button:first-child{background:var(--ink);color:#fbf7f0}
+.sos-after{margin:16px 0 0;padding:16px 18px;background:#f8f1e6;border:1px solid var(--line);border-radius:16px}
+.sos-after h3{font-size:1.25rem;margin:0 0 8px}
+.sos-after ol{margin:0 0 10px;padding-left:1.2em}
+.sos-photos{display:grid;gap:10px;grid-template-columns:1fr 1fr;margin:0 0 16px}
+.sos-photos figure{margin:0}
+.sos-photos img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:12px;border:1px solid var(--line)}
+.sos-photos figcaption{font-size:.82rem;color:var(--muted);margin-top:6px}
+
+.sos-sample{display:grid;gap:28px;align-items:center}
+@media (min-width:900px){.sos-sample{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px}}
+.sos-sheet{display:block;border-radius:12px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);background:var(--card)}
+.sos-sheet img{width:100%}
+.sos-parts{margin:18px 0 0}
+.sos-parts dt{font-weight:700;color:var(--ink);margin-top:12px}
+.sos-parts dd{margin:2px 0 0;color:#4a423a}
+
+.sos-find{display:block;width:100%;max-width:560px;height:52px;margin-top:10px;padding:0 16px;font:550 1.02rem var(--sans);color:var(--ink);background:var(--card);border:1px solid var(--line-2);border-radius:14px}
+button.more{margin-top:18px}
+.sos-tally{margin:14px 0;font-weight:650;color:var(--ink);min-height:1.4em}
+.sos-all{list-style:none;margin:0;padding:0}
+.sos-all li{display:grid;grid-template-columns:2.2em minmax(0,1fr);gap:8px;padding:9px 0;border-top:1px solid var(--line);line-height:1.35}
+.sos-all b{font-family:var(--serif);font-weight:500;color:var(--clay-dark)}
+@media (min-width:760px){.sos-all{columns:2;column-gap:36px}.sos-all li{break-inside:avoid}}
+@media (min-width:1080px){.sos-all{columns:3}}
+
+.sos-lists{display:grid;gap:16px;margin-top:22px}
+@media (min-width:760px){.sos-lists{grid-template-columns:1fr 1fr}}
+.sos-lists>div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px 12px}
+.sos-lists .take{background:var(--forest);color:#e9e2d5;border-color:var(--forest)}
+.sos-lists .take h3{color:#fbf7f0}
+.sos-lists ul{margin:0;padding:0;list-style:none}
+.sos-lists li{padding:8px 0;border-top:1px solid var(--line)}
+.sos-lists .take li{border-top-color:rgba(246,241,232,.18)}
+.sos-cost{display:grid;gap:14px;margin-top:28px}
+@media (min-width:760px){.sos-cost{grid-template-columns:1fr 1fr}}
+.sos-cost>div{padding:16px 0;border-top:1px solid var(--line-2)}
+.sos-cost .num{display:block;font-family:var(--serif);font-size:clamp(1.8rem,3.4vw,2.5rem);color:var(--ink);line-height:1.05;margin-bottom:6px}
+
+.sos-offer{display:grid;gap:24px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:clamp(20px,4vw,36px);box-shadow:var(--shadow)}
+@media (min-width:800px){.sos-offer{grid-template-columns:minmax(0,.55fr) minmax(0,1fr);gap:40px}}
+.sos-offer img{width:min(100%,260px);border-radius:8px;border:1px solid var(--line)}
+.sos-gets{margin:0 0 18px;padding-left:1.2em}
+.sos-promise{margin:18px 0 0;max-width:36em}
+
+.sos-faq{margin:18px 0 28px;border-bottom:1px solid var(--line);max-width:860px}
+.sos-faq details{border-top:1px solid var(--line)}
+.sos-faq summary{cursor:pointer;padding:16px 36px 16px 0;font-weight:650;color:var(--ink);list-style:none;position:relative}
+.sos-faq summary::-webkit-details-marker{display:none}
+.sos-faq summary::after{content:"";position:absolute;right:8px;top:50%;width:9px;height:9px;border:solid var(--ink);border-width:0 2px 2px 0;transform:translateY(-70%) rotate(45deg)}
+.sos-faq details[open] summary::after{transform:translateY(-20%) rotate(225deg)}
+.sos-faq p{max-width:42em;padding-bottom:8px}
+
+.sos-app{display:grid;gap:24px;align-items:center}
+@media (min-width:800px){.sos-app{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:48px}}
+.sos-app-icon{width:96px;height:96px;border-radius:22px;border:1px solid var(--line);box-shadow:var(--shadow)}
+.sos-pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.sos-pair img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:14px;border:1px solid var(--line)}
+
+.book-feature{display:grid;gap:28px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:clamp(20px,4vw,36px);box-shadow:var(--shadow)}
+@media (min-width:860px){.book-feature{grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:40px}}
+.book-feature img.cover{width:min(100%,280px);border-radius:8px;border:1px solid var(--line);justify-self:center}
+.haven-points{display:grid;gap:14px;margin:22px 0 0}
+@media (min-width:760px){.haven-points{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.haven-points div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.haven-points strong{display:block;color:var(--ink);margin-bottom:4px}
+.haven-points span{color:var(--muted);font-size:.95rem}
+
+.book-cross{display:grid;grid-template-columns:72px minmax(0,1fr);gap:16px;align-items:center;margin-top:8px;padding:18px;background:var(--card);border:1px solid var(--line);border-radius:18px}
+.book-cross img{width:72px;height:96px;object-fit:cover;border-radius:6px;border:1px solid var(--line)}
+.book-cross.icon img{width:72px;height:72px;border-radius:16px}
+.book-cross h2,.book-cross h3{margin:0 0 6px;font-size:1.35rem}
+.book-cross p{margin:0 0 10px;color:#4a423a}
+
+.sos-buybar{display:none}
+@media (max-width:899px){
+  .sos-buybar{position:fixed;inset:auto 0 0;z-index:15;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(246,241,232,.94);border-top:1px solid var(--line);transform:translateY(110%);visibility:hidden;transition:transform .18s,visibility 0s .18s}
+  .sos-buybar.on{transform:none;visibility:visible;transition:transform .18s}
+  .sos-buybar b{font-family:var(--serif);font-weight:500;color:var(--ink)}
+  body.has-buybar{padding-bottom:76px}
+}
+@media (prefers-reduced-motion:reduce){.sos-buybar,.sos-buybar.on{transition:none}}
+@media (max-width:520px){
+  .sos-picks{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .sos-two{grid-template-columns:1fr}
+}
