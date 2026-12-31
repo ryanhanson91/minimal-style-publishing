@@ -30,7 +30,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import blog as bloglib
 
 SITE = bloglib.SITE
-SKIP_DIRS = {".git", "content", "assets", "books"}
+SKIP_DIRS = {".git", "content", "assets"}
 
 
 def write(rel, text):

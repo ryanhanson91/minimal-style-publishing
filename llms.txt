@@ -92,7 +92,9 @@ The studio site lists each game and app, whether it is live on the App Store or 
 - [Copyright](https://minimalstylepublishing.com/copyright/)
 - [Contact](https://minimalstylepublishing.com/contact/)
 - [Cozy cat picks](https://minimalstylepublishing.com/cozy-cat-picks/): a short list of cozy cat things. Some links on that page are affiliate links.
-- [Books](https://minimalstylepublishing.com/books/)
+- [Books](https://minimalstylepublishing.com/books/): Sewing Machine SOS from The Sewing Haven, a 66-page PDF for sewing-machine problems. $19. Buying is at https://sos.sewinghaven.com/
+- [Sewing Machine SOS](https://minimalstylepublishing.com/books/sewing-machine-sos/): 63 problems, one to a page. Tap the stitch that looks like yours to see where it starts and the first thing to try. SewPilot, the iPhone app that goes with the book, is coming soon.
+- [The Sewing Haven](https://minimalstylepublishing.com/books/sewing-haven/): plain-language books about sewing machines.
 - [After Dessert](https://minimalstylepublishing.com/date): the page the squares in the After Dessert book open.
 - [Clappy Cat](https://clappycat.com): official Clappy Cat site
 - [Tally for Cal'ies](https://tallyforcalies.com): dedicated Tally for Cal'ies site. Coming soon on the App Store.
