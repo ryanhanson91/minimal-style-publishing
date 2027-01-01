@@ -1,0 +1,372 @@
+{
+  "categories": [
+    {
+      "slug": "party-mystery-games",
+      "name": "Party & Mystery Games",
+      "description": "Murder mysteries, escape rooms and party games to play with friends, family or a date."
+    },
+    {
+      "slug": "wedding",
+      "name": "Wedding",
+      "description": "Wedding planners, a venue comparison spreadsheet and activity books for young wedding guests."
+    },
+    {
+      "slug": "kids-family",
+      "name": "Kids & Family Activities",
+      "description": "Printable activities for kids, road trips, restaurants and family game nights."
+    },
+    {
+      "slug": "coloring-books",
+      "name": "Coloring Books",
+      "description": "Printable coloring books, coloring cards and coloring challenges."
+    },
+    {
+      "slug": "faith-devotional",
+      "name": "Faith & Devotional",
+      "description": "Scripture coloring and reflection pages."
+    },
+    {
+      "slug": "money-budget",
+      "name": "Money & Budget",
+      "description": "Budget planners and debt payoff trackers."
+    },
+    {
+      "slug": "sewing-quilting",
+      "name": "Sewing & Quilting",
+      "description": "Quilt coloring, quilt project planning and a quilt retreat mystery game."
+    },
+    {
+      "slug": "templates-organizers",
+      "name": "Templates & Organizers",
+      "description": "Spreadsheets, record-keeping tools and household organizers."
+    }
+  ],
+  "families": {
+    "paycheck-budget-planner": {
+      "name": "Paycheck Budget Planner",
+      "categories": [
+        "money-budget"
+      ]
+    },
+    "camera-roll-court-party-game": {
+      "name": "Camera Roll Court Party Game",
+      "categories": [
+        "party-mystery-games"
+      ]
+    },
+    "daycare-year-end-statement-generator": {
+      "name": "Daycare Year-End Statement Generator",
+      "categories": [
+        "templates-organizers"
+      ]
+    },
+    "kids-wedding-activity-book": {
+      "name": "Kids Wedding Activity Book",
+      "categories": [
+        "wedding",
+        "kids-family"
+      ]
+    },
+    "quilt-coloring-book": {
+      "name": "100 Beautiful Quilts Coloring Book",
+      "categories": [
+        "coloring-books",
+        "sewing-quilting"
+      ]
+    },
+    "wedding-planner": {
+      "name": "Wedding Planner App",
+      "categories": [
+        "wedding"
+      ]
+    },
+    "constable-may-mysteries": {
+      "name": "Constable May Murder Mysteries for Two",
+      "categories": [
+        "party-mystery-games"
+      ],
+      "kind": "series"
+    },
+    "wedding-venue-comparison-spreadsheet": {
+      "name": "Wedding Venue Comparison Spreadsheet",
+      "categories": [
+        "wedding",
+        "templates-organizers"
+      ]
+    },
+    "quilt-project-planner": {
+      "name": "Quilt Project Planner and 12-Month UFO Challenge",
+      "categories": [
+        "sewing-quilting"
+      ]
+    },
+    "dead-air-murder-mystery": {
+      "name": "Dead Air Murder Mystery Dinner Party",
+      "categories": [
+        "party-mystery-games"
+      ]
+    },
+    "family-emergency-binder": {
+      "name": "Family Emergency Binder",
+      "categories": [
+        "templates-organizers"
+      ]
+    },
+    "kids-restaurant-activities": {
+      "name": "Kids Restaurant Activity Sheets",
+      "categories": [
+        "kids-family"
+      ]
+    },
+    "classroom-valentine-coloring-cards": {
+      "name": "Classroom Valentine Coloring Cards",
+      "categories": [
+        "kids-family",
+        "coloring-books"
+      ]
+    },
+    "debt-payoff-coloring-challenge": {
+      "name": "Debt Payoff Coloring Challenge",
+      "categories": [
+        "money-budget",
+        "coloring-books"
+      ]
+    },
+    "scripture-coloring-book": {
+      "name": "Scripture Coloring Book",
+      "categories": [
+        "faith-devotional",
+        "coloring-books"
+      ]
+    },
+    "kids-road-trip-survival-kit": {
+      "name": "Kids Road Trip Survival Kit",
+      "categories": [
+        "kids-family"
+      ]
+    },
+    "camping-escape-room": {
+      "name": "Camping Escape Room",
+      "categories": [
+        "party-mystery-games",
+        "kids-family"
+      ]
+    },
+    "quilt-retreat-mystery": {
+      "name": "Quilt Retreat Mystery",
+      "categories": [
+        "party-mystery-games",
+        "sewing-quilting"
+      ]
+    },
+    "surprise-trip-reveal": {
+      "name": "Surprise Trip Reveal",
+      "categories": [
+        "party-mystery-games",
+        "kids-family"
+      ]
+    }
+  },
+  "listings": {
+    "4652815080": {
+      "family": "paycheck-budget-planner"
+    },
+    "4652837282": {
+      "family": "camera-roll-court-party-game"
+    },
+    "4652846233": {
+      "family": "daycare-year-end-statement-generator"
+    },
+    "4652840896": {
+      "family": "kids-wedding-activity-book",
+      "edition": "Standard"
+    },
+    "4652847869": {
+      "family": "kids-wedding-activity-book",
+      "edition": "Deluxe"
+    },
+    "4652849797": {
+      "family": "quilt-coloring-book",
+      "edition": "Standard"
+    },
+    "4652844434": {
+      "family": "quilt-coloring-book",
+      "edition": "Deluxe Quilt Coloring Studio"
+    },
+    "4652845788": {
+      "family": "wedding-planner",
+      "edition": "Standard"
+    },
+    "4652846298": {
+      "family": "wedding-planner",
+      "edition": "Deluxe"
+    },
+    "4652851851": {
+      "family": "constable-may-mysteries",
+      "edition": "The Last Guest at Blackwood Manor"
+    },
+    "4652882363": {
+      "family": "constable-may-mysteries",
+      "edition": "Death at the Glass Pier"
+    },
+    "4652887565": {
+      "family": "constable-may-mysteries",
+      "edition": "Murder on the Night Mail"
+    },
+    "4652888163": {
+      "family": "constable-may-mysteries",
+      "edition": "3 Game Date Night Bundle"
+    },
+    "4652846724": {
+      "family": "wedding-venue-comparison-spreadsheet"
+    },
+    "4652847248": {
+      "family": "quilt-project-planner"
+    },
+    "4652847536": {
+      "family": "dead-air-murder-mystery",
+      "edition": "Standard, 6 players"
+    },
+    "4652853909": {
+      "family": "dead-air-murder-mystery",
+      "edition": "Deluxe, 6 to 8 players"
+    },
+    "4652848926": {
+      "family": "family-emergency-binder",
+      "edition": "Standard"
+    },
+    "4652849380": {
+      "family": "family-emergency-binder",
+      "edition": "Deluxe Fillable"
+    },
+    "4652856149": {
+      "family": "kids-restaurant-activities",
+      "edition": "Standard"
+    },
+    "4652850826": {
+      "family": "kids-restaurant-activities",
+      "edition": "Deluxe"
+    },
+    "4652857381": {
+      "family": "classroom-valentine-coloring-cards",
+      "edition": "Standard, 24 cards"
+    },
+    "4652852014": {
+      "family": "classroom-valentine-coloring-cards",
+      "edition": "Deluxe, 48 messages"
+    },
+    "4652852794": {
+      "family": "debt-payoff-coloring-challenge",
+      "edition": "Standard"
+    },
+    "4652858977": {
+      "family": "debt-payoff-coloring-challenge",
+      "edition": "Deluxe"
+    },
+    "4652859791": {
+      "family": "scripture-coloring-book",
+      "edition": "Standard, 14 days"
+    },
+    "4652860193": {
+      "family": "scripture-coloring-book",
+      "edition": "Deluxe, 31 days"
+    },
+    "4652861075": {
+      "family": "kids-road-trip-survival-kit",
+      "edition": "Standard"
+    },
+    "4652855704": {
+      "family": "kids-road-trip-survival-kit",
+      "edition": "Deluxe"
+    },
+    "4652887570": {
+      "family": "camping-escape-room",
+      "edition": "Standard"
+    },
+    "4652888190": {
+      "family": "camping-escape-room",
+      "edition": "Deluxe"
+    },
+    "4652893817": {
+      "family": "camping-escape-room",
+      "edition": "Five Adventures"
+    },
+    "4652893823": {
+      "family": "camping-escape-room",
+      "edition": "Campground License"
+    },
+    "4652900945": {
+      "family": "quilt-retreat-mystery",
+      "edition": "Standard"
+    },
+    "4652894850": {
+      "family": "quilt-retreat-mystery",
+      "edition": "Deluxe"
+    },
+    "4652895332": {
+      "family": "quilt-retreat-mystery",
+      "edition": "Quilt Shop License"
+    },
+    "4652900659": {
+      "family": "quilt-retreat-mystery",
+      "edition": "Retreat Collection"
+    },
+    "4652896166": {
+      "family": "surprise-trip-reveal",
+      "edition": "Standard"
+    },
+    "4652896284": {
+      "family": "surprise-trip-reveal",
+      "edition": "Interactive"
+    },
+    "4652901779": {
+      "family": "surprise-trip-reveal",
+      "edition": "Vacation Collection"
+    }
+  },
+  "category_redirects": {
+    "/shop/games/": "/shop/party-mystery-games/",
+    "/shop/coloring/": "/shop/coloring-books/",
+    "/shop/templates/": "/shop/templates-organizers/",
+    "/shop/planners/": "/shop/",
+    "/shop/printables/": "/shop/"
+  },
+  "category_rules": [
+    [
+      "sewing-quilting",
+      "\\bquilts?\\b|\\bquilting\\b|\\bsewing\\b"
+    ],
+    [
+      "wedding",
+      "\\bwedding\\b|\\bbridal\\b"
+    ],
+    [
+      "faith-devotional",
+      "\\bscripture\\b|\\bbible\\b|devotional|\\bprayer\\b|\\bchristian\\b"
+    ],
+    [
+      "money-budget",
+      "\\bbudget\\b|debt payoff|\\bsavings\\b|paycheck"
+    ],
+    [
+      "party-mystery-games",
+      "murder mystery|escape room|party game|dinner party|detective|\\bmystery\\b|surprise trip"
+    ],
+    [
+      "kids-family",
+      "\\bkids?\\b|\\bchildren\\b|classroom|family game|road[ -]trip|restaurant activity"
+    ],
+    [
+      "coloring-books",
+      "\\bcolou?ring\\b"
+    ],
+    [
+      "templates-organizers",
+      "spreadsheet|\\bexcel\\b|\\bxlsx\\b|google sheets|\\btemplates?\\b|generator|\\bbinder\\b|organi[sz]er|invoice|receipts?"
+    ],
+    [
+      "party-mystery-games",
+      "\\bgames?\\b|puzzles?|trivia"
+    ]
+  ]
+}

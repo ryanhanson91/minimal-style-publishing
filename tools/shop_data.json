@@ -1,29 +1,44 @@
 {
   "categories": [
     {
-      "slug": "planners",
-      "name": "Planners & Organizers",
-      "description": "Digital planners and organizers for budgets, records and everyday tasks."
+      "slug": "party-mystery-games",
+      "name": "Party & Mystery Games",
+      "description": "Murder mysteries, escape rooms and party games to play with friends, family or a date."
     },
     {
-      "slug": "printables",
-      "name": "Printables & Activity Books",
-      "description": "Printable activity books, coloring pages and other printables."
+      "slug": "wedding",
+      "name": "Wedding",
+      "description": "Wedding planners, a venue comparison spreadsheet and activity books for young wedding guests."
     },
     {
-      "slug": "coloring",
-      "name": "Coloring",
-      "description": "Coloring books, coloring pages and coloring trackers."
+      "slug": "kids-family",
+      "name": "Kids & Family Activities",
+      "description": "Printable activities for kids, road trips, restaurants and family game nights."
     },
     {
-      "slug": "games",
-      "name": "Games",
-      "description": "Downloadable games for friends and family."
+      "slug": "coloring-books",
+      "name": "Coloring Books",
+      "description": "Printable coloring books, coloring cards and coloring challenges."
     },
     {
-      "slug": "templates",
-      "name": "Templates",
-      "description": "Digital templates and ready-to-use business tools."
+      "slug": "faith-devotional",
+      "name": "Faith & Devotional",
+      "description": "Scripture coloring and reflection pages."
+    },
+    {
+      "slug": "money-budget",
+      "name": "Money & Budget",
+      "description": "Budget planners and debt payoff trackers."
+    },
+    {
+      "slug": "sewing-quilting",
+      "name": "Sewing & Quilting",
+      "description": "Quilt coloring, quilt project planning and a quilt retreat mystery game."
+    },
+    {
+      "slug": "templates-organizers",
+      "name": "Templates & Organizers",
+      "description": "Spreadsheets, record-keeping tools and household organizers."
     }
   ],
   "products": [
@@ -69,7 +84,8 @@
         "/planners/paycheck-budget-planner/"
       ],
       "etsy_content_hash": "f3ea026878873a28fc8e",
-      "etsy_title_hash": "70bddf8cb304baa2a4ec"
+      "etsy_title_hash": "70bddf8cb304baa2a4ec",
+      "family": "paycheck-budget-planner"
     },
     {
       "etsy_id": "4652837282",
@@ -103,7 +119,8 @@
       "steps": [],
       "facts": [],
       "slug": "camera-roll-court-party-game",
-      "category": "games"
+      "category": "games",
+      "family": "camera-roll-court-party-game"
     },
     {
       "etsy_id": "4652846233",
@@ -124,6 +141,10 @@
         {
           "source": "https://i.etsystatic.com/69943418/r/il/0f949a/9184241927/il_fullxfull.9184241927_3zz4.jpg",
           "alt": "Daycare Year-End Statement Generator, image 3"
+        },
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/40eaf3/9184241929/il_fullxfull.9184241929_9bgs.jpg",
+          "alt": "Daycare Year-End Statement Generator, image 4"
         }
       ],
       "format": "Digital download",
@@ -141,7 +162,8 @@
       "steps": [],
       "facts": [],
       "slug": "daycare-year-end-statement-generator",
-      "category": "planners"
+      "category": "planners",
+      "family": "daycare-year-end-statement-generator"
     },
     {
       "etsy_id": "4652840896",
@@ -175,7 +197,9 @@
       "steps": [],
       "facts": [],
       "slug": "kids-wedding-activity-book",
-      "category": "printables"
+      "category": "printables",
+      "family": "kids-wedding-activity-book",
+      "edition": "Standard"
     },
     {
       "etsy_id": "4652847869",
@@ -209,7 +233,9 @@
       "steps": [],
       "facts": [],
       "slug": "deluxe-kids-wedding-activity-book-with-personalized-cover-tool",
-      "category": "printables"
+      "category": "printables",
+      "family": "kids-wedding-activity-book",
+      "edition": "Deluxe"
     },
     {
       "etsy_id": "4652849797",
@@ -242,7 +268,9 @@
       "steps": [],
       "facts": [],
       "slug": "100-beautiful-quilts-coloring-book",
-      "category": "coloring"
+      "category": "coloring",
+      "family": "quilt-coloring-book",
+      "edition": "Standard"
     },
     {
       "etsy_id": "4652844434",
@@ -275,7 +303,9 @@
       "steps": [],
       "facts": [],
       "slug": "deluxe-quilt-coloring-studio-for-mac-and-windows",
-      "category": "coloring"
+      "category": "coloring",
+      "family": "quilt-coloring-book",
+      "edition": "Deluxe Quilt Coloring Studio"
     },
     {
       "etsy_id": "4652845788",
@@ -308,7 +338,9 @@
       "steps": [],
       "facts": [],
       "slug": "wedding-budget-and-seating-planner-app",
-      "category": "planners"
+      "category": "planners",
+      "family": "wedding-planner",
+      "edition": "Standard"
     },
     {
       "etsy_id": "4652851851",
@@ -329,6 +361,10 @@
         {
           "source": "https://i.etsystatic.com/69943418/r/il/6a9f91/9136485344/il_fullxfull.9136485344_gb7q.jpg",
           "alt": "Murder Mystery for Two, image 3"
+        },
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/80ecfd/9184285679/il_fullxfull.9184285679_lu3q.jpg",
+          "alt": "Murder Mystery for Two, image 4"
         }
       ],
       "format": "Digital download",
@@ -348,7 +384,9 @@
       "steps": [],
       "facts": [],
       "slug": "murder-mystery-for-two",
-      "category": "games"
+      "category": "games",
+      "family": "constable-may-mysteries",
+      "edition": "The Last Guest at Blackwood Manor"
     },
     {
       "etsy_id": "4652846298",
@@ -381,7 +419,9 @@
       "steps": [],
       "facts": [],
       "slug": "deluxe-wedding-planner-app",
-      "category": "planners"
+      "category": "planners",
+      "family": "wedding-planner",
+      "edition": "Deluxe"
     },
     {
       "etsy_id": "4652846724",
@@ -402,6 +442,10 @@
         {
           "source": "https://i.etsystatic.com/69943418/r/il/d9f301/9136490836/il_fullxfull.9136490836_d3k5.jpg",
           "alt": "Wedding Venue Comparison Spreadsheet for Excel, image 3"
+        },
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/8b483c/9136490838/il_fullxfull.9136490838_4434.jpg",
+          "alt": "Wedding Venue Comparison Spreadsheet for Excel, image 4"
         }
       ],
       "format": "Digital download",
@@ -421,7 +465,8 @@
       "steps": [],
       "facts": [],
       "slug": "wedding-venue-comparison-spreadsheet-for-excel",
-      "category": "templates"
+      "category": "templates",
+      "family": "wedding-venue-comparison-spreadsheet"
     },
     {
       "etsy_id": "4652847248",
@@ -442,6 +487,10 @@
         {
           "source": "https://i.etsystatic.com/69943418/r/il/26fb7e/9184295693/il_fullxfull.9184295693_a7k2.jpg",
           "alt": "Quilt Project Planner and 12-Month UFO Challenge, image 3"
+        },
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/cbc03e/9184295701/il_fullxfull.9184295701_lg4y.jpg",
+          "alt": "Quilt Project Planner and 12-Month UFO Challenge, image 4"
         }
       ],
       "format": "Digital download",
@@ -461,7 +510,8 @@
       "steps": [],
       "facts": [],
       "slug": "quilt-project-planner-and-12-month-ufo-challenge",
-      "category": "planners"
+      "category": "planners",
+      "family": "quilt-project-planner"
     },
     {
       "etsy_id": "4652847536",
@@ -495,7 +545,9 @@
       "steps": [],
       "facts": [],
       "slug": "dead-air-murder-mystery-dinner-party-for-6-players",
-      "category": "games"
+      "category": "games",
+      "family": "dead-air-murder-mystery",
+      "edition": "Standard, 6 players"
     },
     {
       "etsy_id": "4652853909",
@@ -529,7 +581,9 @@
       "steps": [],
       "facts": [],
       "slug": "dead-air-deluxe-murder-mystery-dinner-party-for-6-to-8-players",
-      "category": "games"
+      "category": "games",
+      "family": "dead-air-murder-mystery",
+      "edition": "Deluxe, 6 to 8 players"
     },
     {
       "etsy_id": "4652848926",
@@ -562,7 +616,9 @@
       "steps": [],
       "facts": [],
       "slug": "printable-family-emergency-binder",
-      "category": "printables"
+      "category": "printables",
+      "family": "family-emergency-binder",
+      "edition": "Standard"
     },
     {
       "etsy_id": "4652849380",
@@ -595,7 +651,9 @@
       "steps": [],
       "facts": [],
       "slug": "deluxe-fillable-family-emergency-binder",
-      "category": "printables"
+      "category": "printables",
+      "family": "family-emergency-binder",
+      "edition": "Deluxe Fillable"
     },
     {
       "etsy_id": "4652856149",
@@ -628,7 +686,9 @@
       "steps": [],
       "facts": [],
       "slug": "kids-restaurant-activity-sheets",
-      "category": "printables"
+      "category": "printables",
+      "family": "kids-restaurant-activities",
+      "edition": "Standard"
     },
     {
       "etsy_id": "4652850826",
@@ -661,7 +721,9 @@
       "steps": [],
       "facts": [],
       "slug": "deluxe-kids-restaurant-activity-bundle",
-      "category": "printables"
+      "category": "printables",
+      "family": "kids-restaurant-activities",
+      "edition": "Deluxe"
     },
     {
       "etsy_id": "4652857381",
@@ -694,7 +756,9 @@
       "steps": [],
       "facts": [],
       "slug": "24-classroom-valentine-coloring-cards",
-      "category": "printables"
+      "category": "printables",
+      "family": "classroom-valentine-coloring-cards",
+      "edition": "Standard, 24 cards"
     },
     {
       "etsy_id": "4652852014",
@@ -727,7 +791,9 @@
       "steps": [],
       "facts": [],
       "slug": "deluxe-classroom-valentine-coloring-cards",
-      "category": "printables"
+      "category": "printables",
+      "family": "classroom-valentine-coloring-cards",
+      "edition": "Deluxe, 48 messages"
     },
     {
       "etsy_id": "4652852794",
@@ -760,7 +826,9 @@
       "steps": [],
       "facts": [],
       "slug": "debt-payoff-coloring-challenge",
-      "category": "coloring"
+      "category": "coloring",
+      "family": "debt-payoff-coloring-challenge",
+      "edition": "Standard"
     },
     {
       "etsy_id": "4652858977",
@@ -793,7 +861,9 @@
       "steps": [],
       "facts": [],
       "slug": "deluxe-debt-payoff-coloring-challenge",
-      "category": "coloring"
+      "category": "coloring",
+      "family": "debt-payoff-coloring-challenge",
+      "edition": "Deluxe"
     },
     {
       "etsy_id": "4652859791",
@@ -826,7 +896,9 @@
       "steps": [],
       "facts": [],
       "slug": "14-day-scripture-coloring-book",
-      "category": "coloring"
+      "category": "coloring",
+      "family": "scripture-coloring-book",
+      "edition": "Standard, 14 days"
     },
     {
       "etsy_id": "4652860193",
@@ -859,7 +931,9 @@
       "steps": [],
       "facts": [],
       "slug": "deluxe-31-day-scripture-coloring-book",
-      "category": "coloring"
+      "category": "coloring",
+      "family": "scripture-coloring-book",
+      "edition": "Deluxe, 31 days"
     },
     {
       "etsy_id": "4652861075",
@@ -892,7 +966,9 @@
       "steps": [],
       "facts": [],
       "slug": "kids-road-trip-survival-kit",
-      "category": "printables"
+      "category": "printables",
+      "family": "kids-road-trip-survival-kit",
+      "edition": "Standard"
     },
     {
       "etsy_id": "4652855704",
@@ -925,7 +1001,9 @@
       "steps": [],
       "facts": [],
       "slug": "deluxe-kids-road-trip-survival-kit",
-      "category": "printables"
+      "category": "printables",
+      "family": "kids-road-trip-survival-kit",
+      "edition": "Deluxe"
     },
     {
       "etsy_id": "4652882363",
@@ -946,6 +1024,10 @@
         {
           "source": "https://i.etsystatic.com/69943418/r/il/6d0071/9136730472/il_fullxfull.9136730472_qxaq.jpg",
           "alt": "Murder Mystery for Two, image 3"
+        },
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/f520a3/9136730458/il_fullxfull.9136730458_67bf.jpg",
+          "alt": "Murder Mystery for Two, image 4"
         }
       ],
       "format": "Digital download",
@@ -966,7 +1048,9 @@
       "steps": [],
       "facts": [],
       "slug": "murder-mystery-for-two-4652882363",
-      "category": "games"
+      "category": "games",
+      "family": "constable-may-mysteries",
+      "edition": "Death at the Glass Pier"
     },
     {
       "etsy_id": "4652887565",
@@ -987,6 +1071,10 @@
         {
           "source": "https://i.etsystatic.com/69943418/r/il/e9a6d3/9184570335/il_fullxfull.9184570335_t0n4.jpg",
           "alt": "Murder on the Night Mail, image 3"
+        },
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/b56e5b/9184570339/il_fullxfull.9184570339_muwv.jpg",
+          "alt": "Murder on the Night Mail, image 4"
         }
       ],
       "format": "Digital download",
@@ -1006,7 +1094,9 @@
       "steps": [],
       "facts": [],
       "slug": "murder-on-the-night-mail",
-      "category": "games"
+      "category": "games",
+      "family": "constable-may-mysteries",
+      "edition": "Murder on the Night Mail"
     },
     {
       "etsy_id": "4652888163",
@@ -1027,6 +1117,10 @@
         {
           "source": "https://i.etsystatic.com/69943418/r/il/27a49c/9184575637/il_fullxfull.9184575637_nol3.jpg",
           "alt": "Murder Mystery for Two, image 3"
+        },
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/d62ac5/9136776562/il_fullxfull.9136776562_758i.jpg",
+          "alt": "Murder Mystery for Two, image 4"
         }
       ],
       "format": "Digital download",
@@ -1048,7 +1142,9 @@
       "steps": [],
       "facts": [],
       "slug": "murder-mystery-for-two-4652888163",
-      "category": "games"
+      "category": "games",
+      "family": "constable-may-mysteries",
+      "edition": "3 Game Date Night Bundle"
     },
     {
       "etsy_id": "4652887570",
@@ -1069,6 +1165,10 @@
         {
           "source": "https://i.etsystatic.com/69943418/r/il/b0edd7/9136819040/il_fullxfull.9136819040_aws9.jpg",
           "alt": "Camping Escape Room, image 3"
+        },
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/8cae08/9184618651/il_fullxfull.9184618651_1yob.jpg",
+          "alt": "Camping Escape Room, image 4"
         }
       ],
       "format": "Digital download",
@@ -1088,7 +1188,9 @@
       "steps": [],
       "facts": [],
       "slug": "camping-escape-room",
-      "category": "games"
+      "category": "games",
+      "family": "camping-escape-room",
+      "edition": "Standard"
     },
     {
       "etsy_id": "4652888190",
@@ -1109,6 +1211,10 @@
         {
           "source": "https://i.etsystatic.com/69943418/r/il/ffeb22/9184624275/il_fullxfull.9184624275_o41d.jpg",
           "alt": "Camping Escape Room, image 3"
+        },
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/e18a6b/9184624277/il_fullxfull.9184624277_aq7s.jpg",
+          "alt": "Camping Escape Room, image 4"
         }
       ],
       "format": "Digital download",
@@ -1128,7 +1234,9 @@
       "steps": [],
       "facts": [],
       "slug": "camping-escape-room-4652888190",
-      "category": "games"
+      "category": "games",
+      "family": "camping-escape-room",
+      "edition": "Deluxe"
     },
     {
       "etsy_id": "4652893817",
@@ -1149,6 +1257,10 @@
         {
           "source": "https://i.etsystatic.com/69943418/r/il/f9d883/9136824578/il_fullxfull.9136824578_4ohd.jpg",
           "alt": "Camping Escape Room, image 3"
+        },
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/711ba8/9136824580/il_fullxfull.9136824580_iesb.jpg",
+          "alt": "Camping Escape Room, image 4"
         }
       ],
       "format": "Digital download",
@@ -1168,7 +1280,9 @@
       "steps": [],
       "facts": [],
       "slug": "camping-escape-room-4652893817",
-      "category": "games"
+      "category": "games",
+      "family": "camping-escape-room",
+      "edition": "Five Adventures"
     },
     {
       "etsy_id": "4652893823",
@@ -1189,6 +1303,10 @@
         {
           "source": "https://i.etsystatic.com/69943418/r/il/c474c9/9184624279/il_fullxfull.9184624279_q0eo.jpg",
           "alt": "Camping Escape Room, image 3"
+        },
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/6873a6/9136824558/il_fullxfull.9136824558_ry4t.jpg",
+          "alt": "Camping Escape Room, image 4"
         }
       ],
       "format": "Digital download",
@@ -1208,7 +1326,9 @@
       "steps": [],
       "facts": [],
       "slug": "camping-escape-room-4652893823",
-      "category": "games"
+      "category": "games",
+      "family": "camping-escape-room",
+      "edition": "Campground License"
     },
     {
       "etsy_id": "4652894850",
@@ -1229,6 +1349,10 @@
         {
           "source": "https://i.etsystatic.com/69943418/r/il/869aa9/9136878650/il_fullxfull.9136878650_cpy5.jpg",
           "alt": "Quilt Retreat Mystery, image 3"
+        },
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/2aec9d/9136878652/il_fullxfull.9136878652_99f8.jpg",
+          "alt": "Quilt Retreat Mystery, image 4"
         }
       ],
       "format": "Digital download",
@@ -1248,7 +1372,9 @@
       "steps": [],
       "facts": [],
       "slug": "quilt-retreat-mystery",
-      "category": "games"
+      "category": "games",
+      "family": "quilt-retreat-mystery",
+      "edition": "Deluxe"
     },
     {
       "etsy_id": "4652900659",
@@ -1269,6 +1395,10 @@
         {
           "source": "https://i.etsystatic.com/69943418/r/il/e72ae0/9136878480/il_fullxfull.9136878480_s7he.jpg",
           "alt": "Quilt Retreat Mystery, image 3"
+        },
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/353386/9184677807/il_fullxfull.9184677807_fhfg.jpg",
+          "alt": "Quilt Retreat Mystery, image 4"
         }
       ],
       "format": "Digital download",
@@ -1288,7 +1418,9 @@
       "steps": [],
       "facts": [],
       "slug": "quilt-retreat-mystery-4652900659",
-      "category": "games"
+      "category": "games",
+      "family": "quilt-retreat-mystery",
+      "edition": "Retreat Collection"
     },
     {
       "etsy_id": "4652900945",
@@ -1309,6 +1441,10 @@
         {
           "source": "https://i.etsystatic.com/69943418/r/il/cd253f/9184677983/il_fullxfull.9184677983_bnz1.jpg",
           "alt": "Quilt Retreat Mystery, image 3"
+        },
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/f08043/9136878644/il_fullxfull.9136878644_bwes.jpg",
+          "alt": "Quilt Retreat Mystery, image 4"
         }
       ],
       "format": "Digital download",
@@ -1328,7 +1464,9 @@
       "steps": [],
       "facts": [],
       "slug": "quilt-retreat-mystery-4652900945",
-      "category": "games"
+      "category": "games",
+      "family": "quilt-retreat-mystery",
+      "edition": "Standard"
     },
     {
       "etsy_id": "4652895332",
@@ -1349,6 +1487,10 @@
         {
           "source": "https://i.etsystatic.com/69943418/r/il/71af6d/9136878522/il_fullxfull.9136878522_ocmj.jpg",
           "alt": "Quilt Retreat Mystery, image 3"
+        },
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/96c1e7/9136878518/il_fullxfull.9136878518_l9l2.jpg",
+          "alt": "Quilt Retreat Mystery, image 4"
         }
       ],
       "format": "Digital download",
@@ -1368,7 +1510,9 @@
       "steps": [],
       "facts": [],
       "slug": "quilt-retreat-mystery-4652895332",
-      "category": "games"
+      "category": "games",
+      "family": "quilt-retreat-mystery",
+      "edition": "Quilt Shop License"
     },
     {
       "etsy_id": "4652901779",
@@ -1389,6 +1533,10 @@
         {
           "source": "https://i.etsystatic.com/69943418/r/il/0224f4/9184688031/il_fullxfull.9184688031_3j88.jpg",
           "alt": "Surprise Trip Reveal, image 3"
+        },
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/766538/9136888844/il_fullxfull.9136888844_fhs6.jpg",
+          "alt": "Surprise Trip Reveal, image 4"
         }
       ],
       "format": "Digital download",
@@ -1408,7 +1556,9 @@
       "steps": [],
       "facts": [],
       "slug": "surprise-trip-reveal",
-      "category": "games"
+      "category": "games",
+      "family": "surprise-trip-reveal",
+      "edition": "Vacation Collection"
     },
     {
       "etsy_id": "4652896166",
@@ -1429,6 +1579,10 @@
         {
           "source": "https://i.etsystatic.com/69943418/r/il/212847/9136888868/il_fullxfull.9136888868_hgv4.jpg",
           "alt": "Surprise Trip Reveal, image 3"
+        },
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/775316/9184688065/il_fullxfull.9184688065_qkod.jpg",
+          "alt": "Surprise Trip Reveal, image 4"
         }
       ],
       "format": "Digital download",
@@ -1448,7 +1602,9 @@
       "steps": [],
       "facts": [],
       "slug": "surprise-trip-reveal-4652896166",
-      "category": "games"
+      "category": "games",
+      "family": "surprise-trip-reveal",
+      "edition": "Standard"
     },
     {
       "etsy_id": "4652896284",
@@ -1469,6 +1625,10 @@
         {
           "source": "https://i.etsystatic.com/69943418/r/il/01508f/9184688011/il_fullxfull.9184688011_r782.jpg",
           "alt": "Surprise Trip Reveal, image 3"
+        },
+        {
+          "source": "https://i.etsystatic.com/69943418/r/il/c7fbdd/9184688017/il_fullxfull.9184688017_esft.jpg",
+          "alt": "Surprise Trip Reveal, image 4"
         }
       ],
       "format": "Digital download",
@@ -1488,7 +1648,9 @@
       "steps": [],
       "facts": [],
       "slug": "surprise-trip-reveal-4652896284",
-      "category": "games"
+      "category": "games",
+      "family": "surprise-trip-reveal",
+      "edition": "Interactive"
     }
   ]
 }
