@@ -165,6 +165,24 @@
         "party-mystery-games",
         "kids-family"
       ]
+    },
+    "2027-savings-challenge-book": {
+      "name": "2027 Savings Challenge Book",
+      "categories": [
+        "money-budget"
+      ]
+    },
+    "debt-payoff-calculator": {
+      "name": "Debt Payoff Calculator",
+      "categories": [
+        "money-budget"
+      ]
+    },
+    "biweekly-budget-calendar": {
+      "name": "Biweekly Budget Calendar",
+      "categories": [
+        "money-budget"
+      ]
     }
   },
   "listings": {
@@ -322,6 +340,15 @@
     "4652901779": {
       "family": "surprise-trip-reveal",
       "edition": "Vacation Collection"
+    },
+    "4653047391": {
+      "family": "2027-savings-challenge-book"
+    },
+    "4653047397": {
+      "family": "debt-payoff-calculator"
+    },
+    "4653047399": {
+      "family": "biweekly-budget-calendar"
     }
   },
   "category_redirects": {
