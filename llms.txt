@@ -79,6 +79,15 @@ The studio site lists each game and app, whether it is live on the App Store or 
 - [Plead the Pic: Party Game](https://minimalstylepublishing.com/apps/plead-the-pic/): A pass-the-phone courtroom party game. Pick a harmless photo, then convince your friends it proves your innocence in 20 seconds. Status: Coming soon.
   - Privacy: https://minimalstylepublishing.com/apps/plead-the-pic/privacy/
   - Support: https://minimalstylepublishing.com/apps/plead-the-pic/support/
+- [The Stash Heist](https://minimalstylepublishing.com/apps/the-stash-heist/): A prize quilt has vanished. Four suspects have keys. One of them has a very expensive alibi. Status: Coming soon.
+  - Privacy: https://minimalstylepublishing.com/apps/the-stash-heist/privacy/
+  - Support: https://minimalstylepublishing.com/apps/the-stash-heist/support/
+- [Destination Classified](https://minimalstylepublishing.com/apps/destination-classified/): Three missing bags. One secret trip. Put your family on the departures board. Status: Coming soon.
+  - Privacy: https://minimalstylepublishing.com/apps/destination-classified/privacy/
+  - Support: https://minimalstylepublishing.com/apps/destination-classified/support/
+- [Camp Static](https://minimalstylepublishing.com/apps/camp-static/): A radio call from a tower that vanished thirty years ago. Two voices. Only one ranger. Status: Coming soon.
+  - Privacy: https://minimalstylepublishing.com/apps/camp-static/privacy/
+  - Support: https://minimalstylepublishing.com/apps/camp-static/support/
 - [Tidebound: Island Survival](https://minimalstylepublishing.com/apps/tidebound/): A 3D shipwreck survival story: craft, fish, solve the island's puzzles, and earn the trust of the Ora village. Status: Coming soon.
 - [Crooked Town: Who's Lying?](https://minimalstylepublishing.com/apps/crooked-town/): Everyone in Crooked Town follows a secret rule. Work it out, and you can walk out rich. Status: Coming soon.
   - Privacy: https://minimalstylepublishing.com/apps/crooked-town/privacy/
