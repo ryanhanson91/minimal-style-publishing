@@ -13,7 +13,11 @@ updates changed ones and sets listings that are no longer active to
 "active": false (their pages redirect to /shop/). Descriptions are taken only
 from the listing text, with contact details removed. Existing slugs and
 categories stay stable; change a category by hand in tools/shop_data.json and
-later syncs will keep it. Images are downloaded into memory and saved only as
+later syncs will keep it. Every listing image is stored. Listings are grouped
+into product families: tools/shop_families.json can pin a listing to a family
+and name its edition; otherwise a new listing joins the family with the most
+similar titles, or starts a new family in categories chosen by keyword rules.
+New families are added to tools/shop_families.json. Images are downloaded into memory and saved only as
 resized copies. Nothing is written if the API returns an incomplete result.
 This script does not commit or push.
 """
@@ -298,8 +302,6 @@ def make_entry(listing, old, data, used_slugs):
     image_entries = []
     name = title.split(",")[0].strip() or title
     for im in images:
-        if len(image_entries) >= 3:
-            break
         source = im.get("url_fullxfull") or im.get("url_570xN")
         if not source:
             continue
@@ -429,12 +431,18 @@ def main():
             # A returning listing reactivates its original page.
             if shop.product_path(p) in p.get("redirects", []):
                 p["redirects"].remove(shop.product_path(p))
+    # Group listings into product families (overrides in tools/shop_families.json
+    # win; otherwise title/summary similarity decides) and remember the result.
+    import shop_family
+    config = shop_family.load_config()
+    shop_family.assign_families(data, config)
     shop.validate(data)
     if args.dry_run:
         print(json.dumps(data, ensure_ascii=False, indent=2))
     else:
         shop.download_images(data)
         shop.save_data(data)
+        shop_family.save_config(config)
         subprocess.run([sys.executable, str(ROOT / "tools" / "shop.py")], cwd=str(ROOT), check=True)
         cleanup_images(data)
     print("Etsy sync: %d active listings, %d added, %d updated, %d deactivated, %d skipped."

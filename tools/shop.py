@@ -85,8 +85,11 @@ def active(data):
 
 
 def categories(data):
-    used = {p["category"] for p in active(data)}
-    return [c for c in data["categories"] if c["slug"] in used]
+    """Shopper categories that contain at least one active product family."""
+    import shop_render
+    config = shop_render.prepare(data)
+    fams = shop_render.family_groups(data, config)
+    return shop_render.used_categories(config, fams)
 
 
 def product_path(p):
@@ -140,8 +143,10 @@ def validate(data):
             raise ValueError("Invalid or duplicate product slug: %r" % p["slug"])
         ids.add(pid)
         slugs.add(p["slug"])
-        if p["category"] not in cats:
-            raise ValueError("Unknown category %r for %s" % (p["category"], pid))
+        # "category" records where the listing's original page lived; it only
+        # has to be a slug now that pages are organised by product family.
+        if not SLUG.match(p["category"]):
+            raise ValueError("Invalid category %r for %s" % (p["category"], pid))
         u = urlsplit(p["url"])
         m = re.match(r"^/listing/(\d+)(?:/.*)?$", u.path)
         if u.scheme != "https" or u.netloc not in ("www.etsy.com", "etsy.com") or not m or m.group(1) != pid:
@@ -172,7 +177,7 @@ def validate(data):
             if old == "/shop/" or old.startswith(protected):
                 raise ValueError("Protected redirect path: %s" % old)
             redirects.add(old)
-    generated = {"/shop/"} | {category_path(c) for c in categories(data)} | {product_path(p) for p in active(data)}
+    generated = set(page_paths(data))
     if redirects & generated:
         raise ValueError("Redirect conflicts with a live page: %s" % sorted(redirects & generated))
     text = json.dumps(data, ensure_ascii=False).lower()
@@ -287,7 +292,7 @@ def page(title, desc, path, body, structured, image=None, listing=""):
 <link rel="preload" href="/assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/style.css?v=%(css)s">
-<link rel="stylesheet" href="/assets/shop.css?v=1">
+<link rel="stylesheet" href="/assets/shop.css?v=2">
 <link rel="alternate" type="application/rss+xml" title="Minimal Style Publishing Blog" href="%(site)s/blog/rss.xml">
 %(ld)s%(ga)s
 </head>
@@ -508,22 +513,18 @@ def md(text):
 
 
 def llms_lines(data=None):
+    import shop_render
     data = data or load()
-    lines = ["## Shop", "",
-             "- [Shop](%s/shop/): printable and digital goods sold in the MinStylePub shop on Etsy: %s" % (SITE, ETSY_SHOP)]
-    for c in categories(data):
-        lines.append("- [%s](%s%s): %s" % (md(c["name"]), SITE, category_path(c), md(c["description"])))
-        for p in active(data):
-            if p["category"] == c["slug"]:
-                price = price_label(p)
-                lines.append("  - [%s](%s%s): %s%s Buy on Etsy: %s" % (
-                    md(display_name(p)), SITE, product_path(p), md(p["summary"]),
-                    (" Price: %s." % price) if price else "", p["url"]))
-    return lines + [""]
+    config = shop_render.prepare(data)
+    return shop_render.llms_lines(data, config, shop_render.family_groups(data, config))
 
 
 def page_paths(data):
-    return ["/shop/"] + [category_path(c) for c in categories(data)] + [product_path(p) for p in active(data)]
+    import shop_render
+    config = shop_render.prepare(data)
+    fams = shop_render.family_groups(data, config)
+    return (["/shop/"] + [category_path(c) for c in shop_render.used_categories(config, fams)]
+            + [f["path"] for f in fams])
 
 
 def read(path):
@@ -588,7 +589,7 @@ def update_home(text, data=None):
 </div>
 </section>""" % img(p).replace('alt="%s"' % esc(p["images"][0]["alt"]), 'alt=""')
     text = HOME.sub(lambda _: block, text, count=1)
-    link = '<link rel="stylesheet" href="/assets/shop.css?v=1">'
+    link = '<link rel="stylesheet" href="/assets/shop.css?v=2">'
     if "/assets/shop.css" not in text:
         if '<link rel="stylesheet" href="/assets/planners.css?v=1">' in text:
             text = text.replace('<link rel="stylesheet" href="/assets/planners.css?v=1">', link)
@@ -633,27 +634,66 @@ def upsert(data, entries):
     return data
 
 
+def listing_target(p, data, fams_by_listing, fams_by_key):
+    """Where an old listing URL should go: its family page (edition anchor)."""
+    fam = fams_by_listing.get(p["etsy_id"])
+    if fam:
+        return fam["path"] + "#edition-" + p["etsy_id"]
+    key = p.get("family")
+    fam = fams_by_key.get(key)
+    if fam:
+        return fam["path"]
+    return "/shop/"
+
+
 def build(data=None):
+    import shop_render
     data = data or load()
+    config = shop_render.prepare(data, persist=True)
     validate(data)
+    if DATA.read_text(encoding="utf-8") != json.dumps(data, ensure_ascii=False, indent=2) + "\n":
+        save_data(data)
     download_images(data)
-    outputs = {"/shop/": hub(data)}
-    for c in categories(data):
-        outputs[category_path(c)] = category_page(c, data)
-    products = active(data)
-    by_id = {p["etsy_id"]: p for p in products}
-    for p in products:
-        outputs[product_path(p)] = product_page(p, data)
+    fams = shop_render.family_groups(data, config)
+    images = {}
+    for f in fams:
+        images[f["key"]] = shop_render.family_image(f, config, write=True)
+    outputs = {"/shop/": shop_render.hub(data, config, fams, images)}
+    cats = shop_render.used_categories(config, fams)
+    for c in cats:
+        outputs[category_path(c)] = shop_render.category_page(c, data, config, fams, images)
+    for f in fams:
+        outputs[f["path"]] = shop_render.family_page(f, data, config, fams, images)
+    fams_by_listing = shop_render.family_for_listing(fams)
+    fams_by_key = {f["key"]: f for f in fams}
+    by_id = {p["etsy_id"]: p for p in data["products"]}
     previous = generated_files(data)
     redirects = {}
     for p in data["products"]:
-        target = product_path(p) if p.get("active", True) else "/shop/"
+        target = listing_target(p, data, fams_by_listing, fams_by_key)
         for old in p.get("redirects", []):
             redirects[old] = (target, p["etsy_id"])
+        old = shop_render.legacy_path(p)
+        if old not in outputs:
+            redirects[old] = (target, p["etsy_id"])
+    cat_redirects = config.get("category_redirects", {})
+    live_cats = {category_path(c) for c in cats}
     for old, (_, pid) in previous.items():
-        if old not in outputs and old not in redirects:
-            target = product_path(by_id[pid]) if pid in by_id else "/shop/"
-            redirects[old] = (target, pid)
+        if old in outputs or old in redirects:
+            continue
+        if pid in by_id:
+            redirects[old] = (listing_target(by_id[pid], data, fams_by_listing, fams_by_key), pid)
+        elif old in cat_redirects:
+            target = cat_redirects[old]
+            redirects[old] = (target if target == "/shop/" or target in live_cats else "/shop/", "")
+        else:
+            redirects[old] = ("/shop/", "")
+    for old, target in cat_redirects.items():
+        if old not in outputs:
+            redirects[old] = (target if target == "/shop/" or target in live_cats else "/shop/", "")
+    for old in list(redirects):
+        if old in outputs:
+            del redirects[old]
     for old, (target, pid) in redirects.items():
         outputs[old] = redirect_page(target, pid)
     for path in outputs:
@@ -665,6 +705,8 @@ def build(data=None):
     write(ROOT / "assets" / "shop.css", CSS)
     for path, text in outputs.items():
         write(file_for(path), text)
+    shop_render.cleanup_generated([info["path"] for info in images.values() if info and info["generated"]]
+                                  + [Path(info["path"]).with_suffix(".jpg") for info in images.values() if info and info["generated"]])
     write(ROOT / "sitemap.xml", update_sitemap(read(ROOT / "sitemap.xml"), data))
     write(ROOT / "llms.txt", update_llms(read(ROOT / "llms.txt"), data))
     home = ROOT / "index.html"
@@ -683,7 +725,8 @@ def build(data=None):
         updated = add_shop_nav(original)
         if updated != original:
             write(path, updated)
-    print("Shop generated: %d products, %d categories, %d redirects." % (len(products), len(categories(data)), len(redirects)))
+    print("Shop generated: %d listings in %d products, %d categories, %d redirects." % (
+        len(active(data)), len(fams), len(cats), len(redirects)))
 
 
 def check():
@@ -817,6 +860,119 @@ CSS = """/* Etsy shop. Generated by tools/shop.py; uses the studio tokens in sty
 .shop-grid>.shop-card:only-child .shop-card-body{padding:32px;justify-content:center}
 }
 @media(max-width:560px){.shop-price span{display:block;margin:8px 0 0}}
+
+/* ---- Reorganized shop: boutique styling ---- */
+.shop-hero{position:relative;overflow:hidden;background:radial-gradient(1200px 500px at 90% -10%,#e7efe9 0%,rgba(231,239,233,0) 60%),linear-gradient(180deg,#fbf8f2 0%,var(--bg) 100%);border-bottom:1px solid var(--line);padding:clamp(32px,5vw,72px) 0}
+.shop-hero-in{display:grid;gap:32px;align-items:center}
+.shop-hero h1{font-size:clamp(2.6rem,6vw,4.6rem);line-height:1.02;margin:0 0 16px;letter-spacing:-.01em}
+.shop-hero .lead{max-width:36rem}
+.shop-hero-stats{display:flex;flex-wrap:wrap;gap:8px 22px;margin:18px 0 22px;color:var(--mute);font-size:.98rem}
+.shop-hero-stats b{font-family:var(--serif);font-size:1.35rem;color:var(--ink);font-weight:600;margin-right:4px}
+.shop-hero-art{position:relative;height:300px;display:none}
+.shop-hero-pic{position:absolute;display:block;border-radius:14px;overflow:hidden;background:var(--surface);border:6px solid #fff;box-shadow:var(--shadow-lg)}
+.shop-hero-pic img{display:block;width:100%;height:100%;object-fit:cover}
+.shop-hero-pic-1{width:62%;aspect-ratio:5/4;right:0;top:6%;transform:rotate(3deg);z-index:2}
+.shop-hero-pic-2{width:48%;aspect-ratio:5/4;left:0;top:0;transform:rotate(-6deg);z-index:1}
+.shop-hero-pic-3{width:46%;aspect-ratio:5/4;left:22%;bottom:0;transform:rotate(2deg);z-index:3}
+.shop-hero-pic,.shop-tile,.shop-card,.shop-edition,.shop-chip{transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+
+.shop-tiles{display:grid;gap:16px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.shop-tile{--tint:#efeae0;--deep:#0a5a44;display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden;text-decoration:none;color:var(--text);box-shadow:var(--shadow-sm)}
+.shop-tile-image{display:block;background:var(--tint);padding:14px 14px 0;aspect-ratio:4/3;overflow:hidden}
+.shop-tile-image img{display:block;width:100%;height:100%;object-fit:cover;object-position:top;border-radius:10px 10px 0 0;box-shadow:0 6px 18px -8px rgba(23,21,15,.35);transition:transform .25s ease}
+.shop-tile-body{display:flex;flex-direction:column;gap:6px;padding:14px 16px 16px;border-top:3px solid var(--deep)}
+.shop-tile .shop-category-name{font-size:clamp(1.15rem,2vw,1.5rem)}
+.shop-tile-desc{font-size:.92rem;color:var(--mute);display:none}
+.shop-tile small{font-size:.88rem;color:var(--deep);font-weight:650}
+.shop-tile:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:var(--line-strong)}
+.shop-tile:hover .shop-tile-image img{transform:scale(1.03)}
+.shop-tile:hover .shop-category-name{text-decoration:none}
+
+.shop-card{--tint:#efeae0;--deep:#0a5a44;box-shadow:var(--shadow-sm);transition:transform .18s ease,box-shadow .18s ease}
+.shop-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.shop-card-image{position:relative;display:block;background:var(--tint)}
+.shop-card-image img{aspect-ratio:5/4;transition:transform .3s ease}
+.shop-card:hover .shop-card-image img{transform:scale(1.025)}
+.shop-card-body .eyebrow{color:var(--deep)}
+.shop-badges{position:absolute;left:12px;right:12px;bottom:12px;display:flex;flex-wrap:wrap;gap:6px;pointer-events:none}
+.shop-badge{display:inline-flex;align-items:center;padding:5px 11px;border-radius:999px;font-size:.86rem;font-weight:650;line-height:1.2;box-shadow:0 2px 8px rgba(23,21,15,.16)}
+.shop-badge-price{background:var(--ink);color:#fff}
+.shop-badge-editions{background:#fff;color:var(--deep);border:1px solid rgba(23,21,15,.08)}
+.shop-card-more{margin-top:auto;padding-top:12px;font-weight:650}
+.shop-card-more a{color:var(--deep);text-decoration:none}
+.shop-card-more a:hover{text-decoration:underline}
+.shop-card-body>p{font-size:.97rem;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.shop-card-body .shop-card-more{display:block;-webkit-line-clamp:unset;overflow:visible}
+
+.shop-tools{display:grid;gap:14px;margin:0 0 24px;padding:16px;background:var(--surface);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow-sm)}
+.shop-tools[hidden]{display:none}
+.shop-tools label{display:block;font-size:.82rem;font-weight:650;letter-spacing:.04em;text-transform:uppercase;color:var(--mute);margin-bottom:6px}
+.shop-tools input,.shop-tools select{width:100%;font:inherit;color:var(--ink);background:#fff;border:1px solid var(--line-strong);border-radius:12px;padding:11px 14px;min-height:46px}
+.shop-tools input:focus,.shop-tools select:focus{outline:3px solid var(--accent-soft);border-color:var(--accent)}
+.shop-chips{display:flex;flex-wrap:wrap;gap:8px}
+.shop-tools .shop-chips{grid-column:1/-1}
+.shop-chip{--deep:#0a5a44;--tint:#efeae0;display:inline-flex;align-items:center;gap:7px;padding:8px 14px;border-radius:999px;border:1px solid var(--line-strong);background:var(--surface);color:var(--ink);font:600 .92rem/1.2 var(--sans);text-decoration:none;cursor:pointer}
+.shop-chip span{font-weight:500;color:var(--mute);font-size:.84rem}
+.shop-chip:hover{border-color:var(--deep);background:var(--tint);color:var(--ink)}
+.shop-chip[aria-pressed="true"],.shop-chip[aria-current="page"]{background:var(--deep);border-color:var(--deep);color:#fff}
+.shop-chip[aria-pressed="true"] span,.shop-chip[aria-current="page"] span{color:rgba(255,255,255,.85)}
+.shop-card[hidden]{display:none}
+.shop-empty{padding:28px;text-align:center;background:var(--surface);border:1px dashed var(--line-strong);border-radius:16px}
+.shop-empty[hidden]{display:none}
+.shop-linkbtn{background:none;border:0;color:var(--accent);font:inherit;text-decoration:underline;cursor:pointer;padding:0}
+
+.shop-cat-hero{--tint:#efeae0;--deep:#0a5a44;background:linear-gradient(180deg,var(--tint) 0%,var(--bg) 100%);border-bottom:1px solid var(--line);padding:24px 0 28px}
+.shop-cat-hero .shop-crumbs{margin-bottom:18px}
+.shop-cat-hero-in{display:grid;gap:22px;align-items:center;margin-bottom:22px}
+.shop-cat-hero h1{font-size:clamp(2.2rem,5vw,3.6rem);margin:0 0 12px}
+.shop-cat-hero .eyebrow{color:var(--deep)}
+.shop-cat-hero-pic{display:none;border-radius:16px;overflow:hidden;border:6px solid #fff;box-shadow:var(--shadow);transform:rotate(2deg)}
+.shop-cat-hero-pic img{display:block;width:100%;height:auto;aspect-ratio:5/4;object-fit:cover}
+
+.shop-product .eyebrow a{color:var(--deep,#0a5a44);text-decoration:none}
+.shop-product .eyebrow a:hover{text-decoration:underline}
+.shop-figure.is-generated img{box-shadow:var(--shadow-lg)}
+.shop-editions{display:grid;gap:14px}
+.shop-edition{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:16px;box-shadow:var(--shadow-sm);scroll-margin-top:20px}
+.shop-edition:target{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft),var(--shadow)}
+.shop-edition:hover{box-shadow:var(--shadow)}
+.shop-edition-thumb{display:block;border-radius:12px;overflow:hidden;background:var(--wash);max-width:220px}
+.shop-edition-thumb img{display:block;width:100%;height:auto;aspect-ratio:5/4;object-fit:cover}
+.shop-edition h3{margin:0 0 6px;font-size:1.45rem}
+.shop-edition-diff{margin:0 0 6px;color:var(--text)}
+.shop-edition-listing{margin:0;color:var(--mute);font-size:.88rem}
+.shop-edition-buy{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.shop-edition-price{font-family:var(--serif);font-size:1.8rem;margin:0;color:var(--ink);line-height:1}
+.shop-edition-details{border:1px solid var(--line);border-radius:14px;background:var(--surface);padding:12px 16px;margin:0 0 10px}
+.shop-edition-details summary{cursor:pointer;font-weight:650;color:var(--ink)}
+.shop-edition-details p{margin:10px 0 0}
+.shop-anchor-target{scroll-margin-top:20px}
+
+.cat-party-mystery-games{--tint:#efe3dc;--deep:#7a3b3b}
+.cat-wedding{--tint:#f3e7ea;--deep:#8a5566}
+.cat-kids-family{--tint:#f6ecd6;--deep:#9a6a22}
+.cat-coloring-books{--tint:#e6e9f3;--deep:#4f5d95}
+.cat-faith-devotional{--tint:#ece6f1;--deep:#6b5586}
+.cat-money-budget{--tint:#e1efe8;--deep:#0a5a44}
+.cat-sewing-quilting{--tint:#e9e3f0;--deep:#6a4c7d}
+.cat-templates-organizers{--tint:#e4ecef;--deep:#3f6473}
+.shop-product.cat-party-mystery-games,.shop-product.cat-wedding,.shop-product.cat-kids-family,.shop-product.cat-coloring-books,.shop-product.cat-faith-devotional,.shop-product.cat-money-budget,.shop-product.cat-sewing-quilting,.shop-product.cat-templates-organizers{background:linear-gradient(180deg,var(--tint) 0%,var(--bg) 70%)}
+
+@media(min-width:560px){.shop-tools{grid-template-columns:minmax(0,1fr) 220px}.shop-tile-desc{display:block}}
+@media(min-width:700px){
+.shop-tiles{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.shop-edition{grid-template-columns:150px minmax(0,1fr) auto;gap:20px;padding:16px 20px}
+.shop-edition:not(:has(.shop-edition-thumb)){grid-template-columns:minmax(0,1fr) auto}
+.shop-edition-thumb{max-width:150px}
+.shop-edition-buy{flex-direction:column;align-items:flex-end;gap:10px}
+.shop-cat-hero-in{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}
+.shop-cat-hero-pic{display:block}
+}
+@media(min-width:900px){
+.shop-hero-in{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:48px}
+.shop-hero-art{display:block;height:380px}
+}
+@media(max-width:420px){.shop-card-body{padding:16px}.shop-card-body h3{font-size:1.35rem}.shop-tile-body{padding:12px}.shop-badges{left:8px;bottom:8px}}
 """
 
 
